@@ -1,8 +1,10 @@
 import { defineConfig } from '@playwright/test';
 
 // TARGET=legacy (default) tests the original site in legacy/site.
-// TARGET=web tests the Next.js static export in out/ (from Phase 3).
-const target = process.env.TARGET === 'web' ? 'web' : 'legacy';
+// TARGET=web, or "pnpm golden:web", tests the Next.js static export in out/ (from Phase 3).
+// The script name check avoids "TARGET=web cmd", which Windows shells don't understand.
+const target = process.env.TARGET === 'web' || process.env.npm_lifecycle_event === 'golden:web' ? 'web' : 'legacy';
+process.env.TARGET = target; // test workers read it in support/fixtures.ts
 const port = target === 'web' ? 4174 : 4173;
 const folder = target === 'web' ? 'out' : 'legacy/site';
 

@@ -1,0 +1,6 @@
+legacy/
+tests/golden/
+tests/fixtures/
+out/
+.next/
+pnpm-lock.yaml
