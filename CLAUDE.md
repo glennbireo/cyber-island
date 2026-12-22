@@ -10,6 +10,7 @@ The site is being rebuilt as a Next.js web app, with no changes to the games. Fo
 - Design freeze: no game, text or design changes. Put ideas in `docs/IDEAS.md`.
 - The legacy site in `legacy/` is the reference. Don't edit it.
 - The rebuild drops the claude.ai artifact (`window.claude`) download path and moves to a new domain with no badge migration.
+- Golden tests (`pnpm golden`, see `tests/README.md`) record the legacy behaviour. The new app must pass them unchanged. Never re-record them against the new app.
 - The rest of this file describes the legacy site. It gets rewritten in the plan's Phase 6.
 
 ## Files

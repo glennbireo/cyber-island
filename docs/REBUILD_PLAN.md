@@ -132,18 +132,25 @@ Each phase ends with a check. Don't start the next phase until that check passes
 **Status: done (22 December 2026).** The baseline is on `main`, tagged `legacy-html`. Work continues on the `rebuild` branch. Added `.gitattributes` to keep LF line endings, so golden files match byte for byte. Python isn't installed on the dev machine, so the exit check ran as a one-off Node copy of `smoke.py` (Playwright, same checks), which passed twice. Phase 1 tooling uses Node and TypeScript Playwright.
 
 ### Phase 1: Record today's behaviour (medium, the most important phase)
-1. **Content snapshot:** a one-off script loads each legacy page in Playwright, captures every game's data arrays (for example by evaluating the page scripts with a seeded `Math.random`) and writes `tests/golden/content.json`. This is the source of truth that `src/content` is checked against.
-2. **Visual baseline:** screenshots of every section at 360, 768 and 1280 px, in light and dark, with reduced motion on. Store them in `tests/golden/screens/`.
+1. **Content snapshot:** a one-off script loads each legacy page in Playwright, captures every game's data arrays (for example by evaluating the page scripts with a seeded `Math.random`) and writes `tests/golden/content.spec.ts/content.json`. This is the source of truth that `src/content` is checked against.
+2. **Visual baseline:** screenshots of every section at 360, 768 and 1280 px, in light and dark, with reduced motion on. Store them in `tests/golden/visual.spec.ts/`.
 3. **Play-throughs:** for each of the 16 games, a Playwright script with a fixed random seed plays a winning path and a losing path, and records the sequence of character lines, button labels and badge state. Store as JSON.
 4. **Certificate:** save the PNG of the canvas and the PDF for each of the four certificates with the name "Ari" and a fixed date.
 5. **Shell flows:** auto-open after 2.6 s, Cyber Hero after closing, clear badges, same-link rescroll, hash routes.
 
 **Exit check:** the golden suite runs green against the legacy site twice in a row (no flakiness).
 
+**Status: done (22 December 2026).** 93 tests, green twice in a row (1.2 and 1.5 minutes). Deliberately breaking a text golden and an image golden made both fail, so the checks bite. How it works is in [tests/README.md](../tests/README.md). Notes for later phases:
+- Goldens live in `tests/golden/<spec file>/`. Content is in `tests/golden/content.spec.ts/content.json`, and the certificate JPEGs and PDFs are in `tests/golden/certificates.spec.ts/`.
+- **For Phase 2:** shuffles and random picks must use the same formulas as legacy (`mix()` Fisher–Yates, and `Math.random()*n|0`) and call `Math.random`. The tests replace it with a constant, so the order matches whenever the algorithm matches. An injectable RNG is fine as long as it defaults to `Math.random`.
+- **For Phase 2:** self-host the font files saved in `tests/fixtures/fonts/`. They are the exact files the goldens were drawn with.
+- **For Phase 3:** keep the ids and roles listed in tests/README.md, and keep old hash links working. Only `Target` in `tests/e2e/support/fixtures.ts` needs a web version, and it is already sketched.
+- Screenshots compare exactly on this machine. Phase 3 may need a small tolerance (for example `maxDiffPixelRatio`) for font hinting. Set it in the config and write down why.
+
 ### Phase 2: Project setup and framework-free code (medium)
 1. Create the Next.js app (App Router, TypeScript, `output: 'export'`), ESLint (including the import rule from section 1), Prettier, Vitest, and CI (lint, typecheck, unit tests, build).
 2. **`src/styles`:** global variables copied from every `:root` block, so `light-dark()` and `data-theme` keep working. Self-host the five fonts with `next/font/local`. This also closes the "Google Fonts" known gap without changing how the site looks.
-3. **`src/content`:** move `I`, `L` and every game array over verbatim, typed. Add a test that deep-equals them with `tests/golden/content.json`. Derive counts like "16 games" from the data, so the wording stays the same but can't drift.
+3. **`src/content`:** move `I`, `L` and every game array over verbatim, typed. Add a test that deep-equals them with `tests/golden/content.spec.ts/content.json`. Derive counts like "16 games" from the data, so the wording stays the same but can't drift.
 4. **`src/core`:**
    - `shuffle(arr, rng)` with the same Fisher–Yates as `mix()`, and an injectable RNG for tests.
    - A storage interface (`get/set/remove` by key) with a `localStorage` adapter. The keys live here only.
@@ -156,6 +163,12 @@ Each phase ends with a check. Don't start the next phase until that check passes
    - `pdf.ts`: the hand-made PDF wrapper moved over unchanged, taking JPEG bytes and returning PDF bytes. Test it byte for byte against the legacy output for the same JPEG.
 
 **Exit check:** all unit tests are green, and content and reducer text match the golden files exactly.
+
+**Status: done (22 December 2026).** 61 unit tests are green. Lint, typecheck and `pnpm build` are clean. CI (`.github/workflows/ci.yml`) runs the same four checks on push and on pull requests. Breaking a content line and the PDF builder on purpose made the tests fail, so they bite. What changed from the plan, and notes for Phase 3:
+- **Fonts:** self-hosted with plain `@font-face` rules in `src/styles/fonts.css`, not `next/font/local`. The recorded files are split by `unicode-range`, which `next/font/local` can't express, and the goldens were drawn with exactly these files. `scripts/vendor-fonts.mjs` made them from `tests/fixtures/fonts/`. Tuk's page was served a different build of Nunito, so it is kept as the family `Nunito Tuk`, used only inside `[data-island=tuk]`. Add the OFL licence file before launch (see `public/fonts/README.md`).
+- **Art:** the drawings are kept as SVG strings (`src/art`), not React components, so the core and the certificate can use them too. There is still one copy of each, so the "change both copies" rule is gone. Island scenes, heroes and other page-only art move over with their pages in Phase 3.
+- **Games:** `src/core/games/<id>.ts` has `start()` and `act(state, action)` for each game. Each state carries `say` (the character's line) and `fx` (sounds to play, and whether the game was just won). Components play the sounds and award the badge. Bug squad gives a `timeline()`. The component sets the timers and sends `spawn`, `expire` and `finish`.
+- **Certificate:** `pdf.ts` matches all four golden PDFs byte for byte. `layout.ts` holds the wording, positions and the date format, and `paint.ts` draws them on a canvas in the legacy order. Pixel parity with the golden JPEGs can only be checked in a browser, so it is checked in Phase 3 when the dialog is built.
 
 ### Phase 3: Build the web app (large)
 Order: shell first, then the islands one by one, then the certificate.
@@ -177,6 +190,7 @@ Order: shell first, then the islands one by one, then the certificate.
 
 ### Phase 4: Final checks (medium)
 - Go through every checkbox in section 2.
+- Run the golden suite in CI. Its screenshots were recorded on Windows, so either run it on a Windows runner or keep CI to text, PDF and play-through checks and run screenshots locally. Never re-record against the new app.
 - Run an axe scan on every route, and fix anything new compared with legacy.
 - Check performance: export size and Lighthouse scores, compared with legacy.
 - Check privacy: no network calls apart from the site's own files. The fonts now load from the site, not Google. No analytics or tracking, as CLAUDE.md requires.

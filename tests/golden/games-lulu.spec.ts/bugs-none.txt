@@ -1,0 +1,383 @@
+## 1. start
+badges: none
+- paragraph: Ready to protect my tablet? Pick a speed to start.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow"
+- button "Start fast"
+
+## 2. "Start slow"
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 3. step 1: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 4. step 2: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 5. step 3: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 6. step 4: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 7. step 5: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 8. step 6: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 9. step 7: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 10. step 8: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 11. step 9: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 12. step 10: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 13. step 11: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 14. step 12: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 15. step 13: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 16. step 14: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 17. step 15: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 18. step 16: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 19. step 17: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 20. step 18: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 21. step 19: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 22. step 20: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 23. step 21: 1500 ms later
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 24. the end
+badges: none
+- paragraph: You squashed 0 bugs. Get 10 to win the leaf. Try the slow speed!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow"
+- button "Start fast"

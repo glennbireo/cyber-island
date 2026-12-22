@@ -1,0 +1,863 @@
+## 1. start
+badges: none
+- paragraph: Ready to protect my tablet? Pick a speed to start.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow"
+- button "Start fast"
+
+## 2. "Start fast"
+badges: none
+- paragraph: Here they come!
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- paragraph: "Bugs squashed: 0 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 3. step 1: squash a bug
+badges: none
+- paragraph: Got it! Fake virus pop-ups try to scare you.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- paragraph: "Bugs squashed: 1 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 4. step 1: 850 ms later
+badges: none
+- paragraph: Got it! Fake virus pop-ups try to scare you.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 1 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 5. step 2: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 2 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 6. step 2: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 2 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 7. step 2: 850 ms later
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 2 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 8. step 3: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 2 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 9. step 3: squash a bug
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 3 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 10. step 3: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 3 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 11. step 4: squash a bug
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 4 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 12. step 4: squash a bug
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 4 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 13. step 4: 850 ms later
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 4 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 14. step 5: squash a bug
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 4 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 15. step 5: squash a bug
+badges: none
+- paragraph: Got it! Fake virus pop-ups try to scare you.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 5 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 16. step 5: 850 ms later
+badges: none
+- paragraph: Got it! Fake virus pop-ups try to scare you.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 5 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 17. step 6: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 6 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 18. step 6: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 6 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 19. step 6: 850 ms later
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 6 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 20. step 7: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 6 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 21. step 7: squash a bug
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 7 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 22. step 7: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 7 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 23. step 8: squash a bug
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 8 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 24. step 8: squash a bug
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 8 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 25. step 8: 850 ms later
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 8 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 26. step 9: squash a bug
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 8 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 27. step 9: squash a bug
+badges: none
+- paragraph: Got it! Fake virus pop-ups try to scare you.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 9 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 28. step 9: 850 ms later
+badges: none
+- paragraph: Got it! Fake virus pop-ups try to scare you.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 9 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 29. step 10: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 10 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 30. step 10: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 10 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 31. step 10: 850 ms later
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 10 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 32. step 11: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 10 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 33. step 11: squash a bug
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 11 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 34. step 11: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 11 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 35. step 12: squash a bug
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 12 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 36. step 12: squash a bug
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 12 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 37. step 12: 850 ms later
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 12 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 38. step 13: squash a bug
+badges: none
+- paragraph: Squash! Strange downloads can carry bugs.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 12 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 39. step 13: squash a bug
+badges: none
+- paragraph: Got it! Fake virus pop-ups try to scare you.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 13 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 40. step 13: 850 ms later
+badges: none
+- paragraph: Got it! Fake virus pop-ups try to scare you.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 13 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 41. step 14: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 14 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 42. step 14: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 14 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 43. step 14: 850 ms later
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 14 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 44. step 15: squash a bug
+badges: none
+- paragraph: Splat! Odd links can lead to trouble.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 14 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 45. step 15: squash a bug
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Bug"
+- button "Bug"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 46. step 15: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Bug"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 47. step 16: squash a bug
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Bug"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 48. step 16: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 49. step 17: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 50. step 18: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 51. step 19: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 52. step 20: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- button "Helper"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 53. step 21: 850 ms later
+badges: none
+- paragraph: Gone! Old apps without updates let bugs in.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Helper"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow" [disabled]
+- button "Start fast" [disabled]
+
+## 54. the end
+badges: bugs
+- paragraph: You squashed 15 bugs! My tablet is safe and healthy.
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- button "Empty"
+- paragraph: "Bugs squashed: 15 of 15"
+- button "Start slow"
+- button "Start fast"

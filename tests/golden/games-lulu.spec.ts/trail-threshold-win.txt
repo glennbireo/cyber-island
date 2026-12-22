@@ -1,0 +1,135 @@
+## 1. start
+badges: none
+- paragraph: Idea 1 of 7. Will you post it for everyone to see?
+- text: I love drawing dragons!
+- button "Post it"
+- button "Keep it private"
+- text: No footprints yet
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 2. card 1: wrong, "Keep it private"
+badges: none
+- paragraph: You could have shared that one. Fun to share, and it says nothing about where you are.
+- text: I love drawing dragons!
+- button "Next idea"
+- text: No footprints yet
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 3. "Next idea"
+badges: none
+- paragraph: Idea 2 of 7. Will you post it for everyone to see?
+- text: I finally beat level 20!
+- button "Post it"
+- button "Keep it private"
+- text: No footprints yet
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 4. card 2: right, "Post it"
+badges: none
+- paragraph: Good thinking! Good news with no private clues.
+- text: I finally beat level 20!
+- button "Next idea"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 5. "Next idea"
+badges: none
+- paragraph: Idea 3 of 7. Will you post it for everyone to see?
+- text: Mangoes are the best fruit.
+- button "Post it"
+- button "Keep it private"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 6. card 3: right, "Post it"
+badges: none
+- paragraph: Good thinking! Everyone can join in with that one.
+- text: Mangoes are the best fruit.
+- button "Next idea"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 7. "Next idea"
+badges: none
+- paragraph: Idea 4 of 7. Will you post it for everyone to see?
+- text: We're on holiday until Sunday!
+- button "Post it"
+- button "Keep it private"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 8. card 4: right, "Keep it private"
+badges: none
+- paragraph: Good thinking! It tells people nobody is at home. Share holiday stories when you are back.
+- text: We're on holiday until Sunday!
+- button "Next idea"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 9. "Next idea"
+badges: none
+- paragraph: Idea 5 of 7. Will you post it for everyone to see?
+- text: I walk home past the red shop at 3 every day.
+- button "Post it"
+- button "Keep it private"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 10. card 5: right, "Keep it private"
+badges: none
+- paragraph: Good thinking! It tells strangers where to find you, and when.
+- text: I walk home past the red shop at 3 every day.
+- button "Next idea"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 11. "Next idea"
+badges: none
+- paragraph: Idea 6 of 7. Will you post it for everyone to see?
+- text: It's my birthday tomorrow. I'll be 9!
+- button "Post it"
+- button "Keep it private"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 12. card 6: right, "Keep it private"
+badges: none
+- paragraph: Good thinking! Birthdays can help someone pretend to be you.
+- text: It's my birthday tomorrow. I'll be 9!
+- button "Next idea"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 13. "Next idea"
+badges: none
+- paragraph: Idea 7 of 7. Will you post it for everyone to see?
+- text: Pirate name quiz! Type your pet's name and your street.
+- button "Post it"
+- button "Keep it private"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!
+
+## 14. card 7: right, "Keep it private"
+badges: trail
+- paragraph: Good thinking! Some quizzes are made to collect answers. People also use pet names in passwords.
+- text: Pirate name quiz! Type your pet's name and your street.
+- button "6 out of 7. Play again"
+- heading "What Snoop knows about you" [level=3]
+- list:
+  - listitem: Nothing useful!

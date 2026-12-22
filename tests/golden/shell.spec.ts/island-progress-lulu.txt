@@ -1,0 +1,12 @@
+- banner:
+  - text: Lulu's treehouse
+  - img "4 of 5 leaves":
+    - img
+    - img
+    - img
+    - img
+    - img
+  - button "Sound off"
+- heading "Your certificate" [level=2]
+- paragraph: Win 1 more game here to unlock your Lulu's treehouse certificate.
+- button "Get my certificate" [disabled]

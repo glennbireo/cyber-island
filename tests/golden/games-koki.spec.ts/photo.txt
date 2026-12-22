@@ -1,0 +1,131 @@
+## 1. start
+badges: none
+- paragraph: Zoom in with your detective eyes. Can you find five clues?
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"
+
+## 2. tap the dog (safe)
+badges: none
+- paragraph: A happy dog is fine. Just leave the name tag out!
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"
+
+## 3. tap the sun (safe)
+badges: none
+- paragraph: Sunshine is safe to share.
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"
+
+## 4. tap "House number"
+badges: none
+- paragraph: The house number helps strangers find the home. That's 1 of 5.
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"
+
+## 5. press Enter on "Street sign"
+badges: none
+- paragraph: The street name shows where Ari lives. That's 2 of 5.
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"
+
+## 6. tap "School badge"
+badges: none
+- paragraph: The badge shows which school Ari goes to. That's 3 of 5.
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"
+
+## 7. tap "Name on the bag"
+badges: none
+- paragraph: The bag shows Ari's full name. That's 4 of 5.
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"
+
+## 8. tap "Car number plate"
+badges: photo
+- paragraph: A number plate can identify the family car. All five covered! Now ask a grown-up before posting.
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"
+- button "Play again"
+
+## 9. tap "House number" again
+badges: photo
+- paragraph: A number plate can identify the family car. All five covered! Now ask a grown-up before posting.
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"
+- button "Play again"
+
+## 10. "Play again"
+badges: photo
+- paragraph: Zoom in with your detective eyes. Can you find five clues?
+- group "Photo of a boy outside a house":
+  - text: 27 Mango St ABC 123 MPS Ari Kopi
+  - button "House number"
+  - button "Street sign"
+  - button "School badge"
+  - button "Name on the bag"
+  - button "Car number plate"
+  - button "Dog"
+  - button "Sun"

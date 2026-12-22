@@ -1,0 +1,58 @@
+/* Colours and fonts, copied from the :root block of each legacy page.
+   The shell's values are global. Each island's own values apply inside [data-island=…],
+   because in the new app the shell and an island share one page instead of an iframe. */
+
+:root {
+  color-scheme: light dark;
+  --sea: light-dark(#0fb3d1, #083a5e);
+  --ink: light-dark(#0c2a4a, #f2fbff);
+  --deep: #0c2a4a;
+  --sun: #ffd23f;
+  --hot: #ff5c4d;
+  --head: 'Titan One', 'Arial Black', sans-serif;
+  --body: Nunito, 'Trebuchet MS', sans-serif;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+[data-island='tuk'] {
+  --ink: light-dark(#0d2340, #f3fbff);
+  --card: light-dark(#fff, #10253f);
+  --soft: light-dark(#e6f5fb, #1d3a5c);
+  --hot: #ff6a3d;
+  --sun: #ffd23f;
+  --deep: #0d2340;
+  --ok: #1fae6b;
+  --head: Chango, 'Arial Black', sans-serif;
+  /* Google served Tuk's page its own build of Nunito (see scripts/vendor-fonts.mjs) */
+  --body: 'Nunito Tuk', 'Trebuchet MS', sans-serif;
+  --page: light-dark(#35d0dc, #0b3a55);
+}
+
+[data-island='koki'] {
+  --ink: light-dark(#241046, #fff5fb);
+  --card: light-dark(#fff, #24163f);
+  --soft: light-dark(#f2ecff, #3a275f);
+  --hot: #ff4f8b;
+  --sun: #ffd23f;
+  --deep: #241046;
+  --head: 'Luckiest Guy', 'Arial Black', sans-serif;
+  --body: Nunito, 'Trebuchet MS', sans-serif;
+  --page: light-dark(#ff6f9f, #5c1740);
+}
+
+[data-island='lulu'] {
+  --ink: light-dark(#1f1a4d, #fff5fb);
+  --card: light-dark(#fff, #1b1742);
+  --soft: light-dark(#f2ecff, #322c6b);
+  --hot: #ff5b45;
+  --sun: #ffd23f;
+  --deep: #1f1a4d;
+  --head: 'Baloo 2', 'Arial Black', sans-serif;
+  --body: Nunito, 'Trebuchet MS', sans-serif;
+  --page: light-dark(#8f7bff, #2b2168);
+}

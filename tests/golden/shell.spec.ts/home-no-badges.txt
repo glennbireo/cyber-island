@@ -1,0 +1,80 @@
+- main:
+  - heading "Explore the islands. Become a cyber hero." [level=1]
+  - paragraph: Play 16 games with Tuk, Koki and Lulu. Learn how to play safely, spot tricks and build smart habits online.
+  - article:
+    - link "Go to Tuk's gaming reef":
+      - /url: "#tuk"
+    - heading "Tuk's gaming reef" [level=2]:
+      - link "Tuk's gaming reef":
+        - /url: "#tuk"
+    - paragraph: Staying safe in online games. 0 of 6 badges won.
+    - link "Chat patrol":
+      - /url: "#tuk-chat"
+    - link "Name fixer":
+      - /url: "#tuk-names"
+    - link "Vault builder":
+      - /url: "#tuk-vault"
+    - link "Trick spotter":
+      - /url: "#tuk-trick"
+    - link "Shield switches":
+      - /url: "#tuk-switches"
+    - link "The secret friend":
+      - /url: "#tuk-secret"
+  - article:
+    - link "Go to Koki's lookout":
+      - /url: "#koki"
+    - heading "Koki's lookout" [level=2]:
+      - link "Koki's lookout":
+        - /url: "#koki"
+    - paragraph: Spotting fakes, scams and unkindness. 0 of 5 badges won.
+    - link "Real or fake?":
+      - /url: "#koki-fake"
+    - link "Photo detective":
+      - /url: "#koki-photo"
+    - link "Kindness crew":
+      - /url: "#koki-kind"
+    - link "Phish pond":
+      - /url: "#koki-pond"
+    - link "App gatekeeper":
+      - /url: "#koki-apps"
+  - article:
+    - link "Go to Lulu's treehouse":
+      - /url: "#lulu"
+    - heading "Lulu's treehouse" [level=2]:
+      - link "Lulu's treehouse":
+        - /url: "#lulu"
+    - paragraph: Smart habits and healthy screen time. 0 of 5 badges won.
+    - link "Footprint trail":
+      - /url: "#lulu-trail"
+    - link "Rumour stopper":
+      - /url: "#lulu-rumour"
+    - link "Trust circles":
+      - /url: "#lulu-circles"
+    - link "Balance the day":
+      - /url: "#lulu-balance"
+    - link "Bug squad":
+      - /url: "#lulu-bugs"
+  - heading "The islanders' promise" [level=2]
+  - list:
+    - listitem: I keep private things private My name, school, address, photos and passwords stay with my family.
+    - listitem: I think before I click If it rushes, scares or tempts me, I stop.
+    - listitem: I am kind online I treat people as I would face to face.
+    - listitem: I tell a grown-up If something feels wrong, I ask for help, even if I made a mistake.
+  - heading "Your certificates" [level=2]
+  - paragraph: You have won 0 of 16 games. Finish an island to unlock its certificate. Finish all three to become a Cyber Hero.
+  - article:
+    - heading "Tuk's gaming reef" [level=3]
+    - paragraph: 0 of 6 games won
+    - button "Locked" [disabled]
+  - article:
+    - heading "Koki's lookout" [level=3]
+    - paragraph: 0 of 5 games won
+    - button "Locked" [disabled]
+  - article:
+    - heading "Lulu's treehouse" [level=3]
+    - paragraph: 0 of 5 games won
+    - button "Locked" [disabled]
+  - article:
+    - heading "Cyber Hero" [level=3]
+    - paragraph: 0 of 16 games won
+    - button "Locked" [disabled]

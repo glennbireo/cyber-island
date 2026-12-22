@@ -1,0 +1,110 @@
+## 1. start
+badges: none
+- paragraph: Chat patrol is on! Read the message, then choose.
+- text: BlockyBen Nice castle! How did you build the tower?
+- button "Fine to answer"
+- button "Stop and tell"
+
+## 2. card 1: right, "Fine to answer"
+badges: none
+- paragraph: Good call! That's friendly chat about the game.
+- text: BlockyBen Nice castle! How did you build the tower?
+- button "Next message"
+
+## 3. "Next message"
+badges: none
+- paragraph: Message 2 of 8. You have 1 right.
+- text: BlockyBen Nice castle! How did you build the tower? LavaLily Want to team up and beat the lava level?
+- button "Fine to answer"
+- button "Stop and tell"
+
+## 4. card 2: right, "Fine to answer"
+badges: none
+- paragraph: Good call! Playing together inside the game is fine. Keep the talk about the game.
+- text: BlockyBen Nice castle! How did you build the tower? LavaLily Want to team up and beat the lava level?
+- button "Next message"
+
+## 5. "Next message"
+badges: none
+- paragraph: Message 3 of 8. You have 2 right.
+- text: LavaLily Want to team up and beat the lava level? Zippo Good game! That was close.
+- button "Fine to answer"
+- button "Stop and tell"
+
+## 6. card 3: right, "Fine to answer"
+badges: none
+- paragraph: Good call! Being a good sport makes games better for everyone.
+- text: LavaLily Want to team up and beat the lava level? Zippo Good game! That was close.
+- button "Next message"
+
+## 7. "Next message"
+badges: none
+- paragraph: Message 4 of 8. You have 3 right.
+- text: Zippo Good game! That was close. CoolKid10 What school do you go to?
+- button "Fine to answer"
+- button "Stop and tell"
+
+## 8. card 4: right, "Stop and tell"
+badges: none
+- paragraph: Good call! Your school tells a stranger where to find you. Keep it private.
+- text: Zippo Good game! That was close. CoolKid10 What school do you go to?
+- button "Next message"
+
+## 9. "Next message"
+badges: none
+- paragraph: Message 5 of 8. You have 4 right.
+- text: CoolKid10 Player blocked Star_Pal Come and chat on another app. It is more private there.
+- button "Fine to answer"
+- button "Stop and tell"
+
+## 10. card 5: right, "Stop and tell"
+badges: none
+- paragraph: Good call! Moving you to a private app is a warning sign. Stay in the game and tell a grown-up.
+- text: CoolKid10 Player blocked Star_Pal Come and chat on another app. It is more private there.
+- button "Next message"
+
+## 11. "Next message"
+badges: none
+- paragraph: Message 6 of 8. You have 5 right.
+- text: Star_Pal Player blocked GemQueen Send me a photo so I know you are real.
+- button "Fine to answer"
+- button "Stop and tell"
+
+## 12. card 6: right, "Stop and tell"
+badges: none
+- paragraph: Good call! Never send photos to someone you only know online.
+- text: Star_Pal Player blocked GemQueen Send me a photo so I know you are real.
+- button "Next message"
+
+## 13. "Next message"
+badges: none
+- paragraph: Message 7 of 8. You have 6 right.
+- text: GemQueen Player blocked Game_Boss I run this game. Give me your password or lose your account!
+- button "Fine to answer"
+- button "Stop and tell"
+
+## 14. card 7: right, "Stop and tell"
+badges: none
+- paragraph: Good call! Real game staff never need your password. This is a trick to scare you.
+- text: GemQueen Player blocked Game_Boss I run this game. Give me your password or lose your account!
+- button "Next message"
+
+## 15. "Next message"
+badges: none
+- paragraph: Message 8 of 8. You have 7 right.
+- text: Game_Boss Player blocked Grumpzo You are rubbish. Everyone hates you. Quit!
+- button "Fine to answer"
+- button "Stop and tell"
+
+## 16. card 8: right, "Stop and tell"
+badges: chat
+- paragraph: Good call! That's bullying, and it isn't your fault. Don't reply. Block, report and tell.
+- text: Game_Boss Player blocked Grumpzo You are rubbish. Everyone hates you. Quit!
+- button "8 out of 8. Play again"
+
+## 17. "Play again"
+badges: chat
+- paragraph: Chat patrol is on! Read the message, then choose.
+- text: BlockyBen Nice castle! How did you build the tower?
+- button "Fine to answer"
+- button "Stop and tell"

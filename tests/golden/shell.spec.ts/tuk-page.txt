@@ -1,0 +1,127 @@
+- main:
+  - heading "Play safe. Power up your shield." [level=1]
+  - paragraph: Building worlds and playing with others online is great fun. Tuk the turtle will show you how to spot tricks and keep your secrets safe. Win a shield in all six games!
+  - navigation "Games":
+    - link "Chat patrol":
+      - /url: "#chat"
+    - link "Name fixer":
+      - /url: "#names"
+    - link "Vault builder":
+      - /url: "#vault"
+    - link "Trick spotter":
+      - /url: "#trick"
+    - link "Shield switches":
+      - /url: "#switches"
+    - link "The secret friend":
+      - /url: "#secret"
+  - img "Tuk, a green turtle with an orange shield for a shell, waving a game controller on a beach"
+  - heading "Chat patrol" [level=2]
+  - paragraph: Messages are popping up while you play. Is each one fine to answer, or is it time to stop and tell?
+  - text: "Remember: stop, block, tell"
+  - paragraph: You never have to answer. If a message feels wrong, don't reply. Take a screenshot, block and report the player, then tell a grown-up you trust.
+  - paragraph: Chat patrol is on! Read the message, then choose.
+  - text: BlockyBen Nice castle! How did you build the tower?
+  - button "Fine to answer"
+  - button "Stop and tell"
+  - heading "Name fixer" [level=2]
+  - paragraph: These player names tell strangers too much. Tap each part that gives away something real, and Tuk will swap it.
+  - text: "Remember: your player name is public"
+  - paragraph: Everyone in the game can see it. Leave out your real name, age, birthday, school, town and phone number. Silly names are the safest!
+  - paragraph: Name 1 of 3. Which parts give away something real?
+  - button "Sam"
+  - button "Dragon"
+  - button "2016"
+  - heading "What a stranger can learn" [level=3]
+  - list:
+    - listitem: 2 secrets still showing
+  - heading "Vault builder" [level=2]
+  - paragraph: Build a password wall with four blocks. Then the Guess-o-bot will try to smash it.
+  - text: "Remember: long, random and secret"
+  - paragraph: Several random words are hard to guess and easy to remember. Use a different password for each account. Only share it with your parent or carer, never with friends or players.
+  - paragraph: Pick four blocks for your wall. Which ones are hard to guess?
+  - text: Empty Empty Empty Empty
+  - button "password"
+  - button "12345"
+  - button "your name"
+  - button "your pet"
+  - button "pickle"
+  - button "volcano"
+  - button "trumpet"
+  - button "sock"
+  - button "tiger"
+  - button "cloud"
+  - heading "Trick spotter" [level=2]
+  - paragraph: This advert popped up in the middle of a game. Tap the five clues that show it's a trick.
+  - text: "Remember: free gems are bait"
+  - paragraph: Tricksters promise free coins, skins or gems to steal accounts or put harmful programs on your device. Only get game items inside the real game, and ask a grown-up first.
+  - paragraph: Something smells fishy. Can you find five clues?
+  - paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+  - button "www.free-gemz-4u.example"
+  - button "FREE 10,000 gems!"
+  - button "Picture of a gem":
+    - img "Picture of a gem"
+  - button "Only 2 minutes left!"
+  - button "Type your game password here"
+  - button "Download the gem machine"
+  - heading "Shield switches" [level=2]
+  - paragraph: This player's settings are wide open. Flip all six switches to power up the shield.
+  - text: "Remember: set it up together"
+  - paragraph: Real games have settings like these too. Sit down with a grown-up and check them before you play.
+  - paragraph: Hmm, strangers can get in here! Let's switch things on.
+  - switch "Who can chat with me Everyone"
+  - switch "Who can join my world Anyone"
+  - switch "Voice chat with strangers Allowed"
+  - switch "Show where I am On"
+  - switch "Buying things Buy straight away"
+  - switch "Extra sign-in check Off"
+  - paragraph: "Shield power: 0 of 6"
+  - button "Start again"
+  - heading "The secret friend" [level=2]
+  - paragraph: You've played with Nova_77 for a week. You have never met in real life. What will you do?
+  - text: "Remember: it's never your fault"
+  - paragraph: Some people online pretend to be children or act extra kind to trick you. If something went wrong, even if you broke a rule, you can still tell. It's never too late.
+  - paragraph: Part 1 of 4. What would you do?
+  - paragraph: Nova sends you 500 coins.
+  - text: A present, because you are my best friend!
+  - button "Tell a grown-up about the gift"
+  - button "Keep the coins and say nothing"
+  - heading "Your certificate" [level=2]
+  - paragraph: Win 6 more games here to unlock your Tuk's gaming reef certificate.
+  - button "Get my certificate" [disabled]
+  - heading "If something feels wrong" [level=2]
+  - heading "Stop" [level=3]
+  - paragraph: Don't reply, don't click and don't argue.
+  - heading "Save" [level=3]
+  - paragraph: Take a screenshot or note down the player's name.
+  - heading "Block and report" [level=3]
+  - paragraph: Use the game's own buttons. A grown-up can help you find them.
+  - heading "Tell" [level=3]
+  - paragraph: Talk to a parent, carer, teacher or another adult you trust. If the first one doesn't help, tell another.
+  - heading "Win six shields to become a Shield Hero" [level=3]
+  - paragraph: Each game gives you one shield. Play them in any order.
+- contentinfo:
+  - heading "For grown-ups" [level=3]
+  - paragraph: Made for children of about 6 to 11. Play it together and ask, "Has anything like this happened in your games?" Stay calm if they say yes, so they keep telling you things.
+  - paragraph: There are no accounts, chat or ads here. Shields are saved only in this browser.
+  - heading "Set up the real games" [level=3]
+  - paragraph:
+    - link "Roblox parental controls":
+      - /url: https://about.roblox.com/en-au/parental-controls
+    - text: let you manage chat from a linked parent account.
+  - paragraph:
+    - link "Minecraft controls":
+      - /url: https://www.internetmatters.org/parental-controls/entertainment-search-engines/minecraft/
+    - text: run through Microsoft and Xbox family settings, even without an Xbox.
+  - paragraph:
+    - link "eSafety's gaming advice":
+      - /url: https://www.esafety.gov.au/parents/issues-and-advice/gaming
+    - text: covers other games.
+  - heading "Need help?" [level=3]
+  - paragraph:
+    - text: If a child is in danger, call your local emergency number.
+    - link "findahelpline.com":
+      - /url: https://findahelpline.com
+    - text: lists helplines by country.
+  - paragraph: This page isn't made or approved by Roblox, Minecraft or any other game company.
+  - paragraph:
+    - button "Clear my shields"

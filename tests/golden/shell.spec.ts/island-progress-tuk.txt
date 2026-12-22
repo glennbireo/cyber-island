@@ -1,0 +1,14 @@
+- banner:
+  - link "Tuk's quest":
+    - /url: "#top"
+  - img "1 of 6 shields":
+    - img
+    - img
+    - img
+    - img
+    - img
+    - img
+  - button "Sound off"
+- heading "Your certificate" [level=2]
+- paragraph: Win 5 more games here to unlock your Tuk's gaming reef certificate.
+- button "Get my certificate" [disabled]
