@@ -6,7 +6,8 @@ These tests record how the original site (`legacy/site/`) behaves, then check th
 
     pnpm install
     pnpm golden                 # check the legacy site against the goldens
-    TARGET=web pnpm golden      # from Phase 3: check the Next.js export in out/
+    pnpm build                  # then, to check the Next.js app:
+    pnpm golden:web             # the static export in out/ against the same goldens
 
 `pnpm exec playwright show-report` opens the last report, with side-by-side image diffs.
 
@@ -43,4 +44,4 @@ Only re-record if the legacy site really changes, which the design freeze rules 
 
     pnpm golden:record
 
-Never re-record while testing the new app (`TARGET=web`), or the goldens stop meaning anything.
+Never re-record while testing the new app (`pnpm golden:web`), or the goldens stop meaning anything.

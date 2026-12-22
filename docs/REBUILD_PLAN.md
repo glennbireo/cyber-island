@@ -73,7 +73,7 @@ Use this as the acceptance checklist. Every item needs a test or a manual check 
 - [ ] The privacy text stays true: badges are saved only in this browser, and nothing is sent anywhere.
 
 **Navigation**
-- [ ] `#home`, `#tuk`, `#tuk-vault`, `#grown-ups` keep working. Old links redirect to the new routes.
+- [ ] `#home`, `#tuk`, `#tuk-vault`, `#grown-ups` keep working. (They are still the routes: see the Phase 3 status.)
 - [ ] Clicking the same game link again scrolls to it again.
 - [ ] Moving between islands keeps each island's half-played games (today the iframes stay loaded and are only hidden).
 - [ ] Scrolling to a game leaves room for the sticky header (`scroll-padding-top: 72px`).
@@ -187,6 +187,32 @@ Order: shell first, then the islands one by one, then the certificate.
 10. **Port `smoke.py`** to TypeScript Playwright against the static export, and add the full golden suite.
 
 **Exit check:** the golden suite (play-throughs, screenshots within a small pixel tolerance, certificate image and PDF) passes against the static export. A manual pass by keyboard, with a screen reader, at 360 px and in dark mode finds no differences.
+
+**Status: built, golden suite green (22 December 2026).**
+- **Golden suite:** `pnpm build && pnpm golden:web` passes all 92 golden tests against the static export, five runs in a row. The legacy suite is still green too.
+- **No tolerance was needed:** every screenshot matches the legacy one exactly, the certificate JPEGs match pixel for pixel, and the PDFs byte for byte.
+- **Still to do for the exit check:** the manual pass by keyboard, with a screen reader, at 360 px and in dark mode.
+
+What changed from the plan above, and why:
+- **One page with hash routes, not `/tuk` pages.** The goldens record the links themselves (`#tuk`, `#tuk-vault`, and `#vault` inside an island), so the routes stay exactly as they were. The app draws the home page, the grown-ups page or one island, like the legacy shell showing one iframe. For the web, `Target` in `tests/e2e/support/fixtures.ts` opens islands through the hash.
+- **Islands scroll with the window**, as each iframe scrolled on its own. The shell bar sticks to the top. `--bar` (56 px) is added to each island's scroll padding, so a game lands where it did, just below the bar.
+- **CSS:** `scripts/port-css.mjs` copied each legacy page's CSS into `src/styles/`, then it was edited by hand (notes at the top of each file).
+  - Island rules are scoped with `:where([data-island=…])`, which adds no specificity, so every rule keeps its legacy weight. This is used instead of CSS Modules, so the CSS stays line for line.
+  - The shell bar is a `div role="banner"`, so an island's `<header>` is still the page's first `header`.
+- **State:** `src/state/app.ts` is a small store outside React. It holds:
+  - the badges
+  - each island's game states and sound switch, kept while the child visits other islands, as the hidden iframes did
+  - the certificate dialog
+  - the Bug squad timers, which keep running on another page, as they did in a hidden iframe
+
+  "Clear all badges" also resets every half-played game, as removing the iframes did.
+- **Focus:**
+  - Buttons keep their element between turns, so focus stays where the child was instead of dropping to the page.
+  - The photo hotspots put focus back after each find, as legacy did.
+  - Following `#home` focuses the home page's scrolling area, as the browser did in legacy.
+- **Links:** shell links change the hash with `pushState` instead of the browser's jump, and links inside an island scroll within it. That keeps each island's place, also with the back and forward buttons.
+- **Without JavaScript** the page shows a one-line message. Legacy showed some static text, but none of the games worked.
+- **Gotcha for later:** JSX splits text around `{…}`. Chrome then shapes the pieces separately, which moved some glyphs by a pixel. Where legacy had one text node, the components build one string.
 
 ### Phase 4: Final checks (medium)
 - Go through every checkbox in section 2.

@@ -24,5 +24,13 @@ Cyber Islands is a plain HTML, CSS and JavaScript site: a shell page plus three 
 - The legacy site stays in `legacy/site/`, tagged `legacy-html` in git, as the reference and the rollback.
 - Adding a game becomes: data in `src/content`, a reducer in `src/core`, and a component. The text counts ("16 games") come from the data.
 - The iframe and `postMessage` setup goes away. Game state moves to a store at layout level, so half-played games still survive moving between islands.
-- Static export means no server redirects. Old hash links (`#tuk-vault`) are mapped on the client.
+- The hash routes (`#tuk-vault`) stay as they are, so old links keep working with no redirects.
 - New tooling to maintain: Node, pnpm, Next.js, Vitest, Playwright.
+
+## Amendments
+
+**Phase 3 (22 December 2026).** Building the pages against the golden tests changed three details. The decisions above still stand.
+
+- The site stays **one page with hash routes** (`#tuk`, `#tuk-vault`) instead of separate `/tuk` pages, because the golden tests record those links.
+- The legacy CSS was **copied into one file per page and scoped** with `:where([data-island=…])` instead of CSS Modules, so every rule and its weight stay exactly as before.
+- Drawings are **SVG strings** in `src/art`, and fonts are plain `@font-face` rules (both from Phase 2).

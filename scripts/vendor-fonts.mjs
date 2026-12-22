@@ -13,7 +13,8 @@ import path from 'node:path';
 const DIR = 'tests/fixtures/fonts';
 const har = JSON.parse(fs.readFileSync(path.join(DIR, 'fonts.har'), 'utf8'));
 const fileFor = new Map();
-for (const e of har.log.entries) if (e.response.content._file && !fileFor.has(e.request.url)) fileFor.set(e.request.url, e.response.content._file);
+for (const e of har.log.entries)
+  if (e.response.content._file && !fileFor.has(e.request.url)) fileFor.set(e.request.url, e.response.content._file);
 
 fs.rmSync('public/fonts', { recursive: true, force: true });
 fs.mkdirSync('public/fonts', { recursive: true });

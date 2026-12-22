@@ -14,12 +14,16 @@ Then open http://127.0.0.1:4300. (With Python instead: `python3 -m http.server 8
 
 ## Work on the new app
 
-The new app is not playable yet: its pages are built in Phase 3. To see where it is:
+The new app plays exactly like the original. It still needs a last manual check before launch (see the plan). To play it while you work:
 
     pnpm install
     pnpm dev
 
-Then open http://localhost:3000. `pnpm check` runs lint, typecheck and the unit tests, and `pnpm build` makes the static site in `out/`.
+Then open http://localhost:3000.
+
+- `pnpm check` runs lint, typecheck and the unit tests.
+- `pnpm build` makes the static site in `out/`.
+- `pnpm preview` serves `out/` at http://127.0.0.1:4174.
 
 ## Work on it with Claude Code
 
