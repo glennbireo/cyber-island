@@ -1,0 +1,8 @@
+# Keep LF everywhere so golden files and byte-for-byte tests match on every machine
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.woff2 binary
+*.ttf binary
+*.zip binary
