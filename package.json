@@ -8,6 +8,7 @@
     "node": ">=22"
   },
   "scripts": {
+    "legacy": "node tests/support/static-server.mjs legacy/site 4300",
     "golden": "playwright test",
     "golden:record": "playwright test --update-snapshots=all",
     "golden:fonts": "node tests/support/record-fonts.mjs",

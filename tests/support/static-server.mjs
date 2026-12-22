@@ -32,8 +32,7 @@ const find = (urlPath) => {
   return null;
 };
 
-http
-  .createServer((req, res) => {
+const server = http.createServer((req, res) => {
     const file = find(new URL(req.url, 'http://localhost').pathname);
     if (!file) {
       const notFound = path.join(root, '404.html');
@@ -42,5 +41,9 @@ http
     }
     res.writeHead(200, { 'content-type': types[path.extname(file)] || 'application/octet-stream', 'cache-control': 'no-store' });
     fs.createReadStream(file).pipe(res);
-  })
-  .listen(Number(port), '127.0.0.1', () => console.log(`Serving ${root} at http://127.0.0.1:${port}/`));
+});
+server.on('error', (e) => {
+  console.error(e.code === 'EADDRINUSE' ? `Port ${port} is already in use. Close the other program or pass another port.` : e.message);
+  process.exit(1);
+});
+server.listen(Number(port), '127.0.0.1', () => console.log(`Serving ${root} at http://127.0.0.1:${port}/`));

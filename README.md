@@ -8,9 +8,9 @@ A cyber safety website for children of about 6 to 11. It has 16 mini-games on th
 
 From this folder:
 
-    python3 -m http.server 8000 --directory legacy/site
+    npm run legacy
 
-(On Windows, use `py` instead of `python3`. Without Python, `npx serve legacy/site` also works.) Then open http://localhost:8000. Use a local server like this instead of double-clicking `index.html`, because badges may not carry between pages otherwise.
+Then open http://127.0.0.1:4300. (With Python instead: `python3 -m http.server 8000 --directory legacy/site`, then open http://localhost:8000. On Windows, use `py` instead of `python3`.) Use a local server like this instead of double-clicking `index.html`, because badges may not carry between pages otherwise.
 
 ## Work on it with Claude Code
 
