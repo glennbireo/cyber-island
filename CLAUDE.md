@@ -2,13 +2,23 @@
 
 Cyber safety website for children of about 6 to 11. Plain HTML, CSS and JavaScript. No framework, build step, backend or accounts.
 
+## Rebuild in progress
+
+The site is being rebuilt as a Next.js web app, with no changes to the games. Follow `docs/REBUILD_PLAN.md` phase by phase. Decisions are in `docs/adr/0001-rebuild.md`.
+
+- Work on the `rebuild` branch. `main` and the tag `legacy-html` hold the original site.
+- Design freeze: no game, text or design changes. Put ideas in `docs/IDEAS.md`.
+- The legacy site in `legacy/` is the reference. Don't edit it.
+- The rebuild drops the claude.ai artifact (`window.claude`) download path and moves to a new domain with no badge migration.
+- The rest of this file describes the legacy site. It gets rewritten in the plan's Phase 6.
+
 ## Files
 
-- `site/index.html`: the shell. Island map, promise, certificates, grown-ups page, certificate dialog and PDF code.
-- `site/tuk.html`: Tuk the turtle, safe gaming (6 games: chat, names, vault, trick, switches, secret)
-- `site/koki.html`: Koki the cockatoo, fakes, scams and bullying (5: fake, photo, kind, pond, apps)
-- `site/lulu.html`: Lulu the cuscus, smart habits (5: trail, rumour, circles, balance, bugs)
-- `tests/smoke.py`: Playwright check of links, badges and a certificate PDF.
+- `legacy/site/index.html`: the shell. Island map, promise, certificates, grown-ups page, certificate dialog and PDF code.
+- `legacy/site/tuk.html`: Tuk the turtle, safe gaming (6 games: chat, names, vault, trick, switches, secret)
+- `legacy/site/koki.html`: Koki the cockatoo, fakes, scams and bullying (5: fake, photo, kind, pond, apps)
+- `legacy/site/lulu.html`: Lulu the cuscus, smart habits (5: trail, rumour, circles, balance, bugs)
+- `legacy/tests/smoke.py`: Playwright check of links, badges and a certificate PDF.
 
 ## How it fits together
 
