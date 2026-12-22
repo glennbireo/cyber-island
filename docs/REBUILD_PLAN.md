@@ -164,6 +164,12 @@ Each phase ends with a check. Don't start the next phase until that check passes
 
 **Exit check:** all unit tests are green, and content and reducer text match the golden files exactly.
 
+**Status: done (22 December 2026).** 61 unit tests are green. Lint, typecheck and `pnpm build` are clean. CI (`.github/workflows/ci.yml`) runs the same four checks on push and on pull requests. Breaking a content line and the PDF builder on purpose made the tests fail, so they bite. What changed from the plan, and notes for Phase 3:
+- **Fonts:** self-hosted with plain `@font-face` rules in `src/styles/fonts.css`, not `next/font/local`. The recorded files are split by `unicode-range`, which `next/font/local` can't express, and the goldens were drawn with exactly these files. `scripts/vendor-fonts.mjs` made them from `tests/fixtures/fonts/`. Tuk's page was served a different build of Nunito, so it is kept as the family `Nunito Tuk`, used only inside `[data-island=tuk]`. Add the OFL licence file before launch (see `public/fonts/README.md`).
+- **Art:** the drawings are kept as SVG strings (`src/art`), not React components, so the core and the certificate can use them too. There is still one copy of each, so the "change both copies" rule is gone. Island scenes, heroes and other page-only art move over with their pages in Phase 3.
+- **Games:** `src/core/games/<id>.ts` has `start()` and `act(state, action)` for each game. Each state carries `say` (the character's line) and `fx` (sounds to play, and whether the game was just won). Components play the sounds and award the badge. Bug squad gives a `timeline()`. The component sets the timers and sends `spawn`, `expire` and `finish`.
+- **Certificate:** `pdf.ts` matches all four golden PDFs byte for byte. `layout.ts` holds the wording, positions and the date format, and `paint.ts` draws them on a canvas in the legacy order. Pixel parity with the golden JPEGs can only be checked in a browser, so it is checked in Phase 3 when the dialog is built.
+
 ### Phase 3: Build the web app (large)
 Order: shell first, then the islands one by one, then the certificate.
 
@@ -184,6 +190,7 @@ Order: shell first, then the islands one by one, then the certificate.
 
 ### Phase 4: Final checks (medium)
 - Go through every checkbox in section 2.
+- Run the golden suite in CI. Its screenshots were recorded on Windows, so either run it on a Windows runner or keep CI to text, PDF and play-through checks and run screenshots locally. Never re-record against the new app.
 - Run an axe scan on every route, and fix anything new compared with legacy.
 - Check performance: export size and Lighthouse scores, compared with legacy.
 - Check privacy: no network calls apart from the site's own files. The fonts now load from the site, not Google. No analytics or tracking, as CLAUDE.md requires.

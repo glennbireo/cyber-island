@@ -12,6 +12,15 @@ From this folder:
 
 Then open http://127.0.0.1:4300. (With Python instead: `python3 -m http.server 8000 --directory legacy/site`, then open http://localhost:8000. On Windows, use `py` instead of `python3`.) Use a local server like this instead of double-clicking `index.html`, because badges may not carry between pages otherwise.
 
+## Work on the new app
+
+The new app is not playable yet: its pages are built in Phase 3. To see where it is:
+
+    pnpm install
+    pnpm dev
+
+Then open http://localhost:3000. `pnpm check` runs lint, typecheck and the unit tests, and `pnpm build` makes the static site in `out/`.
+
 ## Work on it with Claude Code
 
 Open a terminal in this folder and run `claude`. It reads `CLAUDE.md` for how the site works.
