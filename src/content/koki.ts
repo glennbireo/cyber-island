@@ -183,3 +183,12 @@ export const APPS: { name: string; asks: { what: string; allow: boolean; why: st
     ],
   },
 ];
+
+/** Real or fake?: the three checks, in the order of each post's `checks` answers */
+export const FAKE_CHECKS = ['Who posted it?', 'Do others say so?', 'Look or listen closely'] as const;
+
+/** Kindness crew: how Mia looks, from mood 0 to 4 */
+export const MIA_MOODS = ['very sad', 'sad', 'a bit better', 'better', 'happy'] as const;
+
+/** Kindness crew: what Mia says at the end */
+export const MIA_THANKS = { who: 'Mia', text: 'Thank you for sticking up for me. Want to draw together?' };

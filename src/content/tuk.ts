@@ -135,3 +135,9 @@ export const SECRET: { happens: string; nova: string; right: string; wrong: stri
     wrongReply: 'Sending something will not make it stop. You owe Nova nothing, whatever you were given.',
   },
 ];
+
+/** The secret friend: what the scene shows once the child has told a grown-up */
+export const SECRET_ENDING = [
+  'You told a grown-up. They listened, said "I\'m glad you told me", and helped you block and report Nova.',
+  'Who could you tell? Think of three grown-ups you trust.',
+];
