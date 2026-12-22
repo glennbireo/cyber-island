@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyber Islands</title>
+<meta name="claude:search" content="A bright website where children learn cyber awareness and online safety by playing 16 mini-games on three cartoon islands: Tuk the turtle teaches safe gaming, Koki the cockatoo teaches spotting fakes, scams and bullying, and Lulu the cuscus teaches smart online habits. It has an island map, badges, printable PDF certificates for each island and a corner with lesson plans for teachers and parents.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Nunito:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#0fb3d1,#083a5e);--ink:light-dark(#0c2a4a,#f2fbff);--deep:#0c2a4a;--sun:#ffd23f;--hot:#ff5c4d;--head:"Titan One","Arial Black",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}body{margin:0;display:flex;flex-direction:column;background:var(--sea);color:var(--ink);font:600 18px/1.5 Nunito,"Trebuchet MS",sans-serif;overflow:hidden}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(36px,5.400vw,52px)}h2{font-size:clamp(28px,4vw,42px)}h3{font-size:22px}
+p{margin:0;max-width:64ch}svg{display:block;max-width:100%}a{color:inherit}
+button{font:800 17px/1.250 Nunito,sans-serif;min-height:48px;padding:11px 20px;border:0;border-radius:16px;background:var(--sun);color:var(--deep);box-shadow:0 5px 0 #b98600;cursor:pointer}
+:focus-visible{outline:4px solid var(--hot);outline-offset:3px}
+.view{flex:1;overflow-y:auto;overflow-x:hidden}.pad{padding:clamp(30px,5vw,64px) max(5vw,16px)}.in{max-width:1180px;margin:auto;display:grid;gap:24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"><symbol id="lulu" viewBox="0 0 120 120"><circle cx="24" cy="28" r="16" fill="#c96a24"/><circle cx="96" cy="28" r="16" fill="#c96a24"/><circle cx="25" cy="30" r="8" fill="#ffb9a8"/><circle cx="95" cy="30" r="8" fill="#ffb9a8"/><path d="M60 14c34 0 50 24 50 52s-20 48-50 48-50-20-50-48 16-52 50-52z" fill="#f0964a"/><path d="M12 78c4 24 22 36 48 36s44-12 48-36q-48 24-96 0z" fill="#d97a2e"/><path d="M60 14q-8 24 0 44 8-20 0-44z" fill="#c96a24"/><ellipse cx="60" cy="88" rx="28" ry="21" fill="#fff1d9"/><circle cx="36" cy="60" r="18" fill="#fff"/><circle cx="84" cy="60" r="18" fill="#fff"/><circle cx="38" cy="61" r="12" fill="#1f1a4d"/><circle cx="82" cy="61" r="12" fill="#1f1a4d"/><circle cx="42" cy="56" r="4" fill="#fff"/><circle cx="86" cy="56" r="4" fill="#fff"/><path d="M51 78q9-6 18 0-3 9-9 9t-9-9z" fill="#e5566e"/><path d="M48 94q6 6 12-1 6 7 12 1" fill="none" stroke="#1f1a4d" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="tuk" viewBox="0 0 120 120"><path d="M60 8c36 0 48 24 48 52S88 114 60 114 12 88 12 60 24 8 60 8z" fill="#5ed17a"/><path d="M14 74q46 26 92 0c-5 25-23 40-46 40S19 99 14 74z" fill="#35a857"/><path d="M30 26q10-11 26-11" fill="none" stroke="#c9f7cf" stroke-width="6" stroke-linecap="round"/><circle cx="40" cy="54" r="16" fill="#fff"/><circle cx="80" cy="54" r="16" fill="#fff"/><circle cx="43" cy="56" r="9" fill="#0d2340"/><circle cx="77" cy="56" r="9" fill="#0d2340"/><circle cx="46" cy="52" r="3" fill="#fff"/><circle cx="80" cy="52" r="3" fill="#fff"/><path d="M42 84q18 15 36 0" fill="none" stroke="#0d2340" stroke-width="5" stroke-linecap="round"/><ellipse cx="25" cy="76" rx="7" ry="5" fill="#ff9a8a"/><ellipse cx="95" cy="76" rx="7" ry="5" fill="#ff9a8a"/></symbol>
+<symbol id="koki" viewBox="0 0 120 120"><path d="M58 40Q34 20 38 2q14 6 20 20Q62 4 80 0q2 16-6 26 14-8 26-2-8 16-30 20z" fill="#ffd23f"/><path d="M58 40Q50 20 38 2q14 6 20 20z" fill="#f0a800"/><path d="M60 28c32 0 46 22 46 46s-18 42-46 42-46-18-46-42 14-46 46-46z" fill="#fff"/><path d="M14 78c2 22 20 38 46 38s44-16 46-38q-46 28-92 0z" fill="#d9d3ee"/><circle cx="36" cy="66" r="13" fill="#bfe8ff"/><circle cx="84" cy="66" r="13" fill="#bfe8ff"/><circle cx="38" cy="67" r="8" fill="#241046"/><circle cx="82" cy="67" r="8" fill="#241046"/><circle cx="41" cy="64" r="3" fill="#fff"/><circle cx="85" cy="64" r="3" fill="#fff"/><path d="M44 74q16-12 32 0 0 18-16 30-16-12-16-30z" fill="#4a3f63"/><path d="M50 74q8-6 16-4" fill="none" stroke="#8d80ad" stroke-width="4" stroke-linecap="round"/></symbol></defs></svg>
+<style>
+body>header{background:var(--deep);color:#fff;padding:6px max(3vw,12px);display:flex;align-items:center;gap:6px;flex:none}
+body>header a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;border-radius:12px;font-weight:800;font-size:16px;white-space:nowrap}body>header a[aria-current]{background:#ffd23f;color:var(--deep)}
+#logo{font:400 21px/1 var(--head);margin-right:auto;gap:8px;padding-left:4px}#logo[aria-current]{background:none;color:#fff}
+@media(max-width:520px){#logo span{display:none}body>header a{padding:0 10px}}
+</style>
+<header><a id="logo" href="#home" aria-label="Cyber Islands home"><svg width="38" height="34" viewBox="0 0 38 34" aria-hidden="true"><ellipse cx="19" cy="27" rx="17" ry="6" fill="#ffe08a"/><path d="M18 26q-1-10 4-17" stroke="#a8683a" stroke-width="4" fill="none"/><path d="M22 9Q12 2 5 11q9-3 17-2zM22 9q8-8 14 1-8-2-14-1zM22 9q2 8-4 12-2-8 4-12z" fill="#3ccb7f"/></svg><span>Cyber Islands</span></a><a href="#tuk">Tuk</a><a href="#koki">Koki</a><a href="#lulu">Lulu</a><a href="#grown-ups">Grown-ups</a></header>
+
+<main class="view" id="home">
+<style>
+#map{position:relative;overflow:hidden;padding-bottom:clamp(40px,6vw,80px);background:var(--sea)}#map .in{position:relative;z-index:1}
+.waves{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+#isles{display:grid;gap:18px 26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.isle{display:grid;justify-items:center;gap:12px;text-align:center;align-content:start}.isle>a:first-child{display:block;width:100%;max-width:390px;text-decoration:none;border-radius:40px}
+.isle .bobs{animation:b 2.600s ease-in-out infinite alternate}@keyframes b{to{transform:translateY(-10px)}}
+.isle h2{font-size:28px}.isle h2 a{text-decoration:none}.links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.links a{background:var(--deep);color:#fff;border-radius:14px;padding:10px 14px;text-decoration:none;font-size:16px;font-weight:800;line-height:1.300;min-height:44px}.links .done{background:var(--sun);color:var(--deep)}
+</style>
+<section id="map" class="pad"><svg class="waves" viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true"><path d="M0 250q125-50 250 0t250 0 250 0 250 0v550H0z" style="fill:light-dark(#0aa0c4,#0a3252)"/><path d="M0 500q125 50 250 0t250 0 250 0 250 0v300H0z" style="fill:light-dark(#19c2d2,#0c446a)"/></svg>
+<div class="in"><h1>Explore the islands. Become a cyber hero.</h1><p>Play 16 games with Tuk, Koki and Lulu. Learn how to play safely, spot tricks and build smart habits online.</p><div id="isles"></div></div></section>
+<style>#promise{background:light-dark(#ff5c4d,#7e221a);color:light-dark(#0c2a4a,#fff0ee)}#promise ol{margin:0;padding:0;list-style:none;display:grid;gap:20px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}#promise b{display:block;font:400 22px/1.200 var(--head)}</style>
+<section id="promise" class="pad"><div class="in"><h2>The islanders' promise</h2><ol><li><b>I keep private things private</b>My name, school, address, photos and passwords stay with my family.</li><li><b>I think before I click</b>If it rushes, scares or tempts me, I stop.</li><li><b>I am kind online</b>I treat people as I would face to face.</li><li><b>I tell a grown-up</b>If something feels wrong, I ask for help, even if I made a mistake.</li></ol></div></section>
+<style>
+#award{background:light-dark(#ffd23f,#5e4900);color:light-dark(#0c2a4a,#fff6d6)}#certs{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}#certs article{background:#fff;color:#0c2a4a;border-radius:22px;padding:20px;display:grid;gap:12px;justify-items:center;text-align:center;align-content:space-between}#certs svg{width:84px;height:84px}#certs .trio{display:flex}#certs .trio svg{width:60px;height:60px;margin-top:12px}
+.meter{height:16px;border-radius:8px;background:#0c2a4a22;width:100%;overflow:hidden}.meter div{height:100%;background:#0c8f6a}#certs button{background:#0c2a4a;color:#fff;box-shadow:0 5px 0 #0005}#certs button:disabled{background:#d5dbe2;color:#4a5a6b;box-shadow:none;cursor:default}
+</style>
+<section id="award" class="pad"><div class="in"><h2>Your certificates</h2><p id="count"></p><div id="certs"></div></div></section>
+</main>
+
+<div id="frames" hidden></div>
+<style>#frames{flex:1;position:relative}#frames iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#adults{background:light-dark(#fff,#0c2238)}#adults .in{gap:44px}#adults section{display:grid;gap:14px}.cols{display:grid;gap:24px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}.cols ul,#adults ol{margin:0;padding-left:22px;display:grid;gap:8px}.time{display:grid;gap:8px}.time div{display:grid;grid-template-columns:minmax(76px,var(--w)) minmax(0,1fr);gap:14px;align-items:center}.time b{background:var(--c);color:#0c2a4a;border-radius:12px;padding:10px 12px;white-space:nowrap}#adults dl{margin:0;display:grid;gap:10px}#adults dt{font-weight:800}#adults dd{margin:0}</style>
+<main class="view" id="adults" hidden><div class="pad"><div class="in">
+<section><h1>For teachers and parents</h1><p>Cyber Islands is for children of about 6 to 11. Younger children will need help with reading. Each game takes only a few minutes, so one or two are enough for a session.</p></section>
+<section><h2>What each island teaches</h2><div class="cols" id="skills"></div></section>
+<section><h2>A 30-minute lesson</h2><p>This works with one shared screen. Swap in any game.</p><div class="time"><div style="--w:18%;--c:#ffd23f"><b>5 min</b><span>Ask what games, apps and websites the children enjoy. Listen without judging.</span></div><div style="--w:36%;--c:#5fe0c8"><b>10 min</b><span>Play one game together. Let the class vote on every choice.</span></div><div style="--w:36%;--c:#ff9d92"><b>10 min</b><span>In pairs, children act out what they would say or do in a similar situation.</span></div><div style="--w:18%;--c:#9fd4ff"><b>5 min</b><span>Each child names three grown-ups they could tell. Read the promise together, then hand out certificates.</span></div></div></section>
+<section><h2>Good questions to ask</h2><div class="cols"><ul><li>How could you tell it was a trick?</li><li>What would make it hard to say no?</li><li>What would you say to a friend this happened to?</li></ul><ul><li>Which grown-ups would you tell, and how would you start?</li><li>What is something you'd never share in a game?</li><li>When do you find it hard to stop playing?</li></ul></div></section>
+<section><h2>If a child tells you something</h2><ol><li>Stay calm. Say, "I'm glad you told me. It isn't your fault."</li><li>Listen, and don't take the device away as a punishment. Fear of losing it can stop children telling you.</li><li>Save messages and player names, then block and report the account. If a message includes sexual images of a child, don't copy or share them. Contact the police.</li><li>Get help from the school, a helpline or the police if someone is threatening or trying to meet a child.</li></ol></section>
+<section><h2>Help and settings</h2><div class="cols"><dl><dt>In danger right now</dt><dd>Call your local emergency number.</dd><dt>Papua New Guinea</dt><dd>1-Tok Kaunselin Helpim Lain, a free 24-hour helpline: 7150 8000</dd><dt>Other countries</dt><dd><a href="https://findahelpline.com">findahelpline.com</a></dd></dl><dl><dt>Roblox</dt><dd><a href="https://about.roblox.com/en-au/parental-controls">Parental controls</a></dd><dt>Minecraft</dt><dd><a href="https://www.internetmatters.org/parental-controls/entertainment-search-engines/minecraft/">Family settings guide</a></dd><dt>Other games and apps</dt><dd><a href="https://www.esafety.gov.au/parents/issues-and-advice/gaming">eSafety gaming advice</a></dd></dl></div></section>
+<section><h2>Privacy</h2><p>There are no accounts, ads or chat. Badges are saved only in this browser. A name typed for a certificate is used only to draw it. It isn't saved or sent anywhere. This site isn't made or approved by any game company.</p><p><button id="wipe">Clear all badges</button> <span id="wiped" role="status"></span></p></section>
+</div></div></main>
+
+<style>
+#cd{border:0;border-radius:26px;padding:clamp(16px,3vw,28px);width:min(760px,calc(100vw - 20px));max-height:calc(100dvh - 20px);background:light-dark(#fff,#12314f);color:var(--ink);overflow:auto}#cd::backdrop{background:#0c2a4acc}#cd[open]{display:grid;gap:14px}
+#cd label{font-weight:800;display:block;margin-bottom:10px}#nm{font:800 20px Nunito,sans-serif;width:100%;min-height:52px;padding:8px 16px;border-radius:14px;border:3px solid #0a86a3;background:#fff;color:#0c2a4a}#cd img{width:100%;border-radius:10px;border:1px solid #0003;display:block;aspect-ratio:1169/827;background:#fff}#cd small{font-size:16px}
+#cd .row{display:flex;flex-wrap:wrap;gap:12px}#cd button:disabled{opacity:.5;cursor:default}#cx{background:light-dark(#e3eef5,#24486b);color:var(--ink);box-shadow:0 5px 0 #0003}
+</style>
+<dialog id="cd" aria-labelledby="ct"><h2 id="ct"></h2><div><label for="nm">What name should go on your certificate?</label><input id="nm" maxlength="28" autocomplete="off" spellcheck="false" placeholder="First name or nickname"></div><small>Your name stays on this screen. It isn't saved or sent. Don't post your certificate online if it shows your real name.</small><img id="ci" alt="Preview of your certificate"><p id="cs" role="status"></p><div class="row"><button id="cp">Save as PDF</button><button id="cx">Close</button></div></dialog>
+
+<script>{
+const $=i=>document.getElementById(i);
+const I={tuk:{n:'Tuk',t:"Tuk's gaming reef",key:'tuk-shields',sym:'tuk',about:'Staying safe in online games',c:['#7fe08f','#35a857'],g:{chat:['Chat patrol','Spotting unsafe messages'],names:['Name fixer','Safe player names'],vault:['Vault builder','Strong passwords'],trick:['Trick spotter','Free gem scams'],switches:['Shield switches','Privacy settings'],secret:['The secret friend','Grooming warning signs']}},
+koki:{n:'Koki',t:"Koki's lookout",key:'koki-feathers',sym:'koki',about:'Spotting fakes, scams and unkindness',c:['#ff9bbd','#e0527f'],g:{fake:['Real or fake?','Checking pictures, videos and voices'],photo:['Photo detective','Hiding clues in photos'],kind:['Kindness crew','Helping when someone is bullied'],pond:['Phish pond','Scam messages'],apps:['App gatekeeper','App permissions']}},
+lulu:{n:'Lulu',t:"Lulu's treehouse",key:'lulu-leaves',sym:'lulu',about:'Smart habits and healthy screen time',c:['#b3a4ff','#7a64e6'],g:{trail:['Footprint trail','What posts reveal'],rumour:['Rumour stopper','Checking before passing it on'],circles:['Trust circles','Who to share with'],balance:['Balance the day','Healthy screen time'],bugs:['Bug squad','Keeping devices safe']}}};
+const got={};for(const k in I){got[k]=[];try{got[k]=(JSON.parse(localStorage.getItem(I[k].key))||[]).filter(g=>I[k].g[g])}catch(e){}}
+const palm=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0q-6-50 14-92" stroke="#a8683a" stroke-width="13" fill="none"/><path d="M14-92q-40-32-70 10 36-14 70-10zM14-92q34-38 70 2-36-8-70-2zM14-92q-8-38-44-40 22 16 44 40zM14-92q20 28 8 60-20-26-8-60z" fill="#1fae6b"/></g>`;
+const tally=k=>k=='all'?[Object.values(got).flat().length,Object.values(I).reduce((a,v)=>a+Object.keys(v.g).length,0)]:[got[k].length,Object.keys(I[k].g).length];
+const draw=()=>{$('isles').innerHTML=Object.entries(I).map(([k,v])=>`<article class="isle"><a href="#${k}" aria-label="Go to ${v.t}"><svg viewBox="0 0 390 290" aria-hidden="true"><ellipse cx="195" cy="248" rx="188" ry="38" fill="#fff" opacity=".35"/><path d="M22 240q30-52 96-52 40-32 92-24 60-6 90 28 56 6 70 48-70 34-174 34T22 240z" fill="#ffe08a"/><path d="M22 240q80 26 174 24t174-24q-70 34-174 34T22 240z" fill="#e8b95a"/><path d="M76 206q36-62 118-62t122 62q-120 28-240 0z" fill="${v.c[0]}"/><path d="M76 206q120 28 240 0-6-12-14-22-110 24-216 0-6 10-10 22z" fill="${v.c[1]}"/>${palm(74,216,1)}${palm(322,218,.85)}<g class="bobs"><use href="#${v.sym}" x="112" y="14" width="172" height="172"/></g></svg></a>
+<h2><a href="#${k}">${v.t}</a></h2><p>${v.about}. ${got[k].length} of ${Object.keys(v.g).length} badges won.</p><div class="links">${Object.entries(v.g).map(([g,x])=>`<a class="${got[k].includes(g)?'done':''}" href="#${k}-${g}">${x[0]}</a>`).join('')}</div></article>`).join('');
+const n=got.tuk.length+got.koki.length+got.lulu.length;$('count').textContent=n==16?'You won all 16 games. Amazing! You can now get your Cyber Hero certificate too.':`You have won ${n} of 16 games. Finish an island to unlock its certificate. Finish all three to become a Cyber Hero.`;
+$('certs').innerHTML=[...Object.keys(I),'all'].map(k=>{const [w,t]=tally(k);return`<article>${k=='all'?'<div class="trio">'+Object.keys(I).map(x=>`<svg aria-hidden="true"><use href="#${x}"/></svg>`).join('')+'</div>':`<svg aria-hidden="true"><use href="#${k}"/></svg>`}<h3>${k=='all'?'Cyber Hero':I[k].t}</h3><p>${w} of ${t} games won</p><div class="meter"><div style="width:${w/t*100}%"></div></div><button data-c="${k}" ${w<t?'disabled':''}>${w<t?'Locked':'Get certificate'}</button></article>`}).join('')};
+$('skills').innerHTML=Object.values(I).map(v=>`<div><h3>${v.t}</h3><ul style="margin-top:10px">${Object.values(v.g).map(x=>`<li><b>${x[0].replace("?","")}:</b> ${x[1].toLowerCase()}</li>`).join('')}</ul></div>`).join('');
+
+draw();
+
+// certificates: drawn on a canvas, then wrapped in a one-page A4 PDF
+let cur='',pdf=null,job=0,saver;const own=!window.claude;const help='To keep it, press and hold the picture (or right-click it) and choose Save image. Then ask a grown-up to print it.';
+const dl=own?Promise.resolve(null):window.claude.use('downloads').catch(()=>null);dl.then(x=>{saver=x;if(!own&&!x){$('cp').hidden=true;$('cs').textContent=help}});
+const sprite=id=>new Promise(r=>{const m=new Image();m.onload=()=>r(m);m.onerror=()=>r(null);m.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 120 120">${$(id).innerHTML}</svg>`)});
+const L={tuk:['#7fe08f','staying safe in online games','spotting unsafe messages, strong passwords, scams and privacy settings'],koki:['#ff9bbd','spotting fakes, scams and unkindness','checking what is real, protecting photos and helping a friend'],lulu:['#b3a4ff','building smart online habits','managing footprints, stopping rumours and balancing screen time'],all:['#ffd23f','completing all 16 games on the Cyber Islands','safe gaming, spotting tricks, kindness and smart habits']};
+const paint=async()=>{const me=++job,k=cur,nm=$('nm').value.trim().replace(/\s+/g,' ');pdf=null;$('cp').disabled=true;
+await Promise.all(['40px "Titan One"','800 20px Nunito'].map(f=>Promise.race([document.fonts.load(f).catch(()=>0),new Promise(r=>setTimeout(r,2500))])));
+const ids=k=='all'?Object.keys(I):[k],pics=await Promise.all(ids.map(sprite));if(me!=job)return;
+const c=document.createElement('canvas');c.width=2338;c.height=1654;const x=c.getContext('2d');x.scale(2,2);const [col,did,skills]=L[k],T='"Titan One","Arial Black",sans-serif',N='Nunito,"Trebuchet MS",sans-serif';
+const box=(a,b,w,h,r,f)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fillStyle=f;x.fill()};
+const fit=(t,y,size,font,color,max)=>{x.fillStyle=color;x.textAlign='center';do{x.font=font(size);size-=2}while(x.measureText(t).width>max&&size>14);x.fillText(t,584.5,y)};
+x.fillStyle='#0fb3d1';x.fillRect(0,0,1169,827);
+x.fillStyle='#0aa0c4';x.beginPath();x.moveTo(0,300);for(let i=0;i<=1169;i+=10)x.lineTo(i,300+22*Math.sin(i/95));x.lineTo(1169,827);x.lineTo(0,827);x.fill();
+box(38,38,1093,751,34,'#fff');x.setLineDash([16,10]);x.lineWidth=5;x.strokeStyle='#ff5c4d';x.beginPath();x.roundRect(56,56,1057,715,24);x.stroke();x.setLineDash([]);
+x.save();x.beginPath();x.roundRect(58,58,1053,711,22);x.clip();x.fillStyle=col;x.beginPath();x.moveTo(58,700);x.quadraticCurveTo(300,640,584,694);x.quadraticCurveTo(860,740,1111,672);x.lineTo(1111,770);x.lineTo(58,770);x.fill();x.restore();
+const s=ids.length>1?118:150;pics.forEach((p,i)=>{if(p)x.drawImage(p,584.5-ids.length*s/2+i*s,78,s,s)});
+fit('Cyber Islands',262,26,z=>`${z}px ${T}`,'#0a6f88',900);
+fit(k=='all'?'Cyber Hero Certificate':'Certificate of Achievement',322,54,z=>`${z}px ${T}`,'#0c2a4a',980);
+fit('This certificate is proudly awarded to',372,24,z=>`800 ${z}px ${N}`,'#0c2a4a',900);
+if(nm)fit(nm,456,72,z=>`${z}px ${T}`,'#c42f22',900);x.fillStyle='#0c2a4a';x.fillRect(254,480,661,3);
+fit('for '+did,526,27,z=>`800 ${z}px ${N}`,'#0c2a4a',960);
+fit(k=='all'?'on all three islands: '+skills:`at ${I[k].t}, learning about`,562,21,z=>`600 ${z}px ${N}`,'#0c2a4a',960);if(k!='all')fit(skills,590,21,z=>`600 ${z}px ${N}`,'#0c2a4a',960);
+x.fillStyle='#0c2a4a';x.fillRect(150,662,270,2);x.fillRect(749,662,270,2);x.textAlign='center';x.font=`800 20px ${N}`;x.fillText(new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}),285,652);
+x.font=`800 17px ${N}`;x.fillText('Date',285,686);x.fillText('Teacher, parent or carer',884,686);
+x.save();x.translate(584.5,664);x.fillStyle='#ff5c4d';x.beginPath();for(let i=0;i<32;i++){const r=i%2?46:54,a=i*Math.PI/16;x.lineTo(r*Math.cos(a),r*Math.sin(a))}x.fill();x.fillStyle='#ffd23f';x.beginPath();x.arc(0,0,37,0,7);x.fill();x.fillStyle='#fff';x.strokeStyle='#0c2a4a';x.lineWidth=3;x.beginPath();for(let i=0;i<10;i++){const r=i%2?11:25,a=i*Math.PI/5-Math.PI/2;x.lineTo(r*Math.cos(a),r*Math.sin(a))}x.closePath();x.fill();x.stroke();x.restore();
+const url=c.toDataURL('image/jpeg',.92);$('ci').src=url;$('ci').alt=nm?`Certificate for ${nm}`:'Preview of your certificate without a name';if(!nm)return;
+const jpg=Uint8Array.from(atob(url.split(',')[1]),q=>q.charCodeAt(0)),enc=new TextEncoder(),parts=[],off=[];let len=0;const put=d=>{const u=typeof d=='string'?enc.encode(d):d;parts.push(u);len+=u.length},obj=(n,d)=>{off[n]=len;put(`${n} 0 obj\n`);[].concat(d).forEach(put);put('\nendobj\n')};
+const draw2='q 841.89 0 0 595.28 0 0 cm /Im Do Q';put('%PDF-1.4\n');obj(1,'<</Type/Catalog/Pages 2 0 R>>');obj(2,'<</Type/Pages/Kids[3 0 R]/Count 1>>');obj(3,'<</Type/Page/Parent 2 0 R/MediaBox[0 0 841.89 595.28]/Resources<</XObject<</Im 4 0 R>>>>/Contents 5 0 R>>');
+obj(4,[`<</Type/XObject/Subtype/Image/Width 2338/Height 1654/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${jpg.length}>>\nstream\n`,jpg,'\nendstream']);obj(5,`<</Length ${draw2.length}>>\nstream\n${draw2}\nendstream`);
+const at=len;put('xref\n0 6\n0000000000 65535 f \n'+[1,2,3,4,5].map(n=>String(off[n]).padStart(10,'0')+' 00000 n \n').join('')+`trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n${at}\n%%EOF`);
+pdf=new Blob(parts,{type:'application/pdf'});$('cp').disabled=false};
+const openCert=k=>{const[w,t]=tally(k);if(w<t||$('cd').open)return;cur=k;$('ct').textContent=k=='all'?'You are a Cyber Hero!':`You finished ${I[k].t}!`;$('cs').textContent=$('cp').hidden?help:'';$('ci').removeAttribute('src');$('cd').showModal();$('nm').focus();paint()};
+let tm;$('nm').oninput=()=>{$('cp').disabled=true;clearTimeout(tm);tm=setTimeout(paint,250)};
+$('cx').onclick=()=>$('cd').close();$('cd').onclose=()=>{const k=cur;if(k!='all'){const[w,t]=tally('all');if(w>=t&&!heroShown){heroShown=true;openCert('all')}}};let heroShown=false;
+$('certs').onclick=e=>{const b=e.target.closest('[data-c]');if(b)openCert(b.dataset.c)};
+$('cp').onclick=async()=>{if(!pdf)return;const filename=`Cyber Islands certificate - ${cur=='all'?'Cyber Hero':I[cur].n}.pdf`;
+if(own){const a=document.createElement('a');a.href=URL.createObjectURL(pdf);a.download=filename;a.click();$('cs').textContent='Your PDF is in your downloads. Open it to print.';return}
+$('cs').textContent='Getting your PDF ready...';const d=saver||await dl;if(!d){$('cs').textContent=help;return}
+try{await d.save({filename,data:pdf});$('cs').textContent='Saved! Open the PDF to print your certificate.'}catch(e){$('cs').textContent=e.code=='declined'?'It was not saved. Tap Save as PDF when you are ready.':e.code=='rate_limited'?'Please wait a moment, then try again.':'The PDF could not be saved here. '+help}};
+
+const F={},ready={};
+const route=()=>{const h=location.hash.slice(1),i=h.indexOf('-'),adult=h=='grown-ups',k=adult?'':i<0?h:h.slice(0,i),g=i<0?'':h.slice(i+1),isle=Object.hasOwn(I,k);
+$('home').hidden=isle||adult;$('adults').hidden=!adult;$('frames').hidden=!isle;
+document.querySelectorAll('body>header a').forEach(a=>{const on=a.hash=='#'+(adult?'grown-ups':isle?k:'home');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+if(!isle)return;
+if(!F[k]){const f=F[k]=document.createElement('iframe');f.title=I[k].t;f.src=k+'.html';f.dataset.go=g;f.onload=()=>{ready[k]=1;if(f.dataset.go)f.contentWindow.postMessage({go:f.dataset.go},'*')};$('frames').append(f)}
+else if(g){F[k].dataset.go=g}
+for(const x in F)F[x].hidden=x!=k;
+if(g&&ready[k])F[k].contentWindow.postMessage({go:g},'*')};
+addEventListener('hashchange',route);
+// a tap on the same link again should still work
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash==location.hash)route()});
+addEventListener('message',e=>{const d=e.data;if(!d||!Object.hasOwn(I,d.cyber)||!F[d.cyber]||e.source!==F[d.cyber].contentWindow)return;const k=d.cyber;if(d.cert)return openCert(k);if(!Array.isArray(d.won))return;const full=()=>{const[w,t]=tally(k);return w>=t},was=full();got[k]=d.won.filter(g=>Object.hasOwn(I[k].g,g));draw();
+// finishing the last game asks for a name, after a moment to read the result
+if(!was&&full())setTimeout(()=>{if(!$('frames').hidden&&!F[k]?.hidden)openCert(k)},2600)});
+$('wipe').onclick=()=>{for(const k in I){got[k]=[];try{localStorage.removeItem(I[k].key)}catch(e){}if(F[k]){F[k].remove();delete F[k];delete ready[k]}}draw();$('wiped').textContent='All badges cleared.'};
+route();
+}</script>
+</body>
+</html>
