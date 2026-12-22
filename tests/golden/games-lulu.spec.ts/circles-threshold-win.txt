@@ -1,0 +1,111 @@
+## 1. start
+badges: none
+- paragraph: Card 1 of 7. What is the biggest circle that is safe?
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Your password" [level=3]
+- button "Family and trusted adults"
+- button "Real-life friends"
+- button "Anyone online"
+
+## 2. card 1: wrong, "Anyone online"
+badges: none
+- paragraph: That's too far. Only your parent or carer should know it. Friends don't need it.
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Your password" [level=3]
+- button "Next card"
+
+## 3. "Next card"
+badges: none
+- paragraph: Card 2 of 7. What is the biggest circle that is safe?
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Your home address" [level=3]
+- button "Family and trusted adults"
+- button "Real-life friends"
+- button "Anyone online"
+
+## 4. card 2: wrong, "Anyone online"
+badges: none
+- paragraph: That's too far. Let your family decide who gets it.
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Your home address" [level=3]
+- button "Next card"
+
+## 5. "Next card"
+badges: none
+- paragraph: Card 3 of 7. What is the biggest circle that is safe?
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Something that worries you" [level=3]
+- button "Family and trusted adults"
+- button "Real-life friends"
+- button "Anyone online"
+
+## 6. card 3: right, "Family and trusted adults"
+badges: none
+- paragraph: Spot on! A trusted grown-up can really help. Start with someone you feel safe with.
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Something that worries you" [level=3]
+- button "Next card"
+
+## 7. "Next card"
+badges: none
+- paragraph: Card 4 of 7. What is the biggest circle that is safe?
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "When and where your party is" [level=3]
+- button "Family and trusted adults"
+- button "Real-life friends"
+- button "Anyone online"
+
+## 8. card 4: right, "Real-life friends"
+badges: none
+- paragraph: Spot on! Invite people you know in real life, after asking your family.
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "When and where your party is" [level=3]
+- button "Next card"
+
+## 9. "Next card"
+badges: none
+- paragraph: Card 5 of 7. What is the biggest circle that is safe?
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Where your team is meeting to practise" [level=3]
+- button "Family and trusted adults"
+- button "Real-life friends"
+- button "Anyone online"
+
+## 10. card 5: right, "Real-life friends"
+badges: none
+- paragraph: Spot on! Your teammates need to know. Strangers do not.
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Where your team is meeting to practise" [level=3]
+- button "Next card"
+
+## 11. "Next card"
+badges: none
+- paragraph: Card 6 of 7. What is the biggest circle that is safe?
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Your high score" [level=3]
+- button "Family and trusted adults"
+- button "Real-life friends"
+- button "Anyone online"
+
+## 12. card 6: right, "Anyone online"
+badges: none
+- paragraph: Spot on! Show it off! It gives nothing away.
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "Your high score" [level=3]
+- button "Next card"
+
+## 13. "Next card"
+badges: none
+- paragraph: Card 7 of 7. What is the biggest circle that is safe?
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "A robot you drew" [level=3]
+- button "Family and trusted adults"
+- button "Real-life friends"
+- button "Anyone online"
+
+## 14. card 7: right, "Anyone online"
+badges: circles
+- paragraph: Spot on! Great to share. Just leave your real name off it.
+- 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+- heading "A robot you drew" [level=3]
+- button "5 out of 7. Play again"

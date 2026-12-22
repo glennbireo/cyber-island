@@ -1,0 +1,115 @@
+## 1. start
+badges: none
+- paragraph: What will you do first thing in the morning?
+- text: Early morning Empty Late morning Empty Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+
+## 2. pick "Gaming"
+badges: none
+- paragraph: Next is late morning. What will you do?
+- text: Early morning Gaming Late morning Empty Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 3. pick "Play outside"
+badges: none
+- paragraph: Next is midday. What will you do?
+- text: Early morning Gaming Late morning Play outside Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 4. pick "Read or learn"
+badges: none
+- paragraph: Next is afternoon. What will you do?
+- text: Early morning Gaming Late morning Play outside Midday Read or learn Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 5. pick "Help at home"
+badges: none
+- paragraph: Next is evening. What will you do?
+- text: Early morning Gaming Late morning Play outside Midday Read or learn Afternoon Help at home Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 6. pick "Friends or family"
+badges: none
+- paragraph: Next is before bed. What will you do?
+- text: Early morning Gaming Late morning Play outside Midday Read or learn Afternoon Help at home Evening Friends or family Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 7. pick "Quiet rest"
+badges: none
+- paragraph: Your day is full. Shall we check it?
+- text: Early morning Gaming Late morning Play outside Midday Read or learn Afternoon Help at home Evening Friends or family Before bed Quiet rest
+- button "Gaming" [disabled]
+- button "Play outside" [disabled]
+- button "Read or learn" [disabled]
+- button "Help at home" [disabled]
+- button "Friends or family" [disabled]
+- button "Quiet rest" [disabled]
+- list
+- button "Check my day"
+- button "Undo"
+
+## 8. "Check my day"
+badges: balance
+- paragraph: What a great day! You had fun, and you'll sleep well too.
+- text: Early morning Gaming Late morning Play outside Midday Read or learn Afternoon Help at home Evening Friends or family Before bed Quiet rest
+- button "Gaming" [disabled]
+- button "Play outside" [disabled]
+- button "Read or learn" [disabled]
+- button "Help at home" [disabled]
+- button "Friends or family" [disabled]
+- button "Quiet rest" [disabled]
+- list
+- button "Plan another day"
+
+## 9. "Plan another day"
+badges: balance
+- paragraph: What will you do first thing in the morning?
+- text: Early morning Empty Late morning Empty Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list

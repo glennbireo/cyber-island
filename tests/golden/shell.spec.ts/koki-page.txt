@@ -1,0 +1,74 @@
+- main:
+  - heading "Look twice. Click once." [level=1]
+  - paragraph: Koki the cockatoo sees everything from up high. Learn to spot fakes, hide clues, stop scams and stand up for a friend. There are five games and five golden feathers.
+  - navigation "Games":
+    - link "Real or fake?":
+      - /url: "#fake"
+    - link "Photo detective":
+      - /url: "#photo"
+    - link "Kindness crew":
+      - /url: "#kind"
+    - link "Phish pond":
+      - /url: "#pond"
+    - link "App gatekeeper":
+      - /url: "#apps"
+  - img "Koki, a white cockatoo with a yellow crest, looking through a magnifying glass on a branch"
+  - heading "Real or fake?" [level=2]
+  - paragraph: Computers can now make pictures, videos and voices that look and sound real. Do at least two checks, then decide.
+  - text: "Remember: check before you share"
+  - paragraph: Looking hard isn't always enough, because good fakes can fool anyone. Find out who posted it and whether people you trust say the same thing.
+  - paragraph: Post 1 of 5. Tap at least two checks before you decide.
+  - heading "A purple elephant was born at the zoo!" [level=3]
+  - button "Who posted it?"
+  - button "Do others say so?"
+  - button "Look or listen closely"
+  - button "It's real" [disabled]
+  - button "It's fake" [disabled]
+  - heading "Photo detective" [level=2]
+  - paragraph: Ari wants to post this photo. Tap the five things that tell strangers who Ari is or where to find him. Koki will cover each one with a sticker.
+  - text: "Remember: check the background"
+  - paragraph: A photo can show your name, school and home. Ask a grown-up before you post, and ask your friends before you share a photo of them.
+  - paragraph: Zoom in with your detective eyes. Can you find five clues?
+  - group "Photo of a boy outside a house":
+    - text: 27 Mango St ABC 123 MPS Ari Kopi
+    - button "House number"
+    - button "Street sign"
+    - button "School badge"
+    - button "Name on the bag"
+    - button "Car number plate"
+    - button "Dog"
+    - button "Sun"
+  - heading "Kindness crew" [level=2]
+  - paragraph: Mia is being picked on in a group chat, and you can see it happening. Your choices change how Mia feels.
+  - text: "Remember: you can help safely"
+  - paragraph: You don't have to fight a bully. Check on your friend, don't join in, and tell a grown-up. If you are being bullied, it isn't your fault.
+  - paragraph: Part 1 of 4. What could you do?
+  - figure:
+    - img "Mia looks very sad"
+    - text: Mia
+  - paragraph: Jax Look at Mia's drawing. So ugly!
+  - paragraph: Zed Haha, baby drawing
+  - 'button "Send Mia a message: ''I like your drawing. Are you OK?''"'
+  - button "Add a laughing face"
+  - button "Say something nasty back to Jax"
+  - heading "Phish pond" [level=2]
+  - paragraph: Each fish carries a message. Hook the scams and let the safe ones swim by.
+  - text: "Remember: scams rush, scare or tempt you"
+  - paragraph: These tricks are called phishing. If you aren't sure, don't tap the link. Ask the person face to face, or on a number you already have.
+  - paragraph: Fish 1 of 7. Is it a scam?
+  - paragraph: You won a phone! Tap here in the next 5 minutes.
+  - button "Hook it, scam!"
+  - button "Let it swim"
+  - heading "App gatekeeper" [level=2]
+  - paragraph: New apps ask to use parts of your device. Allow only what each app needs to do its job.
+  - text: "Remember: ask why"
+  - paragraph: If an app wants something it doesn't need, say no. Ask a grown-up before you install anything new.
+  - paragraph: App 1 of 3. Tap to switch between Block and Allow.
+  - heading "Torch app wants to:" [level=3]
+  - switch "Turn on the light Block"
+  - switch "See your contacts Block"
+  - switch "Know where you are Block"
+  - button "Check my choices"
+  - heading "Your certificate" [level=2]
+  - paragraph: Win 5 more games here to unlock your Koki's lookout certificate.
+  - button "Get my certificate" [disabled]

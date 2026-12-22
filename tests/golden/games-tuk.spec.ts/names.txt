@@ -1,0 +1,165 @@
+## 1. start
+badges: none
+- paragraph: Name 1 of 3. Which parts give away something real?
+- button "Sam"
+- button "Dragon"
+- button "2016"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 2 secrets still showing
+
+## 2. name 1: tap safe part "Dragon"
+badges: none
+- paragraph: "\"Dragon\" is just a fun word. It's safe."
+- button "Sam"
+- button "Dragon"
+- button "2016"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 2 secrets still showing
+
+## 3. name 1: tap leak "Sam"
+badges: none
+- paragraph: Yes! "Sam" gives away a real first name. I swapped it for "Mango".
+- button "Mango"
+- button "Dragon"
+- button "2016"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 1 secret still showing
+
+## 4. name 1: tap leak "2016"
+badges: none
+- paragraph: Yes! "2016" gives away a birth year. I swapped it for "Rocket".
+- button "Mango"
+- button "Dragon"
+- button "Rocket"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: Nothing at all. Great name!
+- button "Next name"
+
+## 5. name 1: tap swapped part "Mango" again
+badges: none
+- paragraph: Yes! "2016" gives away a birth year. I swapped it for "Rocket".
+- button "Mango"
+- button "Dragon"
+- button "Rocket"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: Nothing at all. Great name!
+- button "Next name"
+
+## 6. "Next name"
+badges: none
+- paragraph: Name 2 of 3. Which parts give away something real?
+- button "Turbo"
+- button "MapleSchool"
+- button "Age9"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 2 secrets still showing
+
+## 7. name 2: tap safe part "Turbo"
+badges: none
+- paragraph: "\"Turbo\" is just a fun word. It's safe."
+- button "Turbo"
+- button "MapleSchool"
+- button "Age9"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 2 secrets still showing
+
+## 8. name 2: tap leak "MapleSchool"
+badges: none
+- paragraph: Yes! "MapleSchool" gives away which school. I swapped it for "Pickle".
+- button "Turbo"
+- button "Pickle"
+- button "Age9"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 1 secret still showing
+
+## 9. name 2: tap leak "Age9"
+badges: none
+- paragraph: Yes! "Age9" gives away how old the player is. I swapped it for "Comet".
+- button "Turbo"
+- button "Pickle"
+- button "Comet"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: Nothing at all. Great name!
+- button "Next name"
+
+## 10. name 2: tap swapped part "Pickle" again
+badges: none
+- paragraph: Yes! "Age9" gives away how old the player is. I swapped it for "Comet".
+- button "Turbo"
+- button "Pickle"
+- button "Comet"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: Nothing at all. Great name!
+- button "Next name"
+
+## 11. "Next name"
+badges: none
+- paragraph: Name 3 of 3. Which parts give away something real?
+- button "LilyBrown"
+- button "LakeTown"
+- button "Call5550142"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 3 secrets still showing
+
+## 12. name 3: tap leak "LilyBrown"
+badges: none
+- paragraph: Yes! "LilyBrown" gives away a full name. I swapped it for "Captain".
+- button "Captain"
+- button "LakeTown"
+- button "Call5550142"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 2 secrets still showing
+
+## 13. name 3: tap leak "LakeTown"
+badges: none
+- paragraph: Yes! "LakeTown" gives away which town. I swapped it for "Noodle".
+- button "Captain"
+- button "Noodle"
+- button "Call5550142"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 1 secret still showing
+
+## 14. name 3: tap leak "Call5550142"
+badges: names
+- paragraph: Yes! "Call5550142" gives away a phone number. I swapped it for "Wizard".
+- button "Captain"
+- button "Noodle"
+- button "Wizard"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: Nothing at all. Great name!
+- button "Play again"
+
+## 15. name 3: tap swapped part "Captain" again
+badges: names
+- paragraph: Yes! "Call5550142" gives away a phone number. I swapped it for "Wizard".
+- button "Captain"
+- button "Noodle"
+- button "Wizard"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: Nothing at all. Great name!
+- button "Play again"
+
+## 16. "Play again"
+badges: names
+- paragraph: Name 1 of 3. Which parts give away something real?
+- button "Sam"
+- button "Dragon"
+- button "2016"
+- heading "What a stranger can learn" [level=3]
+- list:
+  - listitem: 2 secrets still showing

@@ -1,0 +1,18 @@
+- heading "Your certificates" [level=2]
+- paragraph: You won all 16 games. Amazing! You can now get your Cyber Hero certificate too.
+- article:
+  - heading "Tuk's gaming reef" [level=3]
+  - paragraph: 6 of 6 games won
+  - button "Get certificate"
+- article:
+  - heading "Koki's lookout" [level=3]
+  - paragraph: 5 of 5 games won
+  - button "Get certificate"
+- article:
+  - heading "Lulu's treehouse" [level=3]
+  - paragraph: 5 of 5 games won
+  - button "Get certificate"
+- article:
+  - heading "Cyber Hero" [level=3]
+  - paragraph: 16 of 16 games won
+  - button "Get certificate"

@@ -1,0 +1,97 @@
+- main:
+  - heading "Smart habits. Happy screen time." [level=1]
+  - paragraph: Lulu the cuscus sees the whole forest from her treehouse. Help her cover her tracks, stop rumours, choose who to trust and squash some bugs. There are five games and five golden leaves.
+  - navigation "Games":
+    - link "Footprint trail":
+      - /url: "#trail"
+    - link "Rumour stopper":
+      - /url: "#rumour"
+    - link "Trust circles":
+      - /url: "#circles"
+    - link "Balance the day":
+      - /url: "#balance"
+    - link "Bug squad":
+      - /url: "#bugs"
+  - img "Lulu, an orange cuscus with big eyes, sitting on a branch with a tablet"
+  - heading "Footprint trail" [level=2]
+  - paragraph: Everything you post leaves a footprint. Snoop the robot follows the trail and collects clues about you. Post the fun things and keep the clues to yourself.
+  - text: "Remember: posts can last a long time"
+  - paragraph: Even if you delete something, someone may have saved it. Small clues add up, so think about what a stranger could learn.
+  - paragraph: Idea 1 of 7. Will you post it for everyone to see?
+  - text: I love drawing dragons!
+  - button "Post it"
+  - button "Keep it private"
+  - text: No footprints yet
+  - heading "What Snoop knows about you" [level=3]
+  - list:
+    - listitem: Nothing useful!
+  - heading "Rumour stopper" [level=2]
+  - paragraph: A false story is spreading! Each turn, give the facts to two people. Then everyone who believes the rumour tells the people next to them. Block its path!
+  - text: "Remember: don't pass it on"
+  - paragraph: Ask who said it, how they know and whether anyone has checked. If you can't tell, don't share it. One careful person can stop a rumour.
+  - paragraph: "\"Homework is banned for ever!\" That isn't true! Give two people the facts."
+  - button "Person 1, has not heard the rumour"
+  - button "Person 2, has not heard the rumour"
+  - button "Person 3, has not heard the rumour"
+  - button "Person 4, believes the rumour"
+  - button "Person 5, has not heard the rumour"
+  - button "Person 6, has not heard the rumour"
+  - button "Person 7, has not heard the rumour"
+  - button "Person 8, has not heard the rumour"
+  - button "Person 9, has not heard the rumour"
+  - button "Person 10, has not heard the rumour"
+  - button "Person 11, has not heard the rumour"
+  - button "Person 12, has not heard the rumour"
+  - button "Person 13, has not heard the rumour"
+  - button "Person 14, has not heard the rumour"
+  - button "Person 15, has not heard the rumour"
+  - button "Person 16, has not heard the rumour"
+  - button "Person 17, has not heard the rumour"
+  - button "Person 18, has not heard the rumour"
+  - button "Person 19, has not heard the rumour"
+  - button "Person 20, has not heard the rumour"
+  - paragraph: 1 person believes it. 19 don't.
+  - button "New rumour"
+  - heading "Trust circles" [level=2]
+  - paragraph: Some things are fine to tell everyone. Some are only for the people closest to you. How far can each one safely go?
+  - text: "Remember: online-only friends are the outer circle"
+  - paragraph: Someone can be fun to play with and still be a stranger. If anyone in any circle makes you feel unsafe, tell a different grown-up you trust.
+  - paragraph: Card 1 of 7. What is the biggest circle that is safe?
+  - 'img "Three circles: family in the middle, then real-life friends, then anyone online"': Anyone online Real-life friends Family and trusted adults
+  - heading "Your password" [level=3]
+  - button "Family and trusted adults"
+  - button "Real-life friends"
+  - button "Anyone online"
+  - heading "Balance the day" [level=2]
+  - paragraph: It's Saturday! Fill six parts of the day. Meals are already taken care of. Can you fit in gaming and still feel great at bedtime?
+  - text: "Remember: you're in charge, not the game"
+  - paragraph: Daily prizes, streaks and "one more round" are made to keep you playing. It's OK to stop. Families have different rules, so make a plan together.
+  - paragraph: What will you do first thing in the morning?
+  - text: Early morning Empty Late morning Empty Midday Empty Afternoon Empty Evening Empty Before bed Empty
+  - button "Gaming"
+  - button "Play outside"
+  - button "Read or learn"
+  - button "Help at home"
+  - button "Friends or family"
+  - button "Quiet rest"
+  - list
+  - heading "Bug squad" [level=2]
+  - paragraph: Bugs are crawling into the tablet! Tap the bugs, but leave the helpers alone. The helpers are the padlock and the update arrows.
+  - text: "Remember: keep your device healthy"
+  - paragraph: Install updates, lock the screen and only get apps from the official store. If a pop-up says you have a virus, don't tap it. Show a grown-up.
+  - paragraph: Ready to protect my tablet? Pick a speed to start.
+  - button "Empty"
+  - button "Empty"
+  - button "Empty"
+  - button "Empty"
+  - button "Empty"
+  - button "Empty"
+  - button "Empty"
+  - button "Empty"
+  - button "Empty"
+  - paragraph: "Bugs squashed: 0 of 15"
+  - button "Start slow"
+  - button "Start fast"
+  - heading "Your certificate" [level=2]
+  - paragraph: Win 5 more games here to unlock your Lulu's treehouse certificate.
+  - button "Get my certificate" [disabled]

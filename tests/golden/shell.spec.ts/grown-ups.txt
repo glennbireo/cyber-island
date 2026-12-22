@@ -1,0 +1,70 @@
+- main:
+  - heading "For teachers and parents" [level=1]
+  - paragraph: Cyber Islands is for children of about 6 to 11. Younger children will need help with reading. Each game takes only a few minutes, so one or two are enough for a session.
+  - heading "What each island teaches" [level=2]
+  - heading "Tuk's gaming reef" [level=3]
+  - list:
+    - listitem: "Chat patrol: spotting unsafe messages"
+    - listitem: "Name fixer: safe player names"
+    - listitem: "Vault builder: strong passwords"
+    - listitem: "Trick spotter: free gem scams"
+    - listitem: "Shield switches: privacy settings"
+    - listitem: "The secret friend: grooming warning signs"
+  - heading "Koki's lookout" [level=3]
+  - list:
+    - listitem: "Real or fake: checking pictures, videos and voices"
+    - listitem: "Photo detective: hiding clues in photos"
+    - listitem: "Kindness crew: helping when someone is bullied"
+    - listitem: "Phish pond: scam messages"
+    - listitem: "App gatekeeper: app permissions"
+  - heading "Lulu's treehouse" [level=3]
+  - list:
+    - listitem: "Footprint trail: what posts reveal"
+    - listitem: "Rumour stopper: checking before passing it on"
+    - listitem: "Trust circles: who to share with"
+    - listitem: "Balance the day: healthy screen time"
+    - listitem: "Bug squad: keeping devices safe"
+  - heading "A 30-minute lesson" [level=2]
+  - paragraph: This works with one shared screen. Swap in any game.
+  - text: 5 min Ask what games, apps and websites the children enjoy. Listen without judging. 10 min Play one game together. Let the class vote on every choice. 10 min In pairs, children act out what they would say or do in a similar situation. 5 min Each child names three grown-ups they could tell. Read the promise together, then hand out certificates.
+  - heading "Good questions to ask" [level=2]
+  - list:
+    - listitem: How could you tell it was a trick?
+    - listitem: What would make it hard to say no?
+    - listitem: What would you say to a friend this happened to?
+  - list:
+    - listitem: Which grown-ups would you tell, and how would you start?
+    - listitem: What is something you'd never share in a game?
+    - listitem: When do you find it hard to stop playing?
+  - heading "If a child tells you something" [level=2]
+  - list:
+    - listitem: Stay calm. Say, "I'm glad you told me. It isn't your fault."
+    - listitem: Listen, and don't take the device away as a punishment. Fear of losing it can stop children telling you.
+    - listitem: Save messages and player names, then block and report the account. If a message includes sexual images of a child, don't copy or share them. Contact the police.
+    - listitem: Get help from the school, a helpline or the police if someone is threatening or trying to meet a child.
+  - heading "Help and settings" [level=2]
+  - term: In danger right now
+  - definition: Call your local emergency number.
+  - term: Papua New Guinea
+  - definition: "1-Tok Kaunselin Helpim Lain, a free 24-hour helpline: 7150 8000"
+  - term: Other countries
+  - definition:
+    - link "findahelpline.com":
+      - /url: https://findahelpline.com
+  - term: Roblox
+  - definition:
+    - link "Parental controls":
+      - /url: https://about.roblox.com/en-au/parental-controls
+  - term: Minecraft
+  - definition:
+    - link "Family settings guide":
+      - /url: https://www.internetmatters.org/parental-controls/entertainment-search-engines/minecraft/
+  - term: Other games and apps
+  - definition:
+    - link "eSafety gaming advice":
+      - /url: https://www.esafety.gov.au/parents/issues-and-advice/gaming
+  - heading "Privacy" [level=2]
+  - paragraph: There are no accounts, ads or chat. Badges are saved only in this browser. A name typed for a certificate is used only to draw it. It isn't saved or sent anywhere. This site isn't made or approved by any game company.
+  - paragraph:
+    - button "Clear all badges"
+    - status

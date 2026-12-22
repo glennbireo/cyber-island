@@ -1,0 +1,109 @@
+## 1. start
+badges: none
+- paragraph: Something smells fishy. Can you find five clues?
+- paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+- button "www.free-gemz-4u.example"
+- button "FREE 10,000 gems!"
+- button "Picture of a gem":
+  - img "Picture of a gem"
+- button "Only 2 minutes left!"
+- button "Type your game password here"
+- button "Download the gem machine"
+
+## 2. tap "gem picture"
+badges: none
+- paragraph: It's just a pretty picture. Look at the words.
+- paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+- button "www.free-gemz-4u.example"
+- button "FREE 10,000 gems!"
+- button "Picture of a gem":
+  - img "Picture of a gem"
+- button "Only 2 minutes left!"
+- button "Type your game password here"
+- button "Download the gem machine"
+
+## 3. tap "www.free-gemz-4u.example"
+badges: none
+- paragraph: The address is odd and is not the real game. That's 1 of 5.
+- paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+- button "www.free-gemz-4u.example"
+- button "FREE 10,000 gems!"
+- button "Picture of a gem":
+  - img "Picture of a gem"
+- button "Only 2 minutes left!"
+- button "Type your game password here"
+- button "Download the gem machine"
+
+## 4. tap "FREE 10,000 gems!"
+badges: none
+- paragraph: It sounds too good to be true, because it is. That's 2 of 5.
+- paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+- button "www.free-gemz-4u.example"
+- button "FREE 10,000 gems!"
+- button "Picture of a gem":
+  - img "Picture of a gem"
+- button "Only 2 minutes left!"
+- button "Type your game password here"
+- button "Download the gem machine"
+
+## 5. tap "Only 2 minutes left!"
+badges: none
+- paragraph: Tricksters rush you so you have no time to think. That's 3 of 5.
+- paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+- button "www.free-gemz-4u.example"
+- button "FREE 10,000 gems!"
+- button "Picture of a gem":
+  - img "Picture of a gem"
+- button "Only 2 minutes left!"
+- button "Type your game password here"
+- button "Download the gem machine"
+
+## 6. tap "Type your game password here"
+badges: none
+- paragraph: Nobody needs your password to give you a gift. That's 4 of 5.
+- paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+- button "www.free-gemz-4u.example"
+- button "FREE 10,000 gems!"
+- button "Picture of a gem":
+  - img "Picture of a gem"
+- button "Only 2 minutes left!"
+- button "Type your game password here"
+- button "Download the gem machine"
+
+## 7. tap "Download the gem machine"
+badges: trick
+- paragraph: Unknown downloads can harm your device. You found all five! Close it and tell a grown-up.
+- paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+- button "www.free-gemz-4u.example"
+- button "FREE 10,000 gems!"
+- button "Picture of a gem":
+  - img "Picture of a gem"
+- button "Only 2 minutes left!"
+- button "Type your game password here"
+- button "Download the gem machine"
+- button "Play again"
+
+## 8. tap the first clue again
+badges: trick
+- paragraph: Unknown downloads can harm your device. You found all five! Close it and tell a grown-up.
+- paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+- button "www.free-gemz-4u.example"
+- button "FREE 10,000 gems!"
+- button "Picture of a gem":
+  - img "Picture of a gem"
+- button "Only 2 minutes left!"
+- button "Type your game password here"
+- button "Download the gem machine"
+- button "Play again"
+
+## 9. "Play again"
+badges: trick
+- paragraph: Something smells fishy. Can you find five clues?
+- paragraph: Pretend advert. Nothing here is real, and the buttons are safe to tap.
+- button "www.free-gemz-4u.example"
+- button "FREE 10,000 gems!"
+- button "Picture of a gem":
+  - img "Picture of a gem"
+- button "Only 2 minutes left!"
+- button "Type your game password here"
+- button "Download the gem machine"

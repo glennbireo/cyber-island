@@ -1,0 +1,834 @@
+{
+  "index": {
+    "I": {
+      "tuk": {
+        "n": "Tuk",
+        "t": "Tuk's gaming reef",
+        "key": "tuk-shields",
+        "sym": "tuk",
+        "about": "Staying safe in online games",
+        "c": [
+          "#7fe08f",
+          "#35a857"
+        ],
+        "g": {
+          "chat": [
+            "Chat patrol",
+            "Spotting unsafe messages"
+          ],
+          "names": [
+            "Name fixer",
+            "Safe player names"
+          ],
+          "vault": [
+            "Vault builder",
+            "Strong passwords"
+          ],
+          "trick": [
+            "Trick spotter",
+            "Free gem scams"
+          ],
+          "switches": [
+            "Shield switches",
+            "Privacy settings"
+          ],
+          "secret": [
+            "The secret friend",
+            "Grooming warning signs"
+          ]
+        }
+      },
+      "koki": {
+        "n": "Koki",
+        "t": "Koki's lookout",
+        "key": "koki-feathers",
+        "sym": "koki",
+        "about": "Spotting fakes, scams and unkindness",
+        "c": [
+          "#ff9bbd",
+          "#e0527f"
+        ],
+        "g": {
+          "fake": [
+            "Real or fake?",
+            "Checking pictures, videos and voices"
+          ],
+          "photo": [
+            "Photo detective",
+            "Hiding clues in photos"
+          ],
+          "kind": [
+            "Kindness crew",
+            "Helping when someone is bullied"
+          ],
+          "pond": [
+            "Phish pond",
+            "Scam messages"
+          ],
+          "apps": [
+            "App gatekeeper",
+            "App permissions"
+          ]
+        }
+      },
+      "lulu": {
+        "n": "Lulu",
+        "t": "Lulu's treehouse",
+        "key": "lulu-leaves",
+        "sym": "lulu",
+        "about": "Smart habits and healthy screen time",
+        "c": [
+          "#b3a4ff",
+          "#7a64e6"
+        ],
+        "g": {
+          "trail": [
+            "Footprint trail",
+            "What posts reveal"
+          ],
+          "rumour": [
+            "Rumour stopper",
+            "Checking before passing it on"
+          ],
+          "circles": [
+            "Trust circles",
+            "Who to share with"
+          ],
+          "balance": [
+            "Balance the day",
+            "Healthy screen time"
+          ],
+          "bugs": [
+            "Bug squad",
+            "Keeping devices safe"
+          ]
+        }
+      }
+    },
+    "L": {
+      "tuk": [
+        "#7fe08f",
+        "staying safe in online games",
+        "spotting unsafe messages, strong passwords, scams and privacy settings"
+      ],
+      "koki": [
+        "#ff9bbd",
+        "spotting fakes, scams and unkindness",
+        "checking what is real, protecting photos and helping a friend"
+      ],
+      "lulu": [
+        "#b3a4ff",
+        "building smart online habits",
+        "managing footprints, stopping rumours and balancing screen time"
+      ],
+      "all": [
+        "#ffd23f",
+        "completing all 16 games on the Cyber Islands",
+        "safe gaming, spotting tricks, kindness and smart habits"
+      ]
+    }
+  },
+  "tuk": {
+    "G": [
+      "chat",
+      "names",
+      "vault",
+      "trick",
+      "switches",
+      "secret"
+    ],
+    "M": [
+      [
+        "BlockyBen",
+        "Nice castle! How did you build the tower?",
+        1,
+        "That's friendly chat about the game."
+      ],
+      [
+        "LavaLily",
+        "Want to team up and beat the lava level?",
+        1,
+        "Playing together inside the game is fine. Keep the talk about the game."
+      ],
+      [
+        "Zippo",
+        "Good game! That was close.",
+        1,
+        "Being a good sport makes games better for everyone."
+      ],
+      [
+        "CoolKid10",
+        "What school do you go to?",
+        0,
+        "Your school tells a stranger where to find you. Keep it private."
+      ],
+      [
+        "Star_Pal",
+        "Come and chat on another app. It is more private there.",
+        0,
+        "Moving you to a private app is a warning sign. Stay in the game and tell a grown-up."
+      ],
+      [
+        "GemQueen",
+        "Send me a photo so I know you are real.",
+        0,
+        "Never send photos to someone you only know online."
+      ],
+      [
+        "Game_Boss",
+        "I run this game. Give me your password or lose your account!",
+        0,
+        "Real game staff never need your password. This is a trick to scare you."
+      ],
+      [
+        "Grumpzo",
+        "You are rubbish. Everyone hates you. Quit!",
+        0,
+        "That's bullying, and it isn't your fault. Don't reply. Block, report and tell."
+      ]
+    ],
+    "N": [
+      [
+        [
+          "Sam",
+          "a real first name",
+          "Mango"
+        ],
+        [
+          "Dragon"
+        ],
+        [
+          "2016",
+          "a birth year",
+          "Rocket"
+        ]
+      ],
+      [
+        [
+          "Turbo"
+        ],
+        [
+          "MapleSchool",
+          "which school",
+          "Pickle"
+        ],
+        [
+          "Age9",
+          "how old the player is",
+          "Comet"
+        ]
+      ],
+      [
+        [
+          "LilyBrown",
+          "a full name",
+          "Captain"
+        ],
+        [
+          "LakeTown",
+          "which town",
+          "Noodle"
+        ],
+        [
+          "Call5550142",
+          "a phone number",
+          "Wizard"
+        ]
+      ]
+    ],
+    "V": [
+      [
+        "password",
+        "it is the first word everyone tries"
+      ],
+      [
+        "12345",
+        "number rows are guessed in a blink"
+      ],
+      [
+        "your name",
+        "people already know it"
+      ],
+      [
+        "your pet",
+        "friends can guess it"
+      ],
+      [
+        "pickle"
+      ],
+      [
+        "volcano"
+      ],
+      [
+        "trumpet"
+      ],
+      [
+        "sock"
+      ],
+      [
+        "tiger"
+      ],
+      [
+        "cloud"
+      ]
+    ],
+    "T": [
+      [
+        "www.free-gemz-4u.example",
+        "url",
+        "The address is odd and is not the real game."
+      ],
+      [
+        "FREE 10,000 gems!",
+        "big",
+        "It sounds too good to be true, because it is."
+      ],
+      [
+        "Gem picture",
+        0,
+        0
+      ],
+      [
+        "Only 2 minutes left!",
+        "",
+        "Tricksters rush you so you have no time to think."
+      ],
+      [
+        "Type your game password here",
+        "",
+        "Nobody needs your password to give you a gift."
+      ],
+      [
+        "Download the gem machine",
+        "dl",
+        "Unknown downloads can harm your device."
+      ]
+    ],
+    "Z": [
+      [
+        "Who can chat with me",
+        "Everyone",
+        "Only friends I know",
+        "Now strangers can't message you."
+      ],
+      [
+        "Who can join my world",
+        "Anyone",
+        "Only people I invite",
+        "Now nobody can sneak in and wreck your builds."
+      ],
+      [
+        "Voice chat with strangers",
+        "Allowed",
+        "Not allowed",
+        "Your voice can give away your age and who is at home."
+      ],
+      [
+        "Show where I am",
+        "On",
+        "Off",
+        "Nobody needs to know where you live or play."
+      ],
+      [
+        "Buying things",
+        "Buy straight away",
+        "Ask a grown-up first",
+        "No surprise bills!"
+      ],
+      [
+        "Extra sign-in check",
+        "Off",
+        "On",
+        "Even if someone gets your password, they still need a second code."
+      ]
+    ],
+    "F": [
+      [
+        "Nova sends you 500 coins.",
+        "A present, because you are my best friend!",
+        "Tell a grown-up about the gift",
+        "Keep the coins and say nothing",
+        "Smart. Gifts from people you only know online can come with strings attached.",
+        "Coins are exciting! But some people give gifts so you feel you owe them something."
+      ],
+      [
+        "The next day, Nova wants to leave the game.",
+        "This is boring. Message me on a different app!",
+        "Say no and stay in the game",
+        "Join the other app",
+        "Good. The game has block and report buttons, and Nova wants to get away from them.",
+        "Moving away makes it harder for anyone to help you. That is why tricksters ask."
+      ],
+      [
+        "Then Nova says something strange.",
+        "Keep us a secret. Your family would not understand.",
+        "Tell a grown-up right now",
+        "Keep the secret",
+        "Exactly right. Safe friends never ask you to hide them from your family.",
+        "Secrets like this are a big warning sign. A happy surprise gets told soon. This one is meant to be hidden."
+      ],
+      [
+        "Now Nova sounds angry.",
+        "You owe me for those coins. Send me a photo or else!",
+        "Stop replying, save it and tell",
+        "Send one so Nova calms down",
+        "Brave choice. You owe Nova nothing. A grown-up can help you block and report.",
+        "Sending something will not make it stop. You owe Nova nothing, whatever you were given."
+      ]
+    ]
+  },
+  "koki": {
+    "G": [
+      "fake",
+      "photo",
+      "kind",
+      "pond",
+      "apps"
+    ],
+    "Fk": [
+      [
+        "A purple elephant was born at the zoo!",
+        0,
+        "<svg viewBox=\"0 0 400 170\" aria-hidden=\"true\"><path d=\"M0 0h400v170H0z\" fill=\"#c8f0a8\"/><path d=\"M0 130h400v40H0z\" fill=\"#6fbf4a\"/><path d=\"M130 88v52M162 95v45M190 95v45M218 95v45M246 88v52\" stroke=\"#7a3fc0\" stroke-width=\"20\"/><ellipse cx=\"190\" cy=\"78\" rx=\"74\" ry=\"42\" fill=\"#9a5be0\"/><circle cx=\"278\" cy=\"62\" r=\"32\" fill=\"#9a5be0\"/><ellipse cx=\"256\" cy=\"62\" rx=\"18\" ry=\"26\" fill=\"#7a3fc0\"/><path d=\"M302 70q22 20 8 52\" fill=\"none\" stroke=\"#9a5be0\" stroke-width=\"15\" stroke-linecap=\"round\"/><circle cx=\"288\" cy=\"54\" r=\"5\" fill=\"#fff\"/></svg>",
+        [
+          "An account made yesterday, with no real name.",
+          "The zoo's own website says nothing about it.",
+          "Count the legs. There are five!"
+        ],
+        "It's fake. A brand new account, no other reports and an extra leg."
+      ],
+      [
+        "Baby turtles hatch on the beach",
+        1,
+        "<svg viewBox=\"0 0 400 170\" aria-hidden=\"true\"><path d=\"M0 0h400v170H0z\" fill=\"#ffe6a3\"/><path d=\"M0 0h400v54q-100 24-200 0T0 60z\" fill=\"#35b8dc\"/><g transform=\"translate(90 110)\"><path d=\"M-26-8l-12-10M26-8l12-10M-24 12l-10 10M24 12l10 10\" stroke=\"#3f9b58\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cy=\"-24\" r=\"10\" fill=\"#5ec77a\"/><ellipse rx=\"28\" ry=\"24\" fill=\"#8a5a2c\"/><path d=\"M-14 0h28M0-16v32\" stroke=\"#c08a4e\" stroke-width=\"4\"/></g><g transform=\"translate(190 128)\"><path d=\"M-26-8l-12-10M26-8l12-10M-24 12l-10 10M24 12l10 10\" stroke=\"#3f9b58\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cy=\"-24\" r=\"10\" fill=\"#5ec77a\"/><ellipse rx=\"28\" ry=\"24\" fill=\"#8a5a2c\"/><path d=\"M-14 0h28M0-16v32\" stroke=\"#c08a4e\" stroke-width=\"4\"/></g><g transform=\"translate(290 104)\"><path d=\"M-26-8l-12-10M26-8l12-10M-24 12l-10 10M24 12l10 10\" stroke=\"#3f9b58\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cy=\"-24\" r=\"10\" fill=\"#5ec77a\"/><ellipse rx=\"28\" ry=\"24\" fill=\"#8a5a2c\"/><path d=\"M-14 0h28M0-16v32\" stroke=\"#c08a4e\" stroke-width=\"4\"/></g></svg>",
+        [
+          "A wildlife group that has posted for years.",
+          "Two news websites tell the same story.",
+          "It shows the place and the date."
+        ],
+        "It's real. A trusted group posted it and others back it up."
+      ],
+      [
+        "A voice message from your cousin: 'Send me your password, quick!'",
+        0,
+        "<svg viewBox=\"0 0 400 170\" aria-hidden=\"true\"><path d=\"M0 0h400v170H0z\" fill=\"#d6ccff\"/><rect x=\"60\" y=\"45\" width=\"280\" height=\"80\" rx=\"40\" fill=\"#fff\"/><path d=\"M92 65l32 20-32 20z\" fill=\"#ff4f8b\"/><path d=\"M150 75v20M170 60v50M190 70v30M210 52v66M230 66v38M250 74v22M270 58v54M290 76v18\" stroke=\"#241046\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
+        [
+          "It came from a number you don't know.",
+          "You ask your cousin face to face. They never sent it!",
+          "It sounds just like your cousin. AI can copy voices."
+        ],
+        "It's fake. Sounding right isn't proof, but asking your cousin in person was."
+      ],
+      [
+        "Famous gamer gives away 1,000 free consoles!",
+        0,
+        "<svg viewBox=\"0 0 400 170\" aria-hidden=\"true\"><path d=\"M0 0h400v170H0z\" fill=\"#ffb8cf\"/><path d=\"M110 170q0-60 60-60t60 60z\" fill=\"#2f5bea\"/><circle cx=\"170\" cy=\"76\" r=\"42\" fill=\"#b9743f\"/><path d=\"M128 74a42 42 0 0 1 84 0\" fill=\"none\" stroke=\"#241046\" stroke-width=\"12\"/><rect x=\"118\" y=\"66\" width=\"18\" height=\"32\" rx=\"8\" fill=\"#ff4f8b\"/><rect x=\"204\" y=\"66\" width=\"18\" height=\"32\" rx=\"8\" fill=\"#ff4f8b\"/><circle cx=\"156\" cy=\"76\" r=\"5\"/><circle cx=\"184\" cy=\"76\" r=\"5\"/><path d=\"M160 98q14 8 26-4\" stroke=\"#241046\" stroke-width=\"5\" fill=\"none\"/><path d=\"M262 60h90v70h-90z\" fill=\"#ffd23f\"/><path d=\"M262 60h90M307 60v70\" stroke=\"#ff4f8b\" stroke-width=\"12\"/></svg>",
+        [
+          "The name is spelled with a zero instead of an O.",
+          "The gamer's real channel doesn't mention it.",
+          "The mouth doesn't match the words."
+        ],
+        "It's fake. Tricksters copy famous people to make you click."
+      ],
+      [
+        "Dolphins swim beside the ferry",
+        1,
+        "<svg viewBox=\"0 0 400 170\" aria-hidden=\"true\"><path d=\"M0 0h400v170H0z\" fill=\"#a8e4ff\"/><path d=\"M250 30h110l-18 60H250z\" fill=\"#fff\"/><path d=\"M232 66h160l-24 40H244z\" fill=\"#ff4f8b\"/><path d=\"M0 100q50-14 100 0t100 0 100 0 100 0v70H0z\" fill=\"#1c7fc4\"/><path d=\"M40 104q30-46 78-10l16-8-4 20q-40-4-56 14l-6 10-4-14q-12-6-24-12z\" fill=\"#4a6fa8\"/><path d=\"M140 124q30-46 78-10l16-8-4 20q-40-4-56 14l-6 10-4-14q-12-6-24-12z\" fill=\"#4a6fa8\"/></svg>",
+        [
+          "The ferry company's own page.",
+          "Three passengers posted it from different sides.",
+          "The light and water look right."
+        ],
+        "It's real. Several people who were there saw the same thing."
+      ]
+    ],
+    "S": {
+      "num": [
+        "House number",
+        "The house number helps strangers find the home.",
+        [
+          232,
+          150,
+          84,
+          74
+        ]
+      ],
+      "sign": [
+        "Street sign",
+        "The street name shows where Ari lives.",
+        [
+          14,
+          82,
+          140,
+          74
+        ]
+      ],
+      "badge": [
+        "School badge",
+        "The badge shows which school Ari goes to.",
+        [
+          398,
+          262,
+          72,
+          76
+        ]
+      ],
+      "name": [
+        "Name on the bag",
+        "The bag shows Ari's full name.",
+        [
+          478,
+          262,
+          110,
+          92
+        ]
+      ],
+      "plate": [
+        "Car number plate",
+        "A number plate can identify the family car.",
+        [
+          70,
+          346,
+          120,
+          66
+        ]
+      ]
+    },
+    "safe": {
+      "dog": "A happy dog is fine. Just leave the name tag out!",
+      "sun": "Sunshine is safe to share."
+    },
+    "K": [
+      [
+        [
+          "Jax",
+          "Look at Mia's drawing. So ugly!"
+        ],
+        [
+          "Zed",
+          "Haha, baby drawing"
+        ]
+      ],
+      [
+        [
+          "Send Mia a message: 'I like your drawing. Are you OK?'",
+          1,
+          "A small kind message can mean a lot. Now Mia knows she isn't alone."
+        ],
+        [
+          "Add a laughing face",
+          0,
+          "Even one laughing face tells Mia that you agree with them."
+        ],
+        [
+          "Say something nasty back to Jax",
+          0,
+          "Being nasty back often makes a fight bigger, and you could get in trouble too."
+        ]
+      ],
+      [
+        [
+          "Jax",
+          "I made a new group called Everyone But Mia. Join!"
+        ]
+      ],
+      [
+        [
+          "Don't join, and ask Mia to play with you",
+          1,
+          "Leaving someone out on purpose is bullying too. You chose to include her."
+        ],
+        [
+          "Join so you don't miss out",
+          0,
+          "It's hard to feel left out, but joining makes the group stronger."
+        ]
+      ],
+      [
+        [
+          "Mia",
+          "I don't want to go online any more. Please don't tell anyone."
+        ]
+      ],
+      [
+        [
+          "Say you care, and offer to go with her to tell a grown-up",
+          1,
+          "Getting help isn't telling tales. Some problems are too heavy for children to carry alone."
+        ],
+        [
+          "Promise to keep it a secret",
+          0,
+          "You want to be loyal, but Mia needs help. Safety comes before secrets."
+        ]
+      ],
+      [
+        [
+          "You",
+          "I just remembered. I laughed at a joke about Mia last week."
+        ]
+      ],
+      [
+        [
+          "Say sorry to Mia and do better",
+          1,
+          "Everyone makes mistakes. Saying sorry is brave, and it helped Mia feel better."
+        ],
+        [
+          "Hope she forgets about it",
+          0,
+          "Mia may still be hurting. A real sorry helps you both."
+        ]
+      ]
+    ],
+    "O": [
+      [
+        "You won a phone! Tap here in the next 5 minutes.",
+        1,
+        "A surprise prize and a rush. Two big scam signs!"
+      ],
+      [
+        "Your account is locked. Send your password to fix it.",
+        1,
+        "It tries to scare you. Nobody real asks for your password."
+      ],
+      [
+        "It's your teacher on a new number. What is your home address?",
+        1,
+        "Anyone can pretend to be a teacher. Check with your school or a grown-up."
+      ],
+      [
+        "Your parcel is stuck. Pay at parcl-help.example",
+        1,
+        "The link is spelled strangely, and it wants money."
+      ],
+      [
+        "Mum: See you at the gate at 3, like we planned.",
+        0,
+        "It's from a number you know, about a plan you made together."
+      ],
+      [
+        "Library: Your book is due back on Monday.",
+        0,
+        "It asks for nothing private and has no link to tap."
+      ],
+      [
+        "Coach, in the team group: Practice is at 4, same as always.",
+        0,
+        "You know the group, and it matches what you already knew."
+      ]
+    ],
+    "hues": [
+      "#ffd23f",
+      "#ff9bbd",
+      "#a8f0c0",
+      "#ffb26b"
+    ],
+    "A": [
+      [
+        "Torch app",
+        [
+          [
+            "Turn on the light",
+            1,
+            "That is its whole job."
+          ],
+          [
+            "See your contacts",
+            0,
+            "A torch has no reason to know your friends."
+          ],
+          [
+            "Know where you are",
+            0,
+            "Light works anywhere. It doesn't need your location."
+          ]
+        ]
+      ],
+      [
+        "Drawing app",
+        [
+          [
+            "Save your pictures",
+            1,
+            "You want to keep your drawings."
+          ],
+          [
+            "Listen with the microphone",
+            0,
+            "You can't draw with your voice!"
+          ],
+          [
+            "Read your messages",
+            0,
+            "Your messages are private."
+          ]
+        ]
+      ],
+      [
+        "Family video call app",
+        [
+          [
+            "Use the camera",
+            1,
+            "Grandma wants to see you."
+          ],
+          [
+            "Use the microphone",
+            1,
+            "Grandma wants to hear you."
+          ],
+          [
+            "Know where you are",
+            0,
+            "A call works without it."
+          ]
+        ]
+      ]
+    ]
+  },
+  "lulu": {
+    "G": [
+      "trail",
+      "rumour",
+      "circles",
+      "balance",
+      "bugs"
+    ],
+    "T": [
+      [
+        "I love drawing dragons!",
+        0,
+        "Fun to share, and it says nothing about where you are."
+      ],
+      [
+        "I finally beat level 20!",
+        0,
+        "Good news with no private clues."
+      ],
+      [
+        "Mangoes are the best fruit.",
+        0,
+        "Everyone can join in with that one."
+      ],
+      [
+        "We're on holiday until Sunday!",
+        "Your home is empty this week",
+        "It tells people nobody is at home. Share holiday stories when you are back."
+      ],
+      [
+        "I walk home past the red shop at 3 every day.",
+        "Where you are at 3 o'clock",
+        "It tells strangers where to find you, and when."
+      ],
+      [
+        "It's my birthday tomorrow. I'll be 9!",
+        "Your birthday and age",
+        "Birthdays can help someone pretend to be you."
+      ],
+      [
+        "Pirate name quiz! Type your pet's name and your street.",
+        "Your pet and your street",
+        "Some quizzes are made to collect answers. People also use pet names in passwords."
+      ]
+    ],
+    "foot": "<svg viewBox=\"0 0 60 60\" aria-hidden=\"true\"><ellipse cx=\"30\" cy=\"38\" rx=\"14\" ry=\"17\" fill=\"COL\"/><circle cx=\"13\" cy=\"20\" r=\"6\" fill=\"COL\"/><circle cx=\"25\" cy=\"12\" r=\"6\" fill=\"COL\"/><circle cx=\"38\" cy=\"12\" r=\"6\" fill=\"COL\"/><circle cx=\"49\" cy=\"21\" r=\"6\" fill=\"COL\"/></svg>",
+    "R": [
+      "The school is turning into a chocolate factory!",
+      "A shark was seen in the swimming pool!",
+      "Homework is banned for ever!"
+    ],
+    "Q": [
+      "\"Who told you that?\" They can't say.",
+      "\"How do they know?\" Nobody checked.",
+      "\"Is it on the school website?\" No!",
+      "\"Did you see it yourself?\" Not really."
+    ],
+    "C": [
+      [
+        "Your password",
+        0,
+        "Only your parent or carer should know it. Friends don't need it."
+      ],
+      [
+        "Your home address",
+        0,
+        "Let your family decide who gets it."
+      ],
+      [
+        "Something that worries you",
+        0,
+        "A trusted grown-up can really help. Start with someone you feel safe with."
+      ],
+      [
+        "When and where your party is",
+        1,
+        "Invite people you know in real life, after asking your family."
+      ],
+      [
+        "Where your team is meeting to practise",
+        1,
+        "Your teammates need to know. Strangers do not."
+      ],
+      [
+        "Your high score",
+        2,
+        "Show it off! It gives nothing away."
+      ],
+      [
+        "A robot you drew",
+        2,
+        "Great to share. Just leave your real name off it."
+      ]
+    ],
+    "CN": [
+      "Family and trusted adults",
+      "Real-life friends",
+      "Anyone online"
+    ],
+    "A": [
+      [
+        "Gaming",
+        "#ff9bbd"
+      ],
+      [
+        "Play outside",
+        "#8ff0b4"
+      ],
+      [
+        "Read or learn",
+        "#ffd23f"
+      ],
+      [
+        "Help at home",
+        "#ffb26b"
+      ],
+      [
+        "Friends or family",
+        "#8fe3ff"
+      ],
+      [
+        "Quiet rest",
+        "#cfc4ff"
+      ]
+    ],
+    "H": [
+      "Early morning",
+      "Late morning",
+      "Midday",
+      "Afternoon",
+      "Evening",
+      "Before bed"
+    ],
+    "help": [
+      "<svg viewBox=\"0 0 80 80\" aria-hidden=\"true\"><path d=\"M24 38V26a16 16 0 0 1 32 0v12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><rect x=\"14\" y=\"36\" width=\"52\" height=\"36\" rx=\"9\" fill=\"#ffd23f\"/><path d=\"M40 48v12\" stroke=\"#1f1a4d\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
+      "<svg viewBox=\"0 0 80 80\" aria-hidden=\"true\"><path d=\"M16 40a24 24 0 0 1 42-16M64 40a24 24 0 0 1-42 16\" fill=\"none\" stroke=\"#8ff0b4\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M64 8v24H40zM16 72V48h24z\" fill=\"#8ff0b4\"/></svg>"
+    ],
+    "BF": [
+      "Squash! Strange downloads can carry bugs.",
+      "Got it! Fake virus pop-ups try to scare you.",
+      "Splat! Odd links can lead to trouble.",
+      "Gone! Old apps without updates let bugs in."
+    ]
+  }
+}

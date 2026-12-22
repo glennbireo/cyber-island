@@ -1,0 +1,10 @@
+- dialog "You are a Cyber Hero!":
+  - heading "You are a Cyber Hero!" [level=2]
+  - text: What name should go on your certificate?
+  - textbox "What name should go on your certificate?":
+    - /placeholder: First name or nickname
+  - text: Your name stays on this screen. It isn't saved or sent. Don't post your certificate online if it shows your real name.
+  - img "Preview of your certificate without a name"
+  - status
+  - button "Save as PDF" [disabled]
+  - button "Close"

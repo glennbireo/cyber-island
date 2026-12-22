@@ -1,0 +1,169 @@
+## 1. start
+badges: none
+- paragraph: Part 1 of 4. What could you do?
+- figure:
+  - img "Mia looks very sad"
+  - text: Mia
+- paragraph: Jax Look at Mia's drawing. So ugly!
+- paragraph: Zed Haha, baby drawing
+- 'button "Send Mia a message: ''I like your drawing. Are you OK?''"'
+- button "Add a laughing face"
+- button "Say something nasty back to Jax"
+
+## 2. part 1: wrong "Add a laughing face"
+badges: none
+- paragraph: Even one laughing face tells Mia that you agree with them. Try another way.
+- figure:
+  - img "Mia looks very sad"
+  - text: Mia
+- paragraph: Jax Look at Mia's drawing. So ugly!
+- paragraph: Zed Haha, baby drawing
+- button "Choose again"
+
+## 3. "Choose again"
+badges: none
+- paragraph: Part 1 of 4. What could you do?
+- figure:
+  - img "Mia looks very sad"
+  - text: Mia
+- paragraph: Jax Look at Mia's drawing. So ugly!
+- paragraph: Zed Haha, baby drawing
+- 'button "Send Mia a message: ''I like your drawing. Are you OK?''"'
+- button "Add a laughing face"
+- button "Say something nasty back to Jax"
+
+## 4. part 1: right "Send Mia a message: 'I like your drawing. Are you OK?'"
+badges: none
+- paragraph: A small kind message can mean a lot. Now Mia knows she isn't alone.
+- figure:
+  - img "Mia looks sad"
+  - text: Mia
+- paragraph: Jax Look at Mia's drawing. So ugly!
+- paragraph: Zed Haha, baby drawing
+- button "What happens next?"
+
+## 5. "What happens next?"
+badges: none
+- paragraph: Part 2 of 4. What could you do?
+- figure:
+  - img "Mia looks sad"
+  - text: Mia
+- paragraph: Jax I made a new group called Everyone But Mia. Join!
+- button "Don't join, and ask Mia to play with you"
+- button "Join so you don't miss out"
+
+## 6. part 2: wrong "Join so you don't miss out"
+badges: none
+- paragraph: It's hard to feel left out, but joining makes the group stronger. Try another way.
+- figure:
+  - img "Mia looks very sad"
+  - text: Mia
+- paragraph: Jax I made a new group called Everyone But Mia. Join!
+- button "Choose again"
+
+## 7. "Choose again"
+badges: none
+- paragraph: Part 2 of 4. What could you do?
+- figure:
+  - img "Mia looks sad"
+  - text: Mia
+- paragraph: Jax I made a new group called Everyone But Mia. Join!
+- button "Don't join, and ask Mia to play with you"
+- button "Join so you don't miss out"
+
+## 8. part 2: right "Don't join, and ask Mia to play with you"
+badges: none
+- paragraph: Leaving someone out on purpose is bullying too. You chose to include her.
+- figure:
+  - img "Mia looks a bit better"
+  - text: Mia
+- paragraph: Jax I made a new group called Everyone But Mia. Join!
+- button "What happens next?"
+
+## 9. "What happens next?"
+badges: none
+- paragraph: Part 3 of 4. What could you do?
+- figure:
+  - img "Mia looks a bit better"
+  - text: Mia
+- paragraph: Mia I don't want to go online any more. Please don't tell anyone.
+- button "Say you care, and offer to go with her to tell a grown-up"
+- button "Promise to keep it a secret"
+
+## 10. part 3: wrong "Promise to keep it a secret"
+badges: none
+- paragraph: You want to be loyal, but Mia needs help. Safety comes before secrets. Try another way.
+- figure:
+  - img "Mia looks sad"
+  - text: Mia
+- paragraph: Mia I don't want to go online any more. Please don't tell anyone.
+- button "Choose again"
+
+## 11. "Choose again"
+badges: none
+- paragraph: Part 3 of 4. What could you do?
+- figure:
+  - img "Mia looks a bit better"
+  - text: Mia
+- paragraph: Mia I don't want to go online any more. Please don't tell anyone.
+- button "Say you care, and offer to go with her to tell a grown-up"
+- button "Promise to keep it a secret"
+
+## 12. part 3: right "Say you care, and offer to go with her to tell a grown-up"
+badges: none
+- paragraph: Getting help isn't telling tales. Some problems are too heavy for children to carry alone.
+- figure:
+  - img "Mia looks better"
+  - text: Mia
+- paragraph: Mia I don't want to go online any more. Please don't tell anyone.
+- button "What happens next?"
+
+## 13. "What happens next?"
+badges: none
+- paragraph: Part 4 of 4. What could you do?
+- figure:
+  - img "Mia looks better"
+  - text: Mia
+- paragraph: You I just remembered. I laughed at a joke about Mia last week.
+- button "Say sorry to Mia and do better"
+- button "Hope she forgets about it"
+
+## 14. part 4: wrong "Hope she forgets about it"
+badges: none
+- paragraph: Mia may still be hurting. A real sorry helps you both. Try another way.
+- figure:
+  - img "Mia looks a bit better"
+  - text: Mia
+- paragraph: You I just remembered. I laughed at a joke about Mia last week.
+- button "Choose again"
+
+## 15. "Choose again"
+badges: none
+- paragraph: Part 4 of 4. What could you do?
+- figure:
+  - img "Mia looks better"
+  - text: Mia
+- paragraph: You I just remembered. I laughed at a joke about Mia last week.
+- button "Say sorry to Mia and do better"
+- button "Hope she forgets about it"
+
+## 16. part 4: right "Say sorry to Mia and do better"
+badges: kind
+- paragraph: Everyone makes mistakes. Saying sorry is brave, and it helped Mia feel better.
+- figure:
+  - img "Mia looks happy"
+  - text: Mia
+- paragraph: Mia Thank you for sticking up for me. Want to draw together?
+- button "Play again"
+
+## 17. "Play again"
+badges: kind
+- paragraph: Part 1 of 4. What could you do?
+- figure:
+  - img "Mia looks very sad"
+  - text: Mia
+- paragraph: Jax Look at Mia's drawing. So ugly!
+- paragraph: Zed Haha, baby drawing
+- 'button "Send Mia a message: ''I like your drawing. Are you OK?''"'
+- button "Add a laughing face"
+- button "Say something nasty back to Jax"

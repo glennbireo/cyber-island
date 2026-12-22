@@ -1,0 +1,321 @@
+## 1. start
+badges: none
+- paragraph: What will you do first thing in the morning?
+- text: Early morning Empty Late morning Empty Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+
+## 2. pick "Gaming"
+badges: none
+- paragraph: Next is late morning. What will you do?
+- text: Early morning Gaming Late morning Empty Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 3. pick "Gaming"
+badges: none
+- paragraph: Next is midday. What will you do?
+- text: Early morning Gaming Late morning Gaming Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 4. pick "Gaming"
+badges: none
+- paragraph: Next is afternoon. What will you do?
+- text: Early morning Gaming Late morning Gaming Midday Gaming Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 5. pick "Gaming"
+badges: none
+- paragraph: Next is evening. What will you do?
+- text: Early morning Gaming Late morning Gaming Midday Gaming Afternoon Gaming Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 6. pick "Gaming"
+badges: none
+- paragraph: Next is before bed. What will you do?
+- text: Early morning Gaming Late morning Gaming Midday Gaming Afternoon Gaming Evening Gaming Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 7. pick "Gaming"
+badges: none
+- paragraph: Your day is full. Shall we check it?
+- text: Early morning Gaming Late morning Gaming Midday Gaming Afternoon Gaming Evening Gaming Before bed Gaming
+- button "Gaming" [disabled]
+- button "Play outside" [disabled]
+- button "Read or learn" [disabled]
+- button "Help at home" [disabled]
+- button "Friends or family" [disabled]
+- button "Quiet rest" [disabled]
+- list
+- button "Check my day"
+- button "Undo"
+
+## 8. "Check my day"
+badges: none
+- paragraph: Nearly there. Use Undo to change your day.
+- text: Early morning Gaming Late morning Gaming Midday Gaming Afternoon Gaming Evening Gaming Before bed Gaming
+- button "Gaming" [disabled]
+- button "Play outside" [disabled]
+- button "Read or learn" [disabled]
+- button "Help at home" [disabled]
+- button "Friends or family" [disabled]
+- button "Quiet rest" [disabled]
+- list:
+  - listitem: That is a lot of gaming. Try one or two parts of the day.
+  - listitem: Your body wants to move. Add some time outside.
+  - listitem: Feed your brain with some reading or learning.
+  - listitem: Make time for the people around you.
+  - listitem: Gaming right before bed can make it harder to sleep. Pick something calmer.
+- button "Check my day"
+- button "Undo"
+
+## 9. "Undo"
+badges: none
+- paragraph: Nearly there. Use Undo to change your day.
+- text: Early morning Gaming Late morning Gaming Midday Gaming Afternoon Gaming Evening Gaming Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 10. "Undo"
+badges: none
+- paragraph: Nearly there. Use Undo to change your day.
+- text: Early morning Gaming Late morning Gaming Midday Gaming Afternoon Gaming Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 11. "Undo"
+badges: none
+- paragraph: Nearly there. Use Undo to change your day.
+- text: Early morning Gaming Late morning Gaming Midday Gaming Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 12. "Undo"
+badges: none
+- paragraph: Nearly there. Use Undo to change your day.
+- text: Early morning Gaming Late morning Gaming Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 13. "Undo"
+badges: none
+- paragraph: Nearly there. Use Undo to change your day.
+- text: Early morning Gaming Late morning Empty Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 14. "Undo"
+badges: none
+- paragraph: Nearly there. Use Undo to change your day.
+- text: Early morning Empty Late morning Empty Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+
+## 15. pick "Play outside"
+badges: none
+- paragraph: Next is late morning. What will you do?
+- text: Early morning Play outside Late morning Empty Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 16. pick "Read or learn"
+badges: none
+- paragraph: Next is midday. What will you do?
+- text: Early morning Play outside Late morning Read or learn Midday Empty Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 17. pick "Help at home"
+badges: none
+- paragraph: Next is afternoon. What will you do?
+- text: Early morning Play outside Late morning Read or learn Midday Help at home Afternoon Empty Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 18. pick "Friends or family"
+badges: none
+- paragraph: Next is evening. What will you do?
+- text: Early morning Play outside Late morning Read or learn Midday Help at home Afternoon Friends or family Evening Empty Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 19. pick "Quiet rest"
+badges: none
+- paragraph: Next is before bed. What will you do?
+- text: Early morning Play outside Late morning Read or learn Midday Help at home Afternoon Friends or family Evening Quiet rest Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 20. pick "Gaming"
+badges: none
+- paragraph: Your day is full. Shall we check it?
+- text: Early morning Play outside Late morning Read or learn Midday Help at home Afternoon Friends or family Evening Quiet rest Before bed Gaming
+- button "Gaming" [disabled]
+- button "Play outside" [disabled]
+- button "Read or learn" [disabled]
+- button "Help at home" [disabled]
+- button "Friends or family" [disabled]
+- button "Quiet rest" [disabled]
+- list
+- button "Check my day"
+- button "Undo"
+
+## 21. "Check my day"
+badges: none
+- paragraph: Nearly there. Use Undo to change your day.
+- text: Early morning Play outside Late morning Read or learn Midday Help at home Afternoon Friends or family Evening Quiet rest Before bed Gaming
+- button "Gaming" [disabled]
+- button "Play outside" [disabled]
+- button "Read or learn" [disabled]
+- button "Help at home" [disabled]
+- button "Friends or family" [disabled]
+- button "Quiet rest" [disabled]
+- list:
+  - listitem: Gaming right before bed can make it harder to sleep. Pick something calmer.
+- button "Check my day"
+- button "Undo"
+
+## 22. "Undo"
+badges: none
+- paragraph: Nearly there. Use Undo to change your day.
+- text: Early morning Play outside Late morning Read or learn Midday Help at home Afternoon Friends or family Evening Quiet rest Before bed Empty
+- button "Gaming"
+- button "Play outside"
+- button "Read or learn"
+- button "Help at home"
+- button "Friends or family"
+- button "Quiet rest"
+- list
+- button "Undo"
+
+## 23. pick "Quiet rest"
+badges: none
+- paragraph: Your day is full. Shall we check it?
+- text: Early morning Play outside Late morning Read or learn Midday Help at home Afternoon Friends or family Evening Quiet rest Before bed Quiet rest
+- button "Gaming" [disabled]
+- button "Play outside" [disabled]
+- button "Read or learn" [disabled]
+- button "Help at home" [disabled]
+- button "Friends or family" [disabled]
+- button "Quiet rest" [disabled]
+- list
+- button "Check my day"
+- button "Undo"
+
+## 24. "Check my day"
+badges: balance
+- paragraph: What a great day! You had fun, and you'll sleep well too.
+- text: Early morning Play outside Late morning Read or learn Midday Help at home Afternoon Friends or family Evening Quiet rest Before bed Quiet rest
+- button "Gaming" [disabled]
+- button "Play outside" [disabled]
+- button "Read or learn" [disabled]
+- button "Help at home" [disabled]
+- button "Friends or family" [disabled]
+- button "Quiet rest" [disabled]
+- list:
+  - listitem: There is room for a little gaming too, if you would like it!
+- button "Plan another day"

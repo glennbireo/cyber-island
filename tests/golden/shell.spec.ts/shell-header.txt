@@ -1,0 +1,12 @@
+- banner:
+  - link "Cyber Islands home":
+    - /url: "#home"
+    - text: Cyber Islands
+  - link "Tuk":
+    - /url: "#tuk"
+  - link "Koki":
+    - /url: "#koki"
+  - link "Lulu":
+    - /url: "#lulu"
+  - link "Grown-ups":
+    - /url: "#grown-ups"

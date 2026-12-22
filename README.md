@@ -20,8 +20,14 @@ Open a terminal in this folder and run `claude`. It reads `CLAUDE.md` for how th
 
 The original site is plain HTML with no build step. Upload everything inside `legacy/site/` to any static web host.
 
-## Test the original site (optional)
+## Test it
 
-    pip install playwright
-    playwright install chromium
-    python3 legacy/tests/smoke.py
+The golden tests need Node 22 or later and pnpm:
+
+    pnpm install
+    pnpm exec playwright install chromium
+    pnpm golden
+
+They play all 16 games, make every certificate and take screenshots, then compare everything with the recordings in `tests/golden/`. See [tests/README.md](tests/README.md).
+
+The original Python smoke test still works too: `pip install playwright`, `playwright install chromium`, then `python3 legacy/tests/smoke.py`.

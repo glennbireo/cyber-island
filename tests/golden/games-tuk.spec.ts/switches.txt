@@ -1,0 +1,119 @@
+## 1. start
+badges: none
+- paragraph: Hmm, strangers can get in here! Let's switch things on.
+- switch "Who can chat with me Everyone"
+- switch "Who can join my world Anyone"
+- switch "Voice chat with strangers Allowed"
+- switch "Show where I am On"
+- switch "Buying things Buy straight away"
+- switch "Extra sign-in check Off"
+- paragraph: "Shield power: 0 of 6"
+- button "Start again"
+
+## 2. switch 1 on
+badges: none
+- paragraph: Now strangers can't message you.
+- switch "Who can chat with me Only friends I know" [checked]
+- switch "Who can join my world Anyone"
+- switch "Voice chat with strangers Allowed"
+- switch "Show where I am On"
+- switch "Buying things Buy straight away"
+- switch "Extra sign-in check Off"
+- paragraph: "Shield power: 1 of 6"
+- button "Start again"
+
+## 3. switch 1 off again
+badges: none
+- paragraph: Careful, that one is open again.
+- switch "Who can chat with me Everyone"
+- switch "Who can join my world Anyone"
+- switch "Voice chat with strangers Allowed"
+- switch "Show where I am On"
+- switch "Buying things Buy straight away"
+- switch "Extra sign-in check Off"
+- paragraph: "Shield power: 0 of 6"
+- button "Start again"
+
+## 4. "Start again"
+badges: none
+- paragraph: Back to the start. Let's switch things on.
+- switch "Who can chat with me Everyone"
+- switch "Who can join my world Anyone"
+- switch "Voice chat with strangers Allowed"
+- switch "Show where I am On"
+- switch "Buying things Buy straight away"
+- switch "Extra sign-in check Off"
+- paragraph: "Shield power: 0 of 6"
+- button "Start again"
+
+## 5. switch 1 on
+badges: none
+- paragraph: Now strangers can't message you.
+- switch "Who can chat with me Only friends I know" [checked]
+- switch "Who can join my world Anyone"
+- switch "Voice chat with strangers Allowed"
+- switch "Show where I am On"
+- switch "Buying things Buy straight away"
+- switch "Extra sign-in check Off"
+- paragraph: "Shield power: 1 of 6"
+- button "Start again"
+
+## 6. switch 2 on
+badges: none
+- paragraph: Now nobody can sneak in and wreck your builds.
+- switch "Who can chat with me Only friends I know" [checked]
+- switch "Who can join my world Only people I invite" [checked]
+- switch "Voice chat with strangers Allowed"
+- switch "Show where I am On"
+- switch "Buying things Buy straight away"
+- switch "Extra sign-in check Off"
+- paragraph: "Shield power: 2 of 6"
+- button "Start again"
+
+## 7. switch 3 on
+badges: none
+- paragraph: Your voice can give away your age and who is at home.
+- switch "Who can chat with me Only friends I know" [checked]
+- switch "Who can join my world Only people I invite" [checked]
+- switch "Voice chat with strangers Not allowed" [checked]
+- switch "Show where I am On"
+- switch "Buying things Buy straight away"
+- switch "Extra sign-in check Off"
+- paragraph: "Shield power: 3 of 6"
+- button "Start again"
+
+## 8. switch 4 on
+badges: none
+- paragraph: Nobody needs to know where you live or play.
+- switch "Who can chat with me Only friends I know" [checked]
+- switch "Who can join my world Only people I invite" [checked]
+- switch "Voice chat with strangers Not allowed" [checked]
+- switch "Show where I am Off" [checked]
+- switch "Buying things Buy straight away"
+- switch "Extra sign-in check Off"
+- paragraph: "Shield power: 4 of 6"
+- button "Start again"
+
+## 9. switch 5 on
+badges: none
+- paragraph: No surprise bills!
+- switch "Who can chat with me Only friends I know" [checked]
+- switch "Who can join my world Only people I invite" [checked]
+- switch "Voice chat with strangers Not allowed" [checked]
+- switch "Show where I am Off" [checked]
+- switch "Buying things Ask a grown-up first" [checked]
+- switch "Extra sign-in check Off"
+- paragraph: "Shield power: 5 of 6"
+- button "Start again"
+
+## 10. switch 6 on
+badges: switches
+- paragraph: Even if someone gets your password, they still need a second code. Full power!
+- switch "Who can chat with me Only friends I know" [checked]
+- switch "Who can join my world Only people I invite" [checked]
+- switch "Voice chat with strangers Not allowed" [checked]
+- switch "Show where I am Off" [checked]
+- switch "Buying things Ask a grown-up first" [checked]
+- switch "Extra sign-in check On" [checked]
+- paragraph: "Shield power: 6 of 6"
+- button "Start again"

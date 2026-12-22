@@ -1,0 +1,204 @@
+## 1. start (answers disabled until two checks)
+badges: none
+- paragraph: Post 1 of 5. Tap at least two checks before you decide.
+- heading "A purple elephant was born at the zoo!" [level=3]
+- button "Who posted it?"
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 2. post 1: check "Who posted it?"
+badges: none
+- paragraph: Post 1 of 5. Tap at least two checks before you decide.
+- heading "A purple elephant was born at the zoo!" [level=3]
+- button "Who posted it? An account made yesterday, with no real name."
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 3. post 1: check "Do others say so?"
+badges: none
+- paragraph: Post 1 of 5. Tap at least two checks before you decide.
+- heading "A purple elephant was born at the zoo!" [level=3]
+- button "Who posted it? An account made yesterday, with no real name."
+- button "Do others say so? The zoo's own website says nothing about it."
+- button "Look or listen closely"
+- button "It's real"
+- button "It's fake"
+
+## 4. card 1: right, "It's fake"
+badges: none
+- paragraph: Sharp eyes! It's fake. A brand new account, no other reports and an extra leg.
+- heading "A purple elephant was born at the zoo!" [level=3]
+- button "Who posted it? An account made yesterday, with no real name."
+- button "Do others say so? The zoo's own website says nothing about it."
+- button "Look or listen closely Count the legs. There are five!"
+- button "Next post"
+
+## 5. "Next post"
+badges: none
+- paragraph: Post 2 of 5. Tap at least two checks before you decide.
+- heading "Baby turtles hatch on the beach" [level=3]
+- button "Who posted it?"
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 6. post 2: check "Who posted it?"
+badges: none
+- paragraph: Post 2 of 5. Tap at least two checks before you decide.
+- heading "Baby turtles hatch on the beach" [level=3]
+- button "Who posted it? A wildlife group that has posted for years."
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 7. post 2: check "Do others say so?"
+badges: none
+- paragraph: Post 2 of 5. Tap at least two checks before you decide.
+- heading "Baby turtles hatch on the beach" [level=3]
+- button "Who posted it? A wildlife group that has posted for years."
+- button "Do others say so? Two news websites tell the same story."
+- button "Look or listen closely"
+- button "It's real"
+- button "It's fake"
+
+## 8. card 2: right, "It's real"
+badges: none
+- paragraph: Sharp eyes! It's real. A trusted group posted it and others back it up.
+- heading "Baby turtles hatch on the beach" [level=3]
+- button "Who posted it? A wildlife group that has posted for years."
+- button "Do others say so? Two news websites tell the same story."
+- button "Look or listen closely It shows the place and the date."
+- button "Next post"
+
+## 9. "Next post"
+badges: none
+- paragraph: Post 3 of 5. Tap at least two checks before you decide.
+- 'heading "A voice message from your cousin: ''Send me your password, quick!''" [level=3]'
+- button "Who posted it?"
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 10. post 3: check "Who posted it?"
+badges: none
+- paragraph: Post 3 of 5. Tap at least two checks before you decide.
+- 'heading "A voice message from your cousin: ''Send me your password, quick!''" [level=3]'
+- button "Who posted it? It came from a number you don't know."
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 11. post 3: check "Do others say so?"
+badges: none
+- paragraph: Post 3 of 5. Tap at least two checks before you decide.
+- 'heading "A voice message from your cousin: ''Send me your password, quick!''" [level=3]'
+- button "Who posted it? It came from a number you don't know."
+- button "Do others say so? You ask your cousin face to face. They never sent it!"
+- button "Look or listen closely"
+- button "It's real"
+- button "It's fake"
+
+## 12. card 3: right, "It's fake"
+badges: none
+- paragraph: Sharp eyes! It's fake. Sounding right isn't proof, but asking your cousin in person was.
+- 'heading "A voice message from your cousin: ''Send me your password, quick!''" [level=3]'
+- button "Who posted it? It came from a number you don't know."
+- button "Do others say so? You ask your cousin face to face. They never sent it!"
+- button "Look or listen closely It sounds just like your cousin. AI can copy voices."
+- button "Next post"
+
+## 13. "Next post"
+badges: none
+- paragraph: Post 4 of 5. Tap at least two checks before you decide.
+- heading "Famous gamer gives away 1,000 free consoles!" [level=3]
+- button "Who posted it?"
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 14. post 4: check "Who posted it?"
+badges: none
+- paragraph: Post 4 of 5. Tap at least two checks before you decide.
+- heading "Famous gamer gives away 1,000 free consoles!" [level=3]
+- button "Who posted it? The name is spelled with a zero instead of an O."
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 15. post 4: check "Do others say so?"
+badges: none
+- paragraph: Post 4 of 5. Tap at least two checks before you decide.
+- heading "Famous gamer gives away 1,000 free consoles!" [level=3]
+- button "Who posted it? The name is spelled with a zero instead of an O."
+- button "Do others say so? The gamer's real channel doesn't mention it."
+- button "Look or listen closely"
+- button "It's real"
+- button "It's fake"
+
+## 16. card 4: right, "It's fake"
+badges: none
+- paragraph: Sharp eyes! It's fake. Tricksters copy famous people to make you click.
+- heading "Famous gamer gives away 1,000 free consoles!" [level=3]
+- button "Who posted it? The name is spelled with a zero instead of an O."
+- button "Do others say so? The gamer's real channel doesn't mention it."
+- button "Look or listen closely The mouth doesn't match the words."
+- button "Next post"
+
+## 17. "Next post"
+badges: none
+- paragraph: Post 5 of 5. Tap at least two checks before you decide.
+- heading "Dolphins swim beside the ferry" [level=3]
+- button "Who posted it?"
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 18. post 5: check "Who posted it?"
+badges: none
+- paragraph: Post 5 of 5. Tap at least two checks before you decide.
+- heading "Dolphins swim beside the ferry" [level=3]
+- button "Who posted it? The ferry company's own page."
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]
+
+## 19. post 5: check "Do others say so?"
+badges: none
+- paragraph: Post 5 of 5. Tap at least two checks before you decide.
+- heading "Dolphins swim beside the ferry" [level=3]
+- button "Who posted it? The ferry company's own page."
+- button "Do others say so? Three passengers posted it from different sides."
+- button "Look or listen closely"
+- button "It's real"
+- button "It's fake"
+
+## 20. card 5: right, "It's real"
+badges: fake
+- paragraph: Sharp eyes! It's real. Several people who were there saw the same thing.
+- heading "Dolphins swim beside the ferry" [level=3]
+- button "Who posted it? The ferry company's own page."
+- button "Do others say so? Three passengers posted it from different sides."
+- button "Look or listen closely The light and water look right."
+- button "5 out of 5. Play again"
+
+## 21. "Play again"
+badges: fake
+- paragraph: Post 1 of 5. Tap at least two checks before you decide.
+- heading "A purple elephant was born at the zoo!" [level=3]
+- button "Who posted it?"
+- button "Do others say so?"
+- button "Look or listen closely"
+- button "It's real" [disabled]
+- button "It's fake" [disabled]

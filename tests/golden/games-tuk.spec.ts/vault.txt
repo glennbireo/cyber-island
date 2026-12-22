@@ -1,0 +1,140 @@
+## 1. start
+badges: none
+- paragraph: Pick four blocks for your wall. Which ones are hard to guess?
+- text: Empty Empty Empty Empty
+- button "password"
+- button "12345"
+- button "your name"
+- button "your pet"
+- button "pickle"
+- button "volcano"
+- button "trumpet"
+- button "sock"
+- button "tiger"
+- button "cloud"
+
+## 2. pick "pickle"
+badges: none
+- paragraph: Pick four blocks for your wall. Which ones are hard to guess?
+- text: pickle Empty Empty Empty
+- button "password"
+- button "12345"
+- button "your name"
+- button "your pet"
+- button "volcano"
+- button "trumpet"
+- button "sock"
+- button "tiger"
+- button "cloud"
+- button "Undo"
+
+## 3. "Undo"
+badges: none
+- paragraph: Pick four blocks for your wall. Which ones are hard to guess?
+- text: Empty Empty Empty Empty
+- button "password"
+- button "12345"
+- button "your name"
+- button "your pet"
+- button "pickle"
+- button "volcano"
+- button "trumpet"
+- button "sock"
+- button "tiger"
+- button "cloud"
+
+## 4. pick "password"
+badges: none
+- paragraph: Pick four blocks for your wall. Which ones are hard to guess?
+- text: password Empty Empty Empty
+- button "12345"
+- button "your name"
+- button "your pet"
+- button "pickle"
+- button "volcano"
+- button "trumpet"
+- button "sock"
+- button "tiger"
+- button "cloud"
+- button "Undo"
+
+## 5. pick "pickle"
+badges: none
+- paragraph: Pick four blocks for your wall. Which ones are hard to guess?
+- text: password pickle Empty Empty
+- button "12345"
+- button "your name"
+- button "your pet"
+- button "volcano"
+- button "trumpet"
+- button "sock"
+- button "tiger"
+- button "cloud"
+- button "Undo"
+
+## 6. pick "volcano"
+badges: none
+- paragraph: Pick four blocks for your wall. Which ones are hard to guess?
+- text: password pickle volcano Empty
+- button "12345"
+- button "your name"
+- button "your pet"
+- button "trumpet"
+- button "sock"
+- button "tiger"
+- button "cloud"
+- button "Undo"
+
+## 7. pick "trumpet"
+badges: none
+- paragraph: Pick four blocks for your wall. Which ones are hard to guess?
+- text: password pickle volcano trumpet
+- button "Send in the Guess-o-bot"
+- button "Undo"
+
+## 8. "Send in the Guess-o-bot"
+badges: none
+- paragraph: Crunch! "password" broke because it is the first word everyone tries. Swap the orange blocks for random words.
+- text: password pickle volcano trumpet
+- button "Fix my wall"
+
+## 9. "Fix my wall"
+badges: none
+- paragraph: Crunch! "password" broke because it is the first word everyone tries. Swap the orange blocks for random words.
+- text: pickle volcano trumpet Empty
+- button "password"
+- button "12345"
+- button "your name"
+- button "your pet"
+- button "sock"
+- button "tiger"
+- button "cloud"
+- button "Undo"
+
+## 10. pick "sock"
+badges: none
+- paragraph: Crunch! "password" broke because it is the first word everyone tries. Swap the orange blocks for random words.
+- text: pickle volcano trumpet sock
+- button "Send in the Guess-o-bot"
+- button "Undo"
+
+## 11. "Send in the Guess-o-bot"
+badges: vault
+- paragraph: Clang! The wall held. Don't use this exact one, though. Invent your own secret words.
+- text: pickle volcano trumpet sock
+- button "Build another"
+
+## 12. "Build another"
+badges: vault
+- paragraph: Pick four blocks for your wall. Which ones are hard to guess?
+- text: Empty Empty Empty Empty
+- button "password"
+- button "12345"
+- button "your name"
+- button "your pet"
+- button "pickle"
+- button "volcano"
+- button "trumpet"
+- button "sock"
+- button "tiger"
+- button "cloud"

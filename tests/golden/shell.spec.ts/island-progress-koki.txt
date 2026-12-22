@@ -1,0 +1,12 @@
+- banner:
+  - text: Koki's lookout
+  - img "5 of 5 feathers":
+    - img
+    - img
+    - img
+    - img
+    - img
+  - button "Sound off"
+- heading "Your certificate" [level=2]
+- paragraph: You finished every game here! Add your name and save your certificate as a PDF.
+- button "Get my certificate"

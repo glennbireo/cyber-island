@@ -1,0 +1,125 @@
+## 1. start
+badges: none
+- paragraph: App 1 of 3. Tap to switch between Block and Allow.
+- heading "Torch app wants to:" [level=3]
+- switch "Turn on the light Block"
+- switch "See your contacts Block"
+- switch "Know where you are Block"
+- button "Check my choices"
+
+## 2. app 1: check with everything blocked
+badges: none
+- paragraph: Not quite. Read the reasons, change your choices and check again.
+- heading "Torch app wants to:" [level=3]
+- switch "Turn on the light Block Change this one. That is its whole job."
+- switch "See your contacts Block Yes. A torch has no reason to know your friends."
+- switch "Know where you are Block Yes. Light works anywhere. It doesn't need your location."
+- button "Check my choices"
+
+## 3. app 1: allow "Turn on the light"
+badges: none
+- paragraph: Not quite. Read the reasons, change your choices and check again.
+- heading "Torch app wants to:" [level=3]
+- switch "Turn on the light Allow" [checked]
+- switch "See your contacts Block"
+- switch "Know where you are Block"
+- button "Check my choices"
+
+## 4. app 1: check
+badges: none
+- paragraph: Perfect! It gets what it needs and nothing more.
+- heading "Torch app wants to:" [level=3]
+- switch "Turn on the light Allow Yes. That is its whole job." [checked]
+- switch "See your contacts Block Yes. A torch has no reason to know your friends."
+- switch "Know where you are Block Yes. Light works anywhere. It doesn't need your location."
+- button "Next app"
+
+## 5. "Next app"
+badges: none
+- paragraph: App 2 of 3. Tap to switch between Block and Allow.
+- heading "Drawing app wants to:" [level=3]
+- switch "Save your pictures Block"
+- switch "Listen with the microphone Block"
+- switch "Read your messages Block"
+- button "Check my choices"
+
+## 6. app 2: check with everything blocked
+badges: none
+- paragraph: Not quite. Read the reasons, change your choices and check again.
+- heading "Drawing app wants to:" [level=3]
+- switch "Save your pictures Block Change this one. You want to keep your drawings."
+- switch "Listen with the microphone Block Yes. You can't draw with your voice!"
+- switch "Read your messages Block Yes. Your messages are private."
+- button "Check my choices"
+
+## 7. app 2: allow "Save your pictures"
+badges: none
+- paragraph: Not quite. Read the reasons, change your choices and check again.
+- heading "Drawing app wants to:" [level=3]
+- switch "Save your pictures Allow" [checked]
+- switch "Listen with the microphone Block"
+- switch "Read your messages Block"
+- button "Check my choices"
+
+## 8. app 2: check
+badges: none
+- paragraph: Perfect! It gets what it needs and nothing more.
+- heading "Drawing app wants to:" [level=3]
+- switch "Save your pictures Allow Yes. You want to keep your drawings." [checked]
+- switch "Listen with the microphone Block Yes. You can't draw with your voice!"
+- switch "Read your messages Block Yes. Your messages are private."
+- button "Next app"
+
+## 9. "Next app"
+badges: none
+- paragraph: App 3 of 3. Tap to switch between Block and Allow.
+- heading "Family video call app wants to:" [level=3]
+- switch "Use the camera Block"
+- switch "Use the microphone Block"
+- switch "Know where you are Block"
+- button "Check my choices"
+
+## 10. app 3: check with everything blocked
+badges: none
+- paragraph: Not quite. Read the reasons, change your choices and check again.
+- heading "Family video call app wants to:" [level=3]
+- switch "Use the camera Block Change this one. Grandma wants to see you."
+- switch "Use the microphone Block Change this one. Grandma wants to hear you."
+- switch "Know where you are Block Yes. A call works without it."
+- button "Check my choices"
+
+## 11. app 3: allow "Use the camera"
+badges: none
+- paragraph: Not quite. Read the reasons, change your choices and check again.
+- heading "Family video call app wants to:" [level=3]
+- switch "Use the camera Allow" [checked]
+- switch "Use the microphone Block"
+- switch "Know where you are Block"
+- button "Check my choices"
+
+## 12. app 3: allow "Use the microphone"
+badges: none
+- paragraph: Not quite. Read the reasons, change your choices and check again.
+- heading "Family video call app wants to:" [level=3]
+- switch "Use the camera Allow" [checked]
+- switch "Use the microphone Allow" [checked]
+- switch "Know where you are Block"
+- button "Check my choices"
+
+## 13. app 3: check
+badges: apps
+- paragraph: All three apps are under control. Great gatekeeping!
+- heading "Family video call app wants to:" [level=3]
+- switch "Use the camera Allow Yes. Grandma wants to see you." [checked]
+- switch "Use the microphone Allow Yes. Grandma wants to hear you." [checked]
+- switch "Know where you are Block Yes. A call works without it."
+- button "Play again"
+
+## 14. "Play again"
+badges: apps
+- paragraph: App 1 of 3. Tap to switch between Block and Allow.
+- heading "Torch app wants to:" [level=3]
+- switch "Turn on the light Block"
+- switch "See your contacts Block"
+- switch "Know where you are Block"
+- button "Check my choices"

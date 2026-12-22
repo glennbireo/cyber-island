@@ -3,3 +3,12 @@ __pycache__/
 
 # copy of the project, not source
 cyber-islands.zip
+
+# Node and test output
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+.next/
+out/
+*.tsbuildinfo

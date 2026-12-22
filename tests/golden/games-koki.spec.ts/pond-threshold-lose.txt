@@ -1,0 +1,90 @@
+## 1. start
+badges: none
+- paragraph: Fish 1 of 7. Is it a scam?
+- paragraph: You won a phone! Tap here in the next 5 minutes.
+- button "Hook it, scam!"
+- button "Let it swim"
+
+## 2. card 1: wrong, "Let it swim"
+badges: none
+- paragraph: That one was a scam. A surprise prize and a rush. Two big scam signs!
+- paragraph: You won a phone! Tap here in the next 5 minutes.
+- button "Next fish"
+
+## 3. "Next fish"
+badges: none
+- paragraph: Fish 2 of 7. Is it a scam?
+- paragraph: Your account is locked. Send your password to fix it.
+- button "Hook it, scam!"
+- button "Let it swim"
+
+## 4. card 2: wrong, "Let it swim"
+badges: none
+- paragraph: That one was a scam. It tries to scare you. Nobody real asks for your password.
+- paragraph: Your account is locked. Send your password to fix it.
+- button "Next fish"
+
+## 5. "Next fish"
+badges: none
+- paragraph: Fish 3 of 7. Is it a scam?
+- paragraph: It's your teacher on a new number. What is your home address?
+- button "Hook it, scam!"
+- button "Let it swim"
+
+## 6. card 3: wrong, "Let it swim"
+badges: none
+- paragraph: That one was a scam. Anyone can pretend to be a teacher. Check with your school or a grown-up.
+- paragraph: It's your teacher on a new number. What is your home address?
+- button "Next fish"
+
+## 7. "Next fish"
+badges: none
+- paragraph: Fish 4 of 7. Is it a scam?
+- paragraph: Your parcel is stuck. Pay at parcl-help.example
+- button "Hook it, scam!"
+- button "Let it swim"
+
+## 8. card 4: right, "Hook it, scam!"
+badges: none
+- paragraph: Hooked! The link is spelled strangely, and it wants money.
+- paragraph: Your parcel is stuck. Pay at parcl-help.example
+- button "Next fish"
+
+## 9. "Next fish"
+badges: none
+- paragraph: Fish 5 of 7. Is it a scam?
+- paragraph: "Mum: See you at the gate at 3, like we planned."
+- button "Hook it, scam!"
+- button "Let it swim"
+
+## 10. card 5: right, "Let it swim"
+badges: none
+- paragraph: Splash, off it goes! It's from a number you know, about a plan you made together.
+- paragraph: "Mum: See you at the gate at 3, like we planned."
+- button "Next fish"
+
+## 11. "Next fish"
+badges: none
+- paragraph: Fish 6 of 7. Is it a scam?
+- paragraph: "Library: Your book is due back on Monday."
+- button "Hook it, scam!"
+- button "Let it swim"
+
+## 12. card 6: right, "Let it swim"
+badges: none
+- paragraph: Splash, off it goes! It asks for nothing private and has no link to tap.
+- paragraph: "Library: Your book is due back on Monday."
+- button "Next fish"
+
+## 13. "Next fish"
+badges: none
+- paragraph: Fish 7 of 7. Is it a scam?
+- paragraph: "Coach, in the team group: Practice is at 4, same as always."
+- button "Hook it, scam!"
+- button "Let it swim"
+
+## 14. card 7: right, "Let it swim"
+badges: none
+- paragraph: Splash, off it goes! You know the group, and it matches what you already knew.
+- paragraph: "Coach, in the team group: Practice is at 4, same as always."
+- button "4 out of 7. Play again"
