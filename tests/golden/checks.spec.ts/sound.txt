@@ -1,0 +1,21 @@
+## right answer with sound off
+(silent)
+## sound on
+triangle 523 Hz, +0.00 s, gain 0.16 →0.001, stop +0.21 s
+triangle 659 Hz, +0.11 s, gain 0.16 →0.001, stop +0.32 s
+triangle 784 Hz, +0.22 s, gain 0.16 →0.001, stop +0.43 s
+## next message
+(silent)
+## wrong answer
+triangle 300 Hz, +0.00 s, gain 0.16 →0.001, stop +0.21 s
+triangle 240 Hz, +0.11 s, gain 0.16 →0.001, stop +0.32 s
+## next message, then right answer
+triangle 523 Hz, +0.00 s, gain 0.16 →0.001, stop +0.21 s
+triangle 659 Hz, +0.11 s, gain 0.16 →0.001, stop +0.32 s
+triangle 784 Hz, +0.22 s, gain 0.16 →0.001, stop +0.43 s
+## vault: pick "password"
+triangle 520 Hz, +0.00 s, gain 0.16 →0.001, stop +0.21 s
+## sound off
+(silent)
+## next message with sound off
+(silent)

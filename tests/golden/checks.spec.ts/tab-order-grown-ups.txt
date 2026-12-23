@@ -1,0 +1,11 @@
+a#logo Cyber Islands home
+a Tuk
+a Koki
+a Lulu
+a Grown-ups
+a findahelpline.com
+a Parental controls
+a Family settings guide
+a eSafety gaming advice
+button#wipe Clear all badges
+(page)

@@ -1,0 +1,49 @@
+a#logo Cyber Islands home
+a Tuk
+a Koki
+a Lulu
+a Grown-ups
+a Tuk's quest
+button#snd Sound off
+a Chat patrol
+a Name fixer
+a Vault builder
+a Trick spotter
+a Shield switches
+a The secret friend
+button Fine to answer
+button Stop and tell
+button Sam
+button Dragon
+button 2016
+button password
+button 12345
+button your name
+button your pet
+button pickle
+button volcano
+button trumpet
+button sock
+button tiger
+button cloud
+button www.free-gemz-4u.example
+button FREE 10,000 gems!
+button 
+button Only 2 minutes left!
+button Type your game password here
+button Download the gem machine
+button[switch] Who can chat with meEveryone
+button[switch] Who can join my worldAnyone
+button[switch] Voice chat with strangersAllowed
+button[switch] Show where I amOn
+button[switch] Buying thingsBuy straight away
+button[switch] Extra sign-in checkOff
+button#sreset Start again
+button Tell a grown-up about the gift
+button Keep the coins and say nothing
+a Roblox parental controls
+a Minecraft controls
+a eSafety's gaming advice
+a findahelpline.com
+button#wipe Clear my shields
+(page)

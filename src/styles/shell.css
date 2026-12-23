@@ -1,6 +1,7 @@
 /* Ported from legacy/site/index.html by scripts/port-css.mjs, then edited by hand:
    - the page layout (column, overflow hidden) applies only when no island is shown
-   - body>header became body>[role=banner], so an island keeps the only <header> element
+   - body>header became body>[data-bar], so an island keeps the only <header> element (the bar is a
+     banner on home and grown-ups, and a navigation landmark on an island, whose header is the banner)
    - the iframe rules are gone, and the keyframes are named shell-b */
 :root {
   color-scheme: light dark;
@@ -47,7 +48,7 @@ body:not(:has([data-island])) {
 :root {
   --bar: 56px;
 }
-body:has([data-island]) > [role='banner'] {
+body:has([data-island]) > [data-bar] {
   position: sticky;
   top: 0;
   z-index: 10;
@@ -120,7 +121,7 @@ button {
     transition: none !important;
   }
 }
-body > [role='banner'] {
+body > [data-bar] {
   background: var(--deep);
   color: #fff;
   padding: 6px max(3vw, 12px);
@@ -129,7 +130,7 @@ body > [role='banner'] {
   gap: 6px;
   flex: none;
 }
-body > [role='banner'] a {
+body > [data-bar] a {
   color: #fff;
   text-decoration: none;
   min-height: 44px;
@@ -141,7 +142,7 @@ body > [role='banner'] a {
   font-size: 16px;
   white-space: nowrap;
 }
-body > [role='banner'] a[aria-current] {
+body > [data-bar] a[aria-current] {
   background: #ffd23f;
   color: var(--deep);
 }
@@ -159,7 +160,7 @@ body > [role='banner'] a[aria-current] {
   #logo span {
     display: none;
   }
-  body > [role='banner'] a {
+  body > [data-bar] a {
     padding: 0 10px;
   }
 }

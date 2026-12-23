@@ -1,0 +1,4 @@
+#home: b, b, b
+#tuk: bb, wv
+#koki: lk, sw
+#lulu: sy

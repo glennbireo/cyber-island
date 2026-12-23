@@ -23,5 +23,26 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm test
       - run: pnpm build
-      # The golden suite (pnpm golden) is not run here yet: its screenshots were
-      # recorded on Windows, and Linux draws text slightly differently. See Phase 4.
+
+  # The golden tests: the new app must still match what the legacy site recorded.
+  # Windows, because the screenshots were recorded on Windows and Linux draws text
+  # slightly differently. Never re-record them to make this pass.
+  golden:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright install chromium
+      - run: pnpm build
+      - run: pnpm golden:web
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: playwright-report
+          retention-days: 7
