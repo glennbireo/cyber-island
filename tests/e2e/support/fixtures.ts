@@ -39,6 +39,14 @@ export class Target {
   /** Opens the home page, or a legacy hash route such as "#tuk-vault" or "#grown-ups". */
   async open(hash = '#home') {
     await this.page.goto(`/${hash}`, { waitUntil: 'domcontentloaded' });
+    // Legacy draws its page in an inline script, before DOMContentLoaded. The web app
+    // draws once its JavaScript has run, so wait for the page the hash leads to.
+    if (TARGET === 'web') {
+      const h = hash.slice(1);
+      const island = ISLANDS.find((i) => h === i || h.startsWith(`${i}-`));
+      const page = h === 'grown-ups' ? '#adults' : island ? `[data-island="${island}"]` : '#home';
+      await this.page.locator(page).waitFor({ state: 'attached' });
+    }
   }
 
   /** Opens an island at a game through the shell, as a child would, and returns its root. */
@@ -53,9 +61,18 @@ export class Target {
     return TARGET === 'legacy' ? this.page.frameLocator(`iframe[src="${island}.html"]`) : this.page;
   }
 
-  /** The island page on its own, for screenshots of its sections. */
+  /**
+   * The island page, for its text and screenshots of its sections. Legacy: the page on its
+   * own. Web: the island inside the app (it keeps hash routes, because the goldens record
+   * links such as "#tuk-vault"), once it has been drawn.
+   */
   async openIslandPage(island: Island) {
-    await this.page.goto(TARGET === 'legacy' ? `/${island}.html` : `/${island}`, { waitUntil: 'domcontentloaded' });
+    if (TARGET === 'legacy') {
+      await this.page.goto(`/${island}.html`, { waitUntil: 'domcontentloaded' });
+      return;
+    }
+    await this.open(`#${island}`);
+    await this.page.locator('#certificate').waitFor({ state: 'attached' });
   }
 
   async badges(island: Island): Promise<string[]> {
