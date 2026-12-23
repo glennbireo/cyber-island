@@ -12,9 +12,13 @@ import { Use } from './ui';
 
 export function Bar() {
   const current = useApp((s) => currentLink(s.route));
+  const onIsland = useApp((s) => s.route.view === 'island');
   const link = (href: string) => ({ href, 'aria-current': href === current ? ('page' as const) : undefined });
+  // In legacy an island's <header> was the banner of its own iframe document. Now they share
+  // one page, so on an island the bar is a navigation landmark and the island keeps the banner.
+  const landmark = onIsland ? { role: 'navigation', 'aria-label': 'Cyber Islands' } : { role: 'banner' };
   return (
-    <div role="banner">
+    <div data-bar="" {...landmark}>
       <a id="logo" {...link('#home')} aria-label="Cyber Islands home">
         <svg width="38" height="34" viewBox="0 0 38 34" aria-hidden="true" dangerouslySetInnerHTML={{ __html: LOGO }} />
         <span>Cyber Islands</span>

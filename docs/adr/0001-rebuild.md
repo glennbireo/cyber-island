@@ -34,3 +34,5 @@ Cyber Islands is a plain HTML, CSS and JavaScript site: a shell page plus three 
 - The site stays **one page with hash routes** (`#tuk`, `#tuk-vault`) instead of separate `/tuk` pages, because the golden tests record those links.
 - The legacy CSS was **copied into one file per page and scoped** with `:where([data-island=…])` instead of CSS Modules, so every rule and its weight stay exactly as before.
 - Drawings are **SVG strings** in `src/art`, and fonts are plain `@font-face` rules (both from Phase 2).
+
+**Phase 4 (23 December 2026).** One accessibility fix, with no visible change. In legacy each island's `<header>` was the banner of its own iframe document. Now the island and the shell bar share one page, and axe flagged two banners. On an island the shell bar is now a navigation landmark called "Cyber Islands", and the island keeps its banner. On home and grown-ups the bar is still the banner.

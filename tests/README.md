@@ -21,6 +21,7 @@ These tests record how the original site (`legacy/site/`) behaves, then check th
 | `shell.spec.ts` | `*.txt` | Routes, scrolling to games, badge counts, clearing badges, half-played games surviving, the 2.6 s certificate, Cyber Hero, and the text of every page. |
 | `visual.spec.ts` | 192 PNGs | Every section at 360, 768 and 1280 px, in light and dark, with reduced motion. Also checks that the `data-theme` override wins over the system theme. |
 | `smoke.spec.ts` | none | A port of `legacy/tests/smoke.py`. |
+| `checks.spec.ts` | `tab-order-*.txt`, `motion-*.txt`, `sound.txt`, `game-top.txt` | Added in Phase 4. An axe scan of every route in light and dark (must find nothing); the keyboard tab order; which animations run with and without reduced motion; the three sound tones (wave, pitch, timing, volume), and silence until sound is turned on; the room above each game after a game link; the 250 ms certificate debounce; and privacy: the child's name is never stored, put in a URL or sent, and the new app loads nothing from other sites. |
 
 ## How the recordings stay the same every run
 
@@ -43,5 +44,9 @@ The specs find things by these ids and roles. Keep them, or change the specs and
 Only re-record if the legacy site really changes, which the design freeze rules out:
 
     pnpm golden:record
+
+A new spec records its missing goldens from the legacy site, without touching the others:
+
+    pnpm golden tests/e2e/<spec>.spec.ts --update-snapshots=missing
 
 Never re-record while testing the new app (`pnpm golden:web`), or the goldens stop meaning anything.

@@ -66,26 +66,28 @@ cyber-islands/
 
 Use this as the acceptance checklist. Every item needs a test or a manual check by the end of Phase 5.
 
+Ticked in Phase 4. After each item, in brackets, is the spec that checks it, on both sites against the same goldens (in `tests/e2e/` unless it is a unit test). Real devices and a screen reader are still checked by hand: see the Phase 4 status.
+
 **Badges and storage**
-- [ ] Same keys (`tuk-shields`, `koki-feathers`, `lulu-leaves`) and the same JSON array format.
-- [ ] Unknown ids are filtered out on read, and bad JSON is ignored.
-- [ ] "Clear all badges" (grown-ups) and "Clear my shields" (Tuk footer only) behave as today. The shell version also resets games that are part-way through.
-- [ ] The privacy text stays true: badges are saved only in this browser, and nothing is sent anywhere.
+- [x] Same keys (`tuk-shields`, `koki-feathers`, `lulu-leaves`) and the same JSON array format. *(every play-through reads the stored badges; `badges.test.ts`)*
+- [x] Unknown ids are filtered out on read, and bad JSON is ignored. *(shell: "unknown ids and broken data are ignored")*
+- [x] "Clear all badges" (grown-ups) and "Clear my shields" (Tuk footer only) behave as today. The shell version also resets games that are part-way through. *(shell: the two "Clear" tests)*
+- [x] The privacy text stays true: badges are saved only in this browser, and nothing is sent anywhere. *(checks: privacy; grown-ups page text golden)*
 
 **Navigation**
-- [ ] `#home`, `#tuk`, `#tuk-vault`, `#grown-ups` keep working. (They are still the routes: see the Phase 3 status.)
-- [ ] Clicking the same game link again scrolls to it again.
-- [ ] Moving between islands keeps each island's half-played games (today the iframes stay loaded and are only hidden).
-- [ ] Scrolling to a game leaves room for the sticky header (`scroll-padding-top: 72px`).
+- [x] `#home`, `#tuk`, `#tuk-vault`, `#grown-ups` keep working. (They are still the routes: see the Phase 3 status.) *(shell: routes)*
+- [x] Clicking the same game link again scrolls to it again. *(shell)*
+- [x] Moving between islands keeps each island's half-played games (today the iframes stay loaded and are only hidden). *(shell)*
+- [x] Scrolling to a game leaves room for the sticky header (`scroll-padding-top: 72px`). *(checks: each game lands the same distance below the bar as in legacy, 72 px on Tuk and 0 on Koki and Lulu, and nothing covers it)*
 
 **Certificates**
-- [ ] The certificate stays locked until its island is complete. The Cyber Hero certificate needs all 16 games.
-- [ ] Finishing an island's last game opens its certificate dialog after 2.6 s, but only if the child is still on that island.
-- [ ] Closing an island certificate when all 16 games are won opens Cyber Hero, once per session.
-- [ ] The preview draws without a name. "Save as PDF" is enabled only once a name is typed. Input waits 250 ms (debounce) before redrawing.
-- [ ] Name: at most 28 characters, spaces trimmed and collapsed, **never stored or sent**.
-- [ ] Same layout, colours, text and date format (`en-GB`, e.g. "22 December 2026"), A4 landscape, file name `Cyber Islands certificate - <Tuk|Koki|Lulu|Cyber Hero>.pdf`.
-- [ ] After saving, the message keeps its exact wording: "Your PDF is in your downloads. Open it to print." (The other status messages belonged to the dropped `window.claude` path.)
+- [x] The certificate stays locked until its island is complete. The Cyber Hero certificate needs all 16 games. *(shell: home and island goldens with no, some and all badges)*
+- [x] Finishing an island's last game opens its certificate dialog after 2.6 s, but only if the child is still on that island. *(shell)*
+- [x] Closing an island certificate when all 16 games are won opens Cyber Hero, once per session. *(shell)*
+- [x] The preview draws without a name. "Save as PDF" is enabled only once a name is typed. Input waits 250 ms (debounce) before redrawing. *(certificates; checks: debounce, with a paused clock)*
+- [x] Name: at most 28 characters, spaces trimmed and collapsed, **never stored or sent**. *(certificates: name rules; checks: privacy)*
+- [x] Same layout, colours, text and date format (`en-GB`, e.g. "22 December 2026"), A4 landscape, file name `Cyber Islands certificate - <Tuk|Koki|Lulu|Cyber Hero>.pdf`. *(certificates: JPEGs pixel for pixel, PDFs byte for byte)*
+- [x] After saving, the message keeps its exact wording: "Your PDF is in your downloads. Open it to print." (The other status messages belonged to the dropped `window.claude` path.) *(certificates)*
 
 **Games (rules and thresholds)**
 
@@ -108,12 +110,14 @@ Use this as the acceptance checklist. Every item needs a test or a manual check 
 | Balance the day | no "hard" tips left | none |
 | Bug squad | ≥ 10 bugs, ≤ 2 helpers tapped; slow 1500 ms or fast 850 ms, each lasts ×1.7 | spawn order, cell, colour |
 
+Every rule, threshold and wrong-answer path in the table is played through by `games-tuk`, `games-koki` and `games-lulu` (win, lose, and the exact threshold), and by the unit tests of the reducers.
+
 **Feel and access**
-- [ ] Every wrong answer explains and lets the child try again. No shaming text is added.
-- [ ] Sound is off by default, with one toggle per island and the same three tones.
-- [ ] Every Tuk/Koki/Lulu line, `aria-live` region, `aria-label`, switch role and focus return (Photo detective and App gatekeeper put focus back on the item tapped) works as today.
-- [ ] Works at 360 px, by keyboard, in light and dark themes (including the `data-theme` override), and with reduced motion.
-- [ ] British spelling. Every word is copied, not retyped.
+- [x] Every wrong answer explains and lets the child try again. No shaming text is added. *(the play-throughs record every word after each wrong answer)*
+- [x] Sound is off by default, with one toggle per island and the same three tones. *(shell: sound toggle; checks: sound, which logs wave, pitch, timing and volume of every note)*
+- [x] Every Tuk/Koki/Lulu line, `aria-live` region, `aria-label`, switch role and focus return (Photo detective and App gatekeeper put focus back on the item tapped) works as today. *(accessibility trees in every play-through and page golden; games-koki: focus return)*
+- [x] Works at 360 px, by keyboard, in light and dark themes (including the `data-theme` override), and with reduced motion. *(visual: 360/768/1280 in light and dark, and the override; checks: tab order, reduced motion, axe in light and dark)*
+- [x] British spelling. Every word is copied, not retyped. *(content: data taken from the legacy scripts; every page's text golden)*
 
 ---
 
@@ -198,7 +202,7 @@ What changed from the plan above, and why:
 - **Islands scroll with the window**, as each iframe scrolled on its own. The shell bar sticks to the top. `--bar` (56 px) is added to each island's scroll padding, so a game lands where it did, just below the bar.
 - **CSS:** `scripts/port-css.mjs` copied each legacy page's CSS into `src/styles/`, then it was edited by hand (notes at the top of each file).
   - Island rules are scoped with `:where([data-island=…])`, which adds no specificity, so every rule keeps its legacy weight. This is used instead of CSS Modules, so the CSS stays line for line.
-  - The shell bar is a `div role="banner"`, so an island's `<header>` is still the page's first `header`.
+  - The shell bar is a `div` (marked `data-bar`), so an island's `<header>` is still the page's first `header`. It is the banner on home and grown-ups. On an island it is a navigation landmark called "Cyber Islands", because the island's header is the banner (changed in Phase 4, see its status).
 - **State:** `src/state/app.ts` is a small store outside React. It holds:
   - the badges
   - each island's game states and sound switch, kept while the child visits other islands, as the hidden iframes did
@@ -222,6 +226,51 @@ What changed from the plan above, and why:
 - Check privacy: no network calls apart from the site's own files. The fonts now load from the site, not Google. No analytics or tracking, as CLAUDE.md requires.
 - Test in Chrome, Safari, Firefox and Edge, plus on a real phone and a tablet.
 
+**Status: automated checks done (23 December 2026). The checks by hand are still to do.**
+- **Section 2:** every item is ticked, each with the test that checks it. A new spec, `tests/e2e/checks.spec.ts`, covers the gaps: axe, tab order, reduced motion, the three tones, the room above each game, the 250 ms debounce and privacy. Its text goldens were recorded from the legacy site. The full suite is 114 tests, and it passes on both sites.
+- **CI:** a new `golden` job runs `pnpm build && pnpm golden:web` on `windows-latest`. GitHub's Windows Server may draw text slightly differently from the Windows 11 machine that recorded the screenshots. If its screenshots fail, look at the diffs in the uploaded report. Never re-record.
+- **Axe** (`@axe-core/playwright`, a new dev dependency): legacy has no problems on any route, in light or dark. The new app had one problem on the islands: two banner landmarks, the shell bar and the island's header. In legacy the iframe kept them in separate documents. Fixed: on an island the bar is now a navigation landmark called "Cyber Islands" (see the ADR amendment). Nothing changes on screen, and every golden still passes.
+- **Privacy:** the new app loads only its own files: no Google Fonts, analytics or other sites. The child's name never appears in a request, a URL, storage or a cookie. Legacy loads its fonts from Google.
+- **Size:** legacy is 114 KB of HTML and loads its fonts from Google. The export is 1.4 MB, which is mostly the 30 self-hosted font files (718 KB) and the JavaScript (656 KB).
+
+  What a visitor downloads, gzipped as a real host serves it:
+
+  | Page | Legacy | New app |
+  |---|---|---|
+  | Home | 61 KB | 265 KB |
+  | Tuk | 85–127 KB | 310 KB |
+
+  About 430 KB of the JavaScript (before compression) is React and Next.js, and about 100 KB is the app.
+- **Lighthouse** (mobile, slow 4G, CPU slowed 4×, gzipped, two runs each; scores vary by about 10 between runs):
+
+  | Score | Legacy | New app |
+  |---|---|---|
+  | Performance | 84–90 | 69–87 |
+  | Accessibility | 100 | 100 |
+  | Best practices | 96 | 96 |
+  | SEO | 90 | 100 |
+
+  - **First paint:** the new app is faster, 1.6–1.9 s against 2.9–3.4 s, because legacy waited for Google Fonts.
+  - **Largest paint:** about the same, around 3 s.
+  - **Total blocking time:** the new app is slower, 0.3–1.3 s against 0 ms. The app draws the whole page in one script task. On home, most of that time is the browser laying out the page when the home area gets focus.
+  - **Optional fix:** prerender the home page into the HTML, so the browser draws it while parsing, as legacy did.
+- **Browsers:** the suite ran in Edge, Firefox and WebKit (Playwright's Safari engine) on both sites. No test fails on the new app that passes on legacy.
+
+  Some tests fail on both sites, with the same error:
+  - Screenshots and certificate images: each engine draws slightly differently.
+  - Tab order in Firefox and WebKit: by default they don't stop on every link.
+  - Sound in Playwright's WebKit on Windows, which has no audio.
+  - A few Firefox accessibility-tree details.
+  - Bug squad's fake-clock test in Firefox.
+
+  Chrome is the main target, and it passes everything.
+- **Still to do by hand:**
+  - a keyboard and screen reader pass (NVDA or VoiceOver)
+  - real Safari on a Mac or iPhone
+  - a real phone and a tablet
+
+  These were also part of the Phase 3 exit check.
+
 ### Phase 5: Launch on the new domain (small)
 1. Set up the new domain and a static host, with HTTPS.
 2. Deploy the static export to a preview URL and run the golden suite against it.
@@ -231,6 +280,16 @@ What changed from the plan above, and why:
 6. Confirm the Papua New Guinea helpline number before launch (already a known gap).
 
 **Exit check:** the new domain passes the smoke test.
+
+**Status: host chosen (23 December 2026).** Cloudflare Workers, built from git, serving `out/` as static files with no Worker script.
+- **Config:** `wrangler.jsonc`. Without it, `wrangler deploy` guesses a Next.js server set-up (OpenNext), and the build fails looking for `pages-manifest.json`.
+- **Headers:** `public/_headers` adds a content security policy that allows only the site's own files, which also blocks injected beacons, plus no-referrer and long caching for hashed files.
+- **Tested:** the full golden suite passes against `wrangler dev` serving `out/` with those headers.
+- **Cloudflare settings:**
+  - build command `pnpm build`
+  - deploy command `npx wrangler deploy`
+  - variable `NEXT_TELEMETRY_DISABLED=1`
+  - Web Analytics and Workers Logs off
 
 ### Phase 6: Docs (small)
 - Rewrite `CLAUDE.md` for the new structure: where content lives, how to add a game (content + reducer + component), how to run and test, and how to update the golden tests. Remove the note about keeping the `window.claude` download path, and the "Google Fonts" known gap (fixed in Phase 2).

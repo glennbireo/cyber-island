@@ -1,0 +1,31 @@
+a#logo Cyber Islands home
+a Tuk
+a Koki
+a Lulu
+a Grown-ups
+button#snd Sound off
+a Real or fake?
+a Photo detective
+a Kindness crew
+a Phish pond
+a App gatekeeper
+button Who posted it?
+button Do others say so?
+button Look or listen closely
+g[button] House number
+g[button] Street sign
+g[button] School badge
+g[button] Name on the bag
+g[button] Car number plate
+g[button] Dog
+g[button] Sun
+button Send Mia a message: 'I like your drawing. Are you 
+button Add a laughing face
+button Say something nasty back to Jax
+button Hook it, scam!
+button Let it swim
+button[switch] Turn on the lightBlock
+button[switch] See your contactsBlock
+button[switch] Know where you areBlock
+button Check my choices
+(page)

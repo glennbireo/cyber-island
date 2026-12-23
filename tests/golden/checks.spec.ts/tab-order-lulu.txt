@@ -1,0 +1,55 @@
+a#logo Cyber Islands home
+a Tuk
+a Koki
+a Lulu
+a Grown-ups
+button#snd Sound off
+a Footprint trail
+a Rumour stopper
+a Trust circles
+a Balance the day
+a Bug squad
+button Post it
+button Keep it private
+button Person 1, has not heard the rumour
+button Person 2, has not heard the rumour
+button Person 3, has not heard the rumour
+button Person 4, believes the rumour
+button Person 5, has not heard the rumour
+button Person 6, has not heard the rumour
+button Person 7, has not heard the rumour
+button Person 8, has not heard the rumour
+button Person 9, has not heard the rumour
+button Person 10, has not heard the rumour
+button Person 11, has not heard the rumour
+button Person 12, has not heard the rumour
+button Person 13, has not heard the rumour
+button Person 14, has not heard the rumour
+button Person 15, has not heard the rumour
+button Person 16, has not heard the rumour
+button Person 17, has not heard the rumour
+button Person 18, has not heard the rumour
+button Person 19, has not heard the rumour
+button Person 20, has not heard the rumour
+button#rnew New rumour
+button Family and trusted adults
+button Real-life friends
+button Anyone online
+button Gaming
+button Play outside
+button Read or learn
+button Help at home
+button Friends or family
+button Quiet rest
+button Empty
+button Empty
+button Empty
+button Empty
+button Empty
+button Empty
+button Empty
+button Empty
+button Empty
+button#gslow Start slow
+button#gfast Start fast
+(page)
