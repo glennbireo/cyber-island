@@ -1,0 +1,12 @@
+// Cloudflare Workers: serve the static export in out/ (from `pnpm build`) as plain files.
+// No Worker script and no server: the site stays static files only (ADR 0001).
+// Without this file, `wrangler deploy` guesses a Next.js server set-up (OpenNext) and fails.
+{
+  "name": "cyber-island",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./out",
+    // Any unknown path gets out/404.html. Every page is a hash route on "/", so this is rare.
+    "not_found_handling": "404-page",
+  },
+}

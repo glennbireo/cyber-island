@@ -281,6 +281,16 @@ What changed from the plan above, and why:
 
 **Exit check:** the new domain passes the smoke test.
 
+**Status: host chosen (23 December 2026).** Cloudflare Workers, built from git, serving `out/` as static files with no Worker script.
+- **Config:** `wrangler.jsonc`. Without it, `wrangler deploy` guesses a Next.js server set-up (OpenNext), and the build fails looking for `pages-manifest.json`.
+- **Headers:** `public/_headers` adds a content security policy that allows only the site's own files, which also blocks injected beacons, plus no-referrer and long caching for hashed files.
+- **Tested:** the full golden suite passes against `wrangler dev` serving `out/` with those headers.
+- **Cloudflare settings:**
+  - build command `pnpm build`
+  - deploy command `npx wrangler deploy`
+  - variable `NEXT_TELEMETRY_DISABLED=1`
+  - Web Analytics and Workers Logs off
+
 ### Phase 6: Docs (small)
 - Rewrite `CLAUDE.md` for the new structure: where content lives, how to add a game (content + reducer + component), how to run and test, and how to update the golden tests. Remove the note about keeping the `window.claude` download path, and the "Google Fonts" known gap (fixed in Phase 2).
 - Update `README.md`: install, run, test and deploy.
