@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 import { Adventure } from '@/adventure/Adventure';
 
-// The adventure's test address while it is being built (docs/ADVENTURE_PLAN.md, Stage 1).
+// The adventure's test address while it is being built (docs/ADVENTURE_PLAN.md).
 // Search engines are asked to skip it until it replaces the front page in Stage 6.
 export const metadata: Metadata = {
-  title: 'Cyber Islands adventure (test)',
-  description: 'A test of the Cyber Islands 3D adventure, still being built.',
+  title: 'Cyber Islands adventure',
+  description: 'The Cyber Islands 3D adventure, still being built.',
   robots: { index: false, follow: false },
 };
 

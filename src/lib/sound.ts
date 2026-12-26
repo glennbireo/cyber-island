@@ -19,6 +19,12 @@ export function startAudio(): boolean {
   }
 }
 
+/** For the adventure's voices: the same context, woken if the phone put it to sleep. Null until sound is on. */
+export function audioContext(): AudioContext | null {
+  if (ac && ac.state !== 'running') void ac.resume().catch(() => {});
+  return ac;
+}
+
 export function play(cue: Cue) {
   if (!ac) return;
   const a = ac;

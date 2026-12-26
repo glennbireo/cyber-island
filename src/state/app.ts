@@ -114,7 +114,13 @@ export function route() {
 let started = false;
 /** Reads the badges and the hash, then follows hash changes. Safe to call twice. */
 export function startApp() {
-  if (started) return;
+  if (started) {
+    // back from the adventure, which leaves the route as it was
+    if (adventure) route();
+    adventure = null;
+    return;
+  }
+  adventure = null;
   started = true;
   set({ badges: readAllBadges(localStore), ready: true });
   route();
@@ -157,6 +163,7 @@ export function act(game: GameId, action: unknown) {
   set({ islands: { ...state.islands, [k]: { ...run, games: { ...run.games, [game]: next } } } });
   if (run.sound) next.fx.cues.forEach(playCue);
   if (next.fx.won) win(k, game);
+  adventure?.(game, next);
 }
 
 function win(k: IslandId, game: string) {
@@ -167,7 +174,7 @@ function win(k: IslandId, game: string) {
   writeBadges(localStore, k, badges[k]);
   set({ badges });
   // finishing the last game asks for a name, after a moment to read the result
-  if (!was && isComplete(badges, k))
+  if (!adventure && !was && isComplete(badges, k))
     setTimeout(() => {
       const r = state.route;
       if (r.view === 'island' && r.island === k) openCert(k);
@@ -220,6 +227,36 @@ export async function startBugs(speed: bugs.Speed) {
   if (me === bugsRun) act('bugs', { type: 'finish' });
 }
 
+// ---- the adventure ----------------------------------------------------------------------
+// The 3D adventure (src/adventure) uses the same games and badges, but it has its own way
+// around: no hash routes, one game open at a time, and certificates opened by the guides.
+
+type Watcher = (game: GameId, state: GameState) => void;
+let adventure: Watcher | null = null;
+
+/** Starts the adventure. `watch` hears every move a child makes in a game. */
+export function startAdventure(watch: Watcher) {
+  adventure = watch;
+  set({ badges: readAllBadges(localStore) });
+}
+
+/** Opens a game from its beginning, with or without its sounds. */
+export function openGame(game: GameId, sound: boolean) {
+  closeGame(game);
+  const k = ISLAND_OF[game];
+  set({ islands: { ...state.islands, [k]: { ...newIsland(k), sound } } });
+}
+
+/** Leaving a game: a Bug squad round mustn't play on where nobody can see it. */
+export function closeGame(game: GameId) {
+  if (game === 'bugs') bugsRun++;
+}
+
+export function setSound(k: IslandId, sound: boolean) {
+  const run = state.islands[k];
+  if (run) set({ islands: { ...state.islands, [k]: { ...run, sound } } });
+}
+
 // ---- certificates ---------------------------------------------------------------------
 
 let certs = 0;
@@ -234,7 +271,7 @@ export function openCert(k: CertificateId) {
 export function certClosed() {
   const k = state.cert?.id;
   set({ cert: null });
-  if (k && k !== 'all' && isComplete(state.badges, 'all') && !heroShown) {
+  if (!adventure && k && k !== 'all' && isComplete(state.badges, 'all') && !heroShown) {
     heroShown = true;
     openCert('all');
   }

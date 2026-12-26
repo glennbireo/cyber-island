@@ -1,20 +1,12 @@
 // Tuk the turtle, built from simple shapes. The face copies today's drawing (src/art/symbols.ts):
-// a round green head, big eyes with glints, pink cheeks and a smile. Five draw calls in all.
-import { ConeGeometry, Group, type MeshLambertMaterial, SphereGeometry, TorusGeometry, Vector3 } from 'three';
+// a round green head, big eyes with glints, pink cheeks and a smile.
+import { ConeGeometry, type MeshLambertMaterial, SphereGeometry, TorusGeometry } from 'three';
 import { Batch, COLOURS } from '../world/shapes';
-import { easeInOut, easeOut, type Tweens } from '../world/tween';
+import { Guide } from './guide';
 
-export class Tuk {
-  /** Stands on the ground; turn it with rotation.y */
-  readonly root = new Group();
-  private readonly body = new Group();
-  private readonly head = new Group();
-  private readonly eyes = new Group();
-  private readonly left = new Group();
-  private readonly right = new Group();
-  private waving = false;
-
+export class Tuk extends Guide {
   constructor(material: MeshLambertMaterial) {
+    super(material);
     const shell = new Batch()
       .add(new SphereGeometry(1, 20, 10), COLOURS.mint, { p: [0, 0.45, 0], s: [1.05, 0.32, 1.2] })
       .add(new SphereGeometry(1, 22, 12, 0, Math.PI * 2, 0, Math.PI / 2), COLOURS.grassDark, { p: [0, 0.5, 0], s: [1.15, 0.85, 1.3] })
@@ -43,6 +35,13 @@ export class Tuk {
       face.add(new SphereGeometry(1, 10, 6), COLOURS.pink, { p: [x, -0.14, 0.5], r: [0, x * 1.4, 0], s: [0.15, 0.1, 0.05] });
     this.head.add(face.mesh(material));
 
+    this.talksWith(
+      new Batch().add(new SphereGeometry(1, 12, 8), COLOURS.navy, { p: [0, -0.12, 0], s: [0.15, 0.12, 0.06] }),
+      0,
+      -0.22,
+      0.64,
+    );
+
     const eyes = new Batch();
     for (const side of [-1, 1]) {
       eyes
@@ -52,81 +51,10 @@ export class Tuk {
     }
     this.eyes.add(eyes.mesh(material));
     this.eyes.position.y = 0.12;
-    this.head.add(this.eyes);
     this.head.position.set(0, 1.05, 1.25);
-    this.body.add(this.head);
 
-    for (const [pivot, side] of [
-      [this.left, -1],
-      [this.right, 1],
-    ] as const) {
-      const flipper = new Batch()
-        .add(new SphereGeometry(1, 12, 8), COLOURS.grass, { p: [side * 0.38, 0, 0.1], s: [0.55, 0.13, 0.3] })
-        .mesh(material);
-      pivot.add(flipper);
-      pivot.position.set(side * 0.92, 0.48, 0.7);
-      pivot.rotation.z = side * -0.35;
-      this.body.add(pivot);
-    }
-    this.root.add(this.body);
-  }
-
-  /** Gentle bobbing, head tilts and a blink every few seconds. */
-  idle(t: number) {
-    this.body.position.y = 0.04 * Math.sin(t * 2.2);
-    this.head.rotation.z = 0.07 * Math.sin(t * 1.1);
-    this.head.rotation.x = -0.06 + 0.03 * Math.sin(t * 1.7);
-    const blink = t % 4.2;
-    this.eyes.scale.y = blink < 0.14 ? 0.15 + Math.abs(blink - 0.07) * 12 : 1;
-    if (!this.waving) {
-      this.left.rotation.x = 0.08 * Math.sin(t * 2.2);
-      this.right.rotation.x = -0.08 * Math.sin(t * 2.2);
-    }
-  }
-
-  /** Back to the still pose (reduced motion). */
-  rest() {
-    this.body.position.y = 0;
-    this.head.rotation.set(-0.06, 0, 0);
-    this.eyes.scale.y = 1;
-  }
-
-  wave(tweens: Tweens, seconds = 1.4) {
-    this.waving = true;
-    return tweens
-      .run(
-        seconds,
-        (k) => {
-          const up = Math.sin(Math.PI * k);
-          this.right.rotation.z = -0.35 + 1.6 * up;
-          this.right.rotation.x = 0.5 * Math.sin(k * Math.PI * 6) * up;
-        },
-        (k) => k,
-      )
-      .then(() => {
-        this.waving = false;
-      });
-  }
-
-  /** Turns to face a point, the short way round. */
-  face(tweens: Tweens, point: Vector3, seconds = 0.4) {
-    const p = this.root.getWorldPosition(new Vector3());
-    const target = Math.atan2(point.x - p.x, point.z - p.z);
-    const from = this.root.rotation.y;
-    const turn = ((((target - from) % (Math.PI * 2)) + Math.PI * 3) % (Math.PI * 2)) - Math.PI;
-    return tweens.run(seconds, (k) => (this.root.rotation.y = from + turn * k), easeInOut);
-  }
-
-  /** Hops in an arc to a point in its parent's space. */
-  hop(tweens: Tweens, to: Vector3, seconds = 0.7, height = 1.2) {
-    const from = this.root.position.clone();
-    return tweens.run(
-      seconds,
-      (k) => {
-        this.root.position.lerpVectors(from, to, k);
-        this.root.position.y += Math.sin(Math.PI * k) * height;
-      },
-      easeOut,
+    this.limbs(0.92, 0.48, 0.7, (side) =>
+      new Batch().add(new SphereGeometry(1, 12, 8), COLOURS.grass, { p: [side * 0.38, 0, 0.1], s: [0.55, 0.13, 0.3] }),
     );
   }
 }

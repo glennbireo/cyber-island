@@ -10,9 +10,14 @@ A voice-guided 3D adventure is being built on top of the Next.js app. Follow `do
 - Work on the `adventure` branch. Its test address is `/adventure`. Add `?stats` to see the frame rate and draw calls on a real phone.
 - The current site stays as the **simple version**, still under the design freeze below and its golden tests. The adventure has its own tests in `tests/e2e/adventure.spec.ts`. They aren't goldens.
 - Reuse the games' rules (`src/core`) and words (`src/content`). Don't rewrite them. New spoken lines go in the script (Stage 2), and the owner approves every one before it is voiced.
-- Words in the Stage 1 test scene are placeholders, not the script.
+- All three islands and 16 challenges are playable. "Where things stand" in the plan's section 5 lists what's left.
+- The guides' new lines are in `src/content/script/en.ts`. The owner approved them all on 27 December 2026. A new or changed line needs approval before it is voiced.
+- Voices: one MP3 a sentence in `public/voice/en`, made by `npm run make` in `scripts/voices` (its own npm project). Changing any game or guide words needs new voice files, or a unit test fails. Captions stay on, because a voice may be missing or off.
+- How it fits together: `src/adventure/Adventure.tsx` is the only part that knows the world, the journey and the games. `src/core/journey.ts` works out the next challenge from the badges. `src/adventure/world` (Three.js) knows nothing about game rules. Each island is described in `src/adventure/islands`, and each guide in `src/adventure/guides`.
+- The game cards are the simple version's own components, so a change to one shows in both versions and must pass the goldens.
+- `public/sw.js` saves the adventure for offline use. It works only on `/adventure` and only in a production build.
 - Never record or send a child's voice. Guides speak, and children tap.
-- Download budget: under 600 KB on the first visit (tested). Build everything from shapes in code. No model files, textures or shadows.
+- Download budget: under 600 KB on the first visit (tested; 481 KB now). Build everything from shapes in code. No model files, textures or shadows.
 - The 3D picture is hidden from screen readers. Everything a child can do is a real page button or card.
 - Reduced motion: no camera glides, no idle movement, and no drawing once the scene is still.
 

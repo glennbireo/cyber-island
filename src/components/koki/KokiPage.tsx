@@ -1,7 +1,8 @@
 'use client';
 // Koki's lookout: the page around the five games, with the same markup as legacy/site/koki.html.
 import { KOKI_HERO, KOKI_LAND } from '@/art/scenes';
-import { Band, Idea } from '../ui';
+import { Band } from '../ui';
+import { Intro } from '../Intro';
 import { CertificateBand, IslandHeader } from '../Island';
 import { Apps, Fake, Kind, Photo, Pond } from './KokiGames';
 
@@ -53,85 +54,23 @@ export function KokiPage() {
           </div>
         </section>
 
-        <Band
-          id="fake"
-          say={
-            <>
-              <h2>Real or fake?</h2>
-              <p>Computers can now make pictures, videos and voices that look and sound real. Do at least two checks, then decide.</p>
-              <Idea title="Remember: check before you share">
-                Looking hard isn&apos;t always enough, because good fakes can fool anyone. Find out who posted it and whether people you
-                trust say the same thing.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="fake" say={<Intro id="fake" />}>
           <Fake />
         </Band>
 
-        <Band
-          id="photo"
-          say={
-            <>
-              <h2>Photo detective</h2>
-              <p>
-                Ari wants to post this photo. Tap the five things that tell strangers who Ari is or where to find him. Koki will cover each
-                one with a sticker.
-              </p>
-              <Idea title="Remember: check the background">
-                A photo can show your name, school and home. Ask a grown-up before you post, and ask your friends before you share a photo
-                of them.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="photo" say={<Intro id="photo" />}>
           <Photo />
         </Band>
 
-        <Band
-          id="kind"
-          say={
-            <>
-              <h2>Kindness crew</h2>
-              <p>Mia is being picked on in a group chat, and you can see it happening. Your choices change how Mia feels.</p>
-              <Idea title="Remember: you can help safely">
-                You don&apos;t have to fight a bully. Check on your friend, don&apos;t join in, and tell a grown-up. If you are being
-                bullied, it isn&apos;t your fault.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="kind" say={<Intro id="kind" />}>
           <Kind />
         </Band>
 
-        <Band
-          id="pond"
-          say={
-            <>
-              <h2>Phish pond</h2>
-              <p>Each fish carries a message. Hook the scams and let the safe ones swim by.</p>
-              <Idea title="Remember: scams rush, scare or tempt you">
-                These tricks are called phishing. If you aren&apos;t sure, don&apos;t tap the link. Ask the person face to face, or on a
-                number you already have.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="pond" say={<Intro id="pond" />}>
           <Pond />
         </Band>
 
-        <Band
-          id="apps"
-          say={
-            <>
-              <h2>App gatekeeper</h2>
-              <p>New apps ask to use parts of your device. Allow only what each app needs to do its job.</p>
-              <Idea title="Remember: ask why">
-                If an app wants something it doesn&apos;t need, say no. Ask a grown-up before you install anything new.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="apps" say={<Intro id="apps" />}>
           <Apps />
         </Band>
 

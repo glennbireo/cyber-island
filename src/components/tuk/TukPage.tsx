@@ -2,7 +2,8 @@
 // Tuk's gaming reef: the page around the six games, with the same markup as legacy/site/tuk.html.
 import { TUK_HERO, TUK_SEA, TUK_STEPS } from '@/art/scenes';
 import { clearIsland, useApp } from '@/state/app';
-import { Band, Idea, Use } from '../ui';
+import { Band, Use } from '../ui';
+import { Intro } from '../Intro';
 import { CertificateBand, IslandHeader } from '../Island';
 import { Chat, Names, Secret, Switches, Trick, Vault } from './TukGames';
 
@@ -57,98 +58,27 @@ export function TukPage() {
           </div>
         </section>
 
-        <Band
-          id="chat"
-          say={
-            <>
-              <h2>Chat patrol</h2>
-              <p>Messages are popping up while you play. Is each one fine to answer, or is it time to stop and tell?</p>
-              <Idea title="Remember: stop, block, tell">
-                You never have to answer. If a message feels wrong, don&apos;t reply. Take a screenshot, block and report the player, then
-                tell a grown-up you trust.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="chat" say={<Intro id="chat" />}>
           <Chat />
         </Band>
 
-        <Band
-          id="names"
-          say={
-            <>
-              <h2>Name fixer</h2>
-              <p>These player names tell strangers too much. Tap each part that gives away something real, and Tuk will swap it.</p>
-              <Idea title="Remember: your player name is public">
-                Everyone in the game can see it. Leave out your real name, age, birthday, school, town and phone number. Silly names are the
-                safest!
-              </Idea>
-            </>
-          }
-        >
+        <Band id="names" say={<Intro id="names" />}>
           <Names />
         </Band>
 
-        <Band
-          id="vault"
-          say={
-            <>
-              <h2>Vault builder</h2>
-              <p>Build a password wall with four blocks. Then the Guess-o-bot will try to smash it.</p>
-              <Idea title="Remember: long, random and secret">
-                Several random words are hard to guess and easy to remember. Use a different password for each account. Only share it with
-                your parent or carer, never with friends or players.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="vault" say={<Intro id="vault" />}>
           <Vault />
         </Band>
 
-        <Band
-          id="trick"
-          say={
-            <>
-              <h2>Trick spotter</h2>
-              <p>This advert popped up in the middle of a game. Tap the five clues that show it&apos;s a trick.</p>
-              <Idea title="Remember: free gems are bait">
-                Tricksters promise free coins, skins or gems to steal accounts or put harmful programs on your device. Only get game items
-                inside the real game, and ask a grown-up first.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="trick" say={<Intro id="trick" />}>
           <Trick />
         </Band>
 
-        <Band
-          id="switches"
-          say={
-            <>
-              <h2>Shield switches</h2>
-              <p>This player&apos;s settings are wide open. Flip all six switches to power up the shield.</p>
-              <Idea title="Remember: set it up together">
-                Real games have settings like these too. Sit down with a grown-up and check them before you play.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="switches" say={<Intro id="switches" />}>
           <Switches />
         </Band>
 
-        <Band
-          id="secret"
-          say={
-            <>
-              <h2>The secret friend</h2>
-              <p>You&apos;ve played with Nova_77 for a week. You have never met in real life. What will you do?</p>
-              <Idea title="Remember: it's never your fault">
-                Some people online pretend to be children or act extra kind to trick you. If something went wrong, even if you broke a rule,
-                you can still tell. It&apos;s never too late.
-              </Idea>
-            </>
-          }
-        >
+        <Band id="secret" say={<Intro id="secret" />}>
           <Secret />
         </Band>
 

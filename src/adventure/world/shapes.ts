@@ -4,6 +4,7 @@
 import {
   BufferGeometry,
   Color,
+  CylinderGeometry,
   Euler,
   Float32BufferAttribute,
   IcosahedronGeometry,
@@ -40,8 +41,26 @@ export const COLOURS = {
   steel: '#8fa3b8',
   cave: '#23324a',
   blocks: '#f2c48d',
-  mist: '#d7eef3',
-  mistDark: '#b9dbe3',
+  path: '#efc67f',
+  leaf: '#4bbf6b',
+  gold: '#f0a800',
+  lilac: '#d9d3ee',
+  beak: '#4a3f63',
+  sky: '#bfe8ff',
+  fur: '#f0964a',
+  furDark: '#c96a24',
+  cream: '#fff1d9',
+  nose: '#e5566e',
+  // Hills, from the map's island colours (src/content/islands.ts)
+  tukHill: '#5ed17a',
+  kokiHill: '#ff9bbd',
+  kokiDark: '#e0527f',
+  luluHill: '#b3a4ff',
+  luluDark: '#7a64e6',
+  green: '#1fae6b',
+  blue: '#2f9bea',
+  water: '#4fd0e6',
+  skin: '#a86a43',
 } as const;
 
 /** One material for every merged mesh: colours come from the vertices. */
@@ -53,7 +72,7 @@ export interface At {
   s?: number | [number, number, number];
 }
 
-const matrix = ({ p = [0, 0, 0], r = [0, 0, 0], s = 1 }: At) =>
+export const matrix = ({ p = [0, 0, 0], r = [0, 0, 0], s = 1 }: At) =>
   new Matrix4().compose(
     new Vector3(...p),
     new Quaternion().setFromEuler(new Euler(...r)),
@@ -166,4 +185,20 @@ export function palm(batch: Batch, x: number, y: number, z: number, height = 5, 
 /** A smooth grey rock. */
 export function rock(batch: Batch, x: number, y: number, z: number, size = 1, turn = 0) {
   batch.add(new IcosahedronGeometry(1, 1), COLOURS.rock, { p: [x, y, z], r: [0, turn, 0], s: [size, size * 0.7, size * 0.9] });
+}
+
+/** A round-topped tree, for Lulu's forest. */
+export function tree(batch: Batch, x: number, y: number, z: number, height = 3, colour: string = COLOURS.leaf) {
+  batch
+    .add(new CylinderGeometry(0.2, 0.3, height, 7), COLOURS.trunk, { p: [x, y + height / 2, z] })
+    .add(new SphereGeometry(1, 12, 9), colour, { p: [x, y + height + 0.5, z], s: [1.35, 1.15, 1.35] })
+    .add(new SphereGeometry(1, 10, 8), colour, { p: [x + 0.8, y + height, z + 0.4], s: 0.8 });
+}
+
+/** A small, simple person: a round head on a rounded coat. */
+export function person(batch: Batch, x: number, z: number, coat: string, size = 1) {
+  batch
+    .add(new CylinderGeometry(0.16, 0.36, 0.95, 10), coat, { p: [x, 0.48 * size, z], s: size })
+    .add(new SphereGeometry(0.27, 12, 9), COLOURS.skin, { p: [x, 1.18 * size, z], s: size })
+    .add(new SphereGeometry(0.28, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), COLOURS.navy, { p: [x, 1.22 * size, z - 0.02], s: size });
 }
