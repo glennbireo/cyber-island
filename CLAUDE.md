@@ -2,12 +2,26 @@
 
 Cyber safety website for children of about 6 to 11. Plain HTML, CSS and JavaScript. No framework, build step, backend or accounts.
 
-## Rebuild in progress
+## Adventure in progress
 
-The site is being rebuilt as a Next.js web app, with no changes to the games. Follow `docs/REBUILD_PLAN.md` phase by phase. Decisions are in `docs/adr/0001-rebuild.md`.
+A voice-guided 3D adventure is being built on top of the Next.js app. Follow `docs/ADVENTURE_PLAN.md` stage by stage.
 
-- Work on the `rebuild` branch. `main` and the tag `legacy-html` hold the original site.
-- Design freeze: no game, text or design changes. Put ideas in `docs/IDEAS.md`.
+- It is a web application, not a mobile app. It opens in the browser from a link, on phones first, then tablets and PCs. Nothing to install and no app store.
+- Work on the `adventure` branch. Its test address is `/adventure`. Add `?stats` to see the frame rate and draw calls on a real phone.
+- The current site stays as the **simple version**, still under the design freeze below and its golden tests. The adventure has its own tests in `tests/e2e/adventure.spec.ts`. They aren't goldens.
+- Reuse the games' rules (`src/core`) and words (`src/content`). Don't rewrite them. New spoken lines go in the script (Stage 2), and the owner approves every one before it is voiced.
+- Words in the Stage 1 test scene are placeholders, not the script.
+- Never record or send a child's voice. Guides speak, and children tap.
+- Download budget: under 600 KB on the first visit (tested). Build everything from shapes in code. No model files, textures or shadows.
+- The 3D picture is hidden from screen readers. Everything a child can do is a real page button or card.
+- Reduced motion: no camera glides, no idle movement, and no drawing once the scene is still.
+
+## Rebuild (done, live on Cloudflare)
+
+The site was rebuilt as a Next.js web app, with no changes to the games. `docs/REBUILD_PLAN.md` has the phases; Phase 5 (the new domain) and Phase 6 (docs) are still open. Decisions are in `docs/adr/0001-rebuild.md`.
+
+- `main` holds the app. The tag `legacy-html` holds the original site.
+- Design freeze for the simple version: no game, text or design changes. Put ideas in `docs/IDEAS.md`.
 - The legacy site in `legacy/` is the reference. Don't edit it.
 - The rebuild drops the claude.ai artifact (`window.claude`) download path and moves to a new domain with no badge migration.
 - Golden tests (`pnpm golden`, see `tests/README.md`) record the legacy behaviour. The new app must pass them unchanged (`pnpm build && pnpm golden:web`). Never re-record them against the new app.

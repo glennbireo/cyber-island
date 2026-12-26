@@ -28,7 +28,7 @@ const frameworkFree = {
 };
 
 const config = [
-  { ignores: ['.next/**', 'out/**', 'legacy/**', 'node_modules/**', 'playwright-report/**', 'test-results/**', 'next-env.d.ts'] },
+  { ignores: ['.next/**', 'out/**', '.wrangler/**', 'legacy/**', 'node_modules/**', 'playwright-report/**', 'test-results/**', 'next-env.d.ts'] },
   ...nextVitals,
   ...nextTs,
   frameworkFree,

@@ -22,6 +22,7 @@ These tests record how the original site (`legacy/site/`) behaves, then check th
 | `visual.spec.ts` | 192 PNGs | Every section at 360, 768 and 1280 px, in light and dark, with reduced motion. Also checks that the `data-theme` override wins over the system theme. |
 | `smoke.spec.ts` | none | A port of `legacy/tests/smoke.py`. |
 | `checks.spec.ts` | `tab-order-*.txt`, `motion-*.txt`, `sound.txt`, `game-top.txt` | Added in Phase 4. An axe scan of every route in light and dark (must find nothing); the keyboard tab order; which animations run with and without reduced motion; the three sound tones (wave, pitch, timing, volume), and silence until sound is turned on; the room above each game after a game link; the 250 ms certificate debounce; and privacy: the child's name is never stored, put in a URL or sent, and the new app loads nothing from other sites. |
+| `adventure.spec.ts` | none | The 3D adventure's test scene at `/adventure` (`docs/ADVENTURE_PLAN.md`). New app only. Checks the first visit stays under 600 KB gzipped and loads nothing from other sites. Covers the whole trip by keyboard (focus and screen reader status at each step), reduced motion (instant trips, no drawing once still), "Skip", sending devices without WebGL 2 to the simple version, and an axe scan in light and dark. Not goldens: it records nothing. |
 
 ## How the recordings stay the same every run
 
